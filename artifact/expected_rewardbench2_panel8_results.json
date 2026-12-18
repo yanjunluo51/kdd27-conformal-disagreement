@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {"path": ["split_protocol_version"], "expected": "rewardbench2-global-uniform-v1"},
+    {"path": ["split_assignment_sha256"], "expected": "f01298261a096ec01de951159d41e84060c3eb7a7a1cd5c579d1fa65a7b8df12"},
+    {"path": ["calibration_prompts"], "expected": 881},
+    {"path": ["test_prompts"], "expected": 882},
+    {"path": ["calibration_pairs"], "expected": 2634},
+    {"path": ["test_pairs"], "expected": 2632},
+    {"path": ["excluded_exact_score_ties"], "expected": 23},
+    {"path": ["source_id_mismatch_rows"], "expected": 10},
+    {"path": ["fixed_instability_support"], "expected": [0.0, 0.125, 0.25, 0.375, 1.0]},
+    {"path": ["crc_threshold"], "expected": 0.25},
+    {"path": ["calibration_prompt_diagnostics", "0.25", "corrected_prompt_mass"], "expected": 0.08508125472411188, "tolerance": 1e-12},
+    {"path": ["test_crc_selected", "selected_pairs"], "expected": 1980},
+    {"path": ["test_crc_selected", "coverage"], "expected": 0.7522796352583586, "tolerance": 1e-12},
+    {"path": ["test_crc_selected", "gold_accuracy"], "expected": 0.9388888888888889, "tolerance": 1e-12},
+    {"path": ["test_crc_selected", "prompt_instability_mass"], "expected": 0.0799083522297808, "tolerance": 1e-12},
+    {"path": ["test_unique_majority", "coverage"], "expected": 0.9156534954407295, "tolerance": 1e-12},
+    {"path": ["test_unique_majority", "gold_accuracy"], "expected": 0.8946058091286307, "tolerance": 1e-12},
+    {"path": ["crc_equals_unique_majority_on_test"], "expected": false},
+    {"path": ["single_model_gold_accuracy", "Skywork/Skywork-Reward-V2-Llama-3.1-8B"], "expected": 0.9479483282674772, "tolerance": 1e-12},
+    {"path": ["test_excluding_source_id_mismatches", "crc_threshold"], "expected": 0.25},
+    {"path": ["test_excluding_source_id_mismatches", "coverage"], "expected": 0.7518192263500575, "tolerance": 1e-12},
+    {"path": ["test_excluding_source_id_mismatches", "gold_accuracy"], "expected": 0.9383596535914417, "tolerance": 1e-12},
+    {"path": ["cluster_bootstrap", "threshold_frequency", "0.25"], "expected": 1.0, "tolerance": 1e-12}
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "interface_diagnostics": {
+    "first_position_rate": 0.388829,
+    "pairwise_judgments": 5550,
+    "absolute_distinct_values": 3,
+    "absolute_min": 1.0,
+    "absolute_max": 3.0,
+    "absolute_sd": 0.471405
+  },
+  "schemes": [
+    {
+      "external_model": "claude",
+      "scheme": "absolute",
+      "position_inconsistency": null,
+      "summary": {
+        "coverage": 0.6346,
+        "coverage_split_interval": [
+          0.16,
+          0.96
+        ],
+        "mass": 0.0221,
+        "mass_split_interval": [
+          0.0,
+          0.1
+        ],
+        "rate": 0.025079,
+        "rate_split_interval": [
+          0.0,
+          0.10869565217391304
+        ],
+        "strict_coverage": 0.6346,
+        "strict_coverage_split_interval": [
+          0.16,
+          0.96
+        ],
+        "tie_fraction_panel": 0.1478,
+        "tie_fraction_panel_split_interval": [
+          0.040000000000000036,
+          0.36
+        ],
+        "tie_fraction_certified": 0.0,
+        "tie_fraction_certified_split_interval": [
+          0.0,
+          0.0
+        ],
+        "external_flip_panel": 0.013789,
+        "external_flip_panel_split_interval": [
+          0,
+          0.05555555555555555
+        ],
+        "external_flip_certified": 0.003414,
+        "external_flip_certified_split_interval": [
+          0,
+          0.047619047619047616
+        ],
+        "flip_gap_panel_minus_certified": 0.010374,
+        "flip_gap_panel_minus_certified_split_interval": [
+          0,
+          0.05555555555555555
+        ]
+      },
+      "diagnostics": {
+        "fits": 0,
+        "all_converged": true,
+        "failed_fits": 0
+      }
+    },
+    {
+      "external_model": "claude",
+      "scheme": "bradley_terry",
+      "position_inconsistency": 0.228108,
+      "summary": {
+        "coverage": 0.776,
+        "coverage_split_interval": [
+          0.56,
+          0.96
+        ],
+        "mass": 0.0413,
+        "mass_split_interval": [
+          0.0,
+          0.09
+        ],
+        "rate": 0.050913,
+        "rate_split_interval": [
+          0.0,
+          0.10714285714285714
+        ],
+        "strict_coverage": 0.776,
+        "strict_coverage_split_interval": [
+          0.56,
+          0.96
+        ],
+        "tie_fraction_panel": 0.1892,
+        "tie_fraction_panel_split_interval": [
+          0.040000000000000036,
+          0.4
+        ],
+        "tie_fraction_certified": 0.0,
+        "tie_fraction_certified_split_interval": [
+          0.0,
+          0.0
+        ],
+        "external_flip_panel": 0.102917,
+        "external_flip_panel_split_interval": [
+          0,
+          0.26666666666666666
+        ],
+        "external_flip_certified": 0.092018,
+        "external_flip_certified_split_interval": [
+          0,
+          0.26666666666666666
+        ],
+        "flip_gap_panel_minus_certified": 0.010899,
+        "flip_gap_panel_minus_certified_split_interval": [
+          0.0,
+          0.11764705882352941
+        ]
+      },
+      "diagnostics": {
+        "fits": 3000,
+        "all_converged": true,
+        "failed_fits": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "experiment1_model_swap_decision_flip": {
+    "consistent_win": {
+      "selected_avg_flip": 0.0038,
+      "all_avg_flip": 0.1307,
+      "selected_worstcase_flip": 0.0057,
+      "all_worstcase_flip": 0.196
+    },
+    "absolute": {
+      "selected_avg_flip": 0.0066,
+      "all_avg_flip": 0.0985,
+      "selected_worstcase_flip": 0.01,
+      "all_worstcase_flip": 0.1478
+    }
+  },
+  "experiment2_bare_threshold_vs_crc": {
+    "consistent_win": {
+      "crc": {
+        "cov": 0.7538,
+        "mass": 0.0372,
+        "viol_rate": 0,
+        "mass_p95": 0.09
+      },
+      "naive": {
+        "cov": 0.8028,
+        "mass": 0.0495,
+        "viol_rate": 0,
+        "mass_p95": 0.09
+      }
+    },
+    "absolute": {
+      "crc": {
+        "cov": 0.6346,
+        "mass": 0.0221,
+        "viol_rate": 0.005,
+        "mass_p95": 0.1
+      },
+      "naive": {
+        "cov": 0.784,
+        "mass": 0.0595,
+        "viol_rate": 0.05,
+        "mass_p95": 0.13
+      }
+    }
+  },
+  "note": "T=2 firm panel; reuses reproduce.py frozen pipeline; SEED 20260628; 200 splits. Flip = binary top-half allocation decision changes when one deployed model in a retained 3-model ensemble is replaced by the held-out model. avg=mean over the 3 possible single-model swaps; worst_case=flips under any one swap."
+}

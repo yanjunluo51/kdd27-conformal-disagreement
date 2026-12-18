@@ -1,0 +1,57 @@
+{
+ "M4_T2": {
+  "patterns": 10,
+  "equal": 10,
+  "nonunique": 6
+ },
+ "M4_T3": {
+  "patterns": 39,
+  "equal": 39,
+  "nonunique": 42
+ },
+ "M4_T4": {
+  "patterns": 100,
+  "equal": 100,
+  "nonunique": 156
+ },
+ "M4_T5": {
+  "patterns": 205,
+  "equal": 205,
+  "nonunique": 420
+ },
+ "M4_T6": {
+  "patterns": 366,
+  "equal": 366,
+  "nonunique": 930
+ },
+ "M4_T7": {
+  "patterns": 595,
+  "equal": 595,
+  "nonunique": 1806
+ },
+ "M4_T8": {
+  "patterns": 904,
+  "equal": 904,
+  "nonunique": 3192
+ },
+ "M6_T2": {
+  "patterns": 44,
+  "equal": 44,
+  "nonunique": 20
+ },
+ "M6_T3": {
+  "patterns": 429,
+  "equal": 429,
+  "nonunique": 300
+ },
+ "M8_T2": {
+  "patterns": 186,
+  "equal": 186,
+  "nonunique": 70
+ },
+ "M8_T3": {
+  "patterns": 4391,
+  "equal": 4391,
+  "nonunique": 2170
+ }
+}

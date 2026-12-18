@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {"path": ["repetitions_per_setting"], "expected": 5000, "tolerance": 0},
+    {"path": ["formal_guarantee_applies_to"], "expected": "frozen"},
+    {"path": ["overall", "all_method_setting_three_se_checks_pass"], "expected": true},
+    {"path": ["overall", "max_nonfrozen_minus_frozen_mean_mass"], "expected": 0.001341, "tolerance": 1e-12},
+    {"path": ["overall", "min_nonfrozen_minus_frozen_mean_mass"], "expected": -0.00102, "tolerance": 1e-12},
+    {"path": ["settings", "0", "methods", "frozen", "mean_test_mass"], "expected": 0.010406, "tolerance": 1e-12},
+    {"path": ["settings", "0", "methods", "pooled_joint", "mean_test_mass"], "expected": 0.009456, "tolerance": 1e-12},
+    {"path": ["settings", "1", "methods", "frozen", "mean_test_mass"], "expected": 0.017306000000000002, "tolerance": 1e-12},
+    {"path": ["settings", "1", "methods", "pooled_joint", "mean_test_mass"], "expected": 0.017868000000000002, "tolerance": 1e-12},
+    {"path": ["settings", "2", "methods", "frozen", "mean_test_mass"], "expected": 0.038676, "tolerance": 1e-12},
+    {"path": ["settings", "2", "methods", "pooled_joint", "mean_test_mass"], "expected": 0.039244, "tolerance": 1e-12},
+    {"path": ["settings", "3", "methods", "frozen", "mean_test_mass"], "expected": 0.0095675, "tolerance": 1e-12},
+    {"path": ["settings", "3", "methods", "pooled_joint", "mean_test_mass"], "expected": 0.009541000000000001, "tolerance": 1e-12},
+    {"path": ["settings", "4", "methods", "frozen", "mean_test_mass"], "expected": 0.017119, "tolerance": 1e-12},
+    {"path": ["settings", "4", "methods", "pooled_joint", "mean_test_mass"], "expected": 0.01846, "tolerance": 1e-12},
+    {"path": ["settings", "5", "methods", "frozen", "mean_test_mass"], "expected": 0.0387855, "tolerance": 1e-12},
+    {"path": ["settings", "5", "methods", "pooled_joint", "mean_test_mass"], "expected": 0.0387775, "tolerance": 1e-12}
+  ]
+}

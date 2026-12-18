@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {"path": ["seed"], "expected": 20260713, "tolerance": 0},
+    {"path": ["alpha"], "expected": 0.1, "tolerance": 0},
+    {"path": ["selection_uses_gold"], "expected": false},
+    {"path": ["calibration_sizes_are_nested_prefixes"], "expected": true},
+    {"path": ["repetitions_per_configuration"], "expected": 1000, "tolerance": 0},
+    {"path": ["test_n"], "expected": 200, "tolerance": 0},
+    {"path": ["all_mass_controlled_three_se"], "expected": true},
+    {"path": ["rows", "0", "M"], "expected": 4, "tolerance": 0},
+    {"path": ["rows", "0", "T"], "expected": 2, "tolerance": 0},
+    {"path": ["rows", "0", "calibration_n"], "expected": 25, "tolerance": 0},
+    {"path": ["rows", "0", "coverage", "mean"], "expected": 0.746735, "tolerance": 1e-12},
+    {"path": ["rows", "3", "coverage", "mean"], "expected": 0.886665, "tolerance": 1e-12},
+    {"path": ["rows", "16", "coverage", "mean"], "expected": 0.77094, "tolerance": 1e-12},
+    {"path": ["rows", "19", "coverage", "mean"], "expected": 0.87684, "tolerance": 1e-12},
+    {"path": ["rows", "88", "M"], "expected": 12, "tolerance": 0},
+    {"path": ["rows", "88", "T"], "expected": 4, "tolerance": 0},
+    {"path": ["rows", "88", "coverage", "mean"], "expected": 0.795485, "tolerance": 1e-12},
+    {"path": ["rows", "88", "mean_distinct_calibration_levels"], "expected": 7.186, "tolerance": 1e-12},
+    {"path": ["rows", "91", "coverage", "mean"], "expected": 0.857975, "tolerance": 1e-12},
+    {"path": ["rows", "91", "mean_distinct_calibration_levels"], "expected": 11.18, "tolerance": 1e-12}
+  ]
+}

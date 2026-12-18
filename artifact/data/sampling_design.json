@@ -1,0 +1,69 @@
+{
+  "source": {
+    "database": "CSMAR annual-report financial tables",
+    "accounting_date": "2023-12-31",
+    "derived_pool_size": 636,
+    "raw_and_derived_pool_redistributed": false,
+    "restriction": "The licensed 636-firm source pool is not redistributed. The digest identifies the author's frozen derived pool for licensed-user comparison.",
+    "derived_pool_sha256": "0528cc6b9d7f64190f73528d6aea256123d65c48321993304eb3cfe457cf3a02"
+  },
+  "proxy": {
+    "formula": "z(log(assets_yuan)) + industry_weight + z(return_on_assets) - z(leverage)",
+    "standardization": "population mean and population standard deviation over the frozen 636-firm source pool",
+    "moments": {
+      "log_assets_yuan": {
+        "mean": 22.709157201150216,
+        "population_sd": 1.4785835555319313
+      },
+      "return_on_assets": {
+        "mean": 0.01908851978115207,
+        "population_sd": 0.06502777489036035
+      },
+      "leverage": {
+        "mean": 0.42912622955974844,
+        "population_sd": 0.2026269453796187
+      }
+    },
+    "industry_weights": {
+      "B06": 0.9,
+      "C25": 0.85,
+      "C26": 0.7,
+      "C30": 0.8,
+      "C31": 0.9,
+      "D44": 1.0
+    },
+    "industry_labels": {
+      "B06": "Coal mining and washing",
+      "C25": "Petroleum, coal, and other fuel processing",
+      "C26": "Chemical raw materials and chemical products",
+      "C30": "Non-metallic mineral products",
+      "C31": "Ferrous-metal smelting and rolling",
+      "D44": "Electricity and heat production and supply"
+    }
+  },
+  "eligibility": {
+    "listing_scope": "Chinese A-share firms; duplicate B-share records excluded",
+    "required_fields": [
+      "positive total assets",
+      "positive nonmissing leverage",
+      "nonmissing annual profit",
+      "one of the six declared industry-code prefixes"
+    ]
+  },
+  "selection": {
+    "sort": "descending proxy, with the frozen source order used only if exact proxy ties occur",
+    "high_proxy_count": 25,
+    "low_proxy_count": 25,
+    "close_call_count": 25,
+    "close_call_rule": "Among ranks 26 through 611 after removing the 25 highest and 25 lowest values, choose the contiguous 25-firm window with minimum endpoint spread.",
+    "close_call_window_start_zero_based_within_middle": 352,
+    "close_call_endpoint_spread": 0.07472206593278752,
+    "high_proxy_cutoff": 3.3703293510373786,
+    "low_proxy_cutoff": -3.0908992834975533
+  },
+  "released_panel": {
+    "path": "data/firm_panel.csv",
+    "rows": 75,
+    "note": "Financial inputs and proxy values derive from licensed data and are withheld from the public release. With them restored, scripts/prepare_firm_panel.py verifies the rounded values within an explicit rounding tolerance."
+  }
+}

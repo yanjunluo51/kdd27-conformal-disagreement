@@ -1,0 +1,30 @@
+{
+  "protocol": {
+    "seed": 20260628,
+    "models": [
+      "deepseek",
+      "gpt",
+      "qwen"
+    ],
+    "n_items": 30,
+    "n_observed_adopters": 10,
+    "n_controls": 20,
+    "gemini": "not available for this side audit"
+  },
+  "absolute": {
+    "auc": 0.5575,
+    "auc_ci": [
+      0.3375,
+      0.7675
+    ],
+    "size_adjusted_auc": 0.495
+  },
+  "pairwise": {
+    "auc": 0.485,
+    "auc_ci": [
+      0.27,
+      0.695
+    ],
+    "size_adjusted_auc": 0.325
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "RewardBench 2, 8-model panel, frozen votes. Decision=majority preference; swap=leave-one-model-out 7-model majority; avg over 8 swaps / worst-case=any swap.",
+  "sanity": {
+    "threshold": 0.25,
+    "coverage": 0.7523,
+    "accuracy": 0.9389
+  },
+  "selected": {
+    "n": 1980,
+    "avg_flip": 0.0,
+    "worstcase_flip": 0
+  },
+  "all_decidable": {
+    "n": 2410,
+    "avg_flip": 0.0,
+    "worstcase_flip": 0
+  },
+  "gold_accuracy": {
+    "swap_stable_n": 2410,
+    "swap_stable_acc": 0.8946,
+    "swap_unstable_n": 0,
+    "swap_unstable_acc": null
+  }
+}

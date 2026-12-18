@@ -1,0 +1,226 @@
+{
+ "absolute|T2": {
+  "ind": {
+   "cov": 0.6346,
+   "own_mass": 0.0221,
+   "exceed": 1,
+   "ind_mass": 0.0221,
+   "ind_rate": 0.025079100357118092
+  },
+  "mag": {
+   "cov": 0.6346,
+   "own_mass": 0.0221,
+   "exceed": 1,
+   "ind_mass": 0.0221,
+   "ind_rate": 0.025079100357118092
+  }
+ },
+ "absolute|T3": {
+  "ind": {
+   "cov": 0.2644,
+   "own_mass": 0.0037,
+   "exceed": 2,
+   "ind_mass": 0.0037,
+   "ind_rate": 0.004681792863209769
+  },
+  "mag": {
+   "cov": 0.5992,
+   "own_mass": 0.048875,
+   "exceed": 1,
+   "ind_mass": 0.0875,
+   "ind_rate": 0.14762003313000882
+  }
+ },
+ "absolute|T4": {
+  "ind": {
+   "cov": 0.17,
+   "own_mass": 0.00705,
+   "exceed": 7,
+   "ind_mass": 0.00705,
+   "ind_rate": 0.014985832230596628
+  },
+  "mag": {
+   "cov": 0.5434,
+   "own_mass": 0.045983333333333334,
+   "exceed": 0,
+   "ind_mass": 0.1009,
+   "ind_rate": 0.18939910943907948
+  }
+ },
+ "absolute|T5": {
+  "ind": {
+   "cov": 0.145,
+   "own_mass": 0.01585,
+   "exceed": 8,
+   "ind_mass": 0.01585,
+   "ind_rate": 0.04664743400538855
+  },
+  "mag": {
+   "cov": 0.43820000000000003,
+   "own_mass": 0.0399,
+   "exceed": 0,
+   "ind_mass": 0.0902,
+   "ind_rate": 0.20957451596606008
+  }
+ },
+ "absolute|T6": {
+  "ind": {
+   "cov": 0.1596,
+   "own_mass": 0.01985,
+   "exceed": 9,
+   "ind_mass": 0.01985,
+   "ind_rate": 0.05798022879446593
+  },
+  "mag": {
+   "cov": 0.4378,
+   "own_mass": 0.037020000000000004,
+   "exceed": 0,
+   "ind_mass": 0.09095,
+   "ind_rate": 0.21140481598187674
+  }
+ },
+ "absolute|T7": {
+  "ind": {
+   "cov": 0.1606,
+   "own_mass": 0.02565,
+   "exceed": 8,
+   "ind_mass": 0.02565,
+   "ind_rate": 0.08669690762886029
+  },
+  "mag": {
+   "cov": 0.39,
+   "own_mass": 0.033383333333333334,
+   "exceed": 0,
+   "ind_mass": 0.0863,
+   "ind_rate": 0.22687465517583552
+  }
+ },
+ "absolute|T8": {
+  "ind": {
+   "cov": 0.1596,
+   "own_mass": 0.0252,
+   "exceed": 6,
+   "ind_mass": 0.0252,
+   "ind_rate": 0.08507336743943887
+  },
+  "mag": {
+   "cov": 0.3856,
+   "own_mass": 0.03238571428571428,
+   "exceed": 0,
+   "ind_mass": 0.08415,
+   "ind_rate": 0.22315190957021433
+  }
+ },
+ "consistent_win|T2": {
+  "ind": {
+   "cov": 0.7538,
+   "own_mass": 0.03725,
+   "exceed": 0,
+   "ind_mass": 0.03725,
+   "ind_rate": 0.04618459095971631
+  },
+  "mag": {
+   "cov": 0.7538,
+   "own_mass": 0.03725,
+   "exceed": 0,
+   "ind_mass": 0.03725,
+   "ind_rate": 0.04618459095971631
+  }
+ },
+ "consistent_win|T3": {
+  "ind": {
+   "cov": 0.5748,
+   "own_mass": 0.040100000000000004,
+   "exceed": 12,
+   "ind_mass": 0.040100000000000004,
+   "ind_rate": 0.05705953365197754
+  },
+  "mag": {
+   "cov": 0.7052,
+   "own_mass": 0.039475,
+   "exceed": 0,
+   "ind_mass": 0.0769,
+   "ind_rate": 0.10860363115071016
+  }
+ },
+ "consistent_win|T4": {
+  "ind": {
+   "cov": 0.4142,
+   "own_mass": 0.028900000000000002,
+   "exceed": 9,
+   "ind_mass": 0.028900000000000002,
+   "ind_rate": 0.04936167867650066
+  },
+  "mag": {
+   "cov": 0.6088,
+   "own_mass": 0.030699999999999998,
+   "exceed": 0,
+   "ind_mass": 0.08650000000000001,
+   "ind_rate": 0.14178712243316538
+  }
+ },
+ "consistent_win|T5": {
+  "ind": {
+   "cov": 0.32380000000000003,
+   "own_mass": 0.028,
+   "exceed": 10,
+   "ind_mass": 0.028,
+   "ind_rate": 0.052928039076936134
+  },
+  "mag": {
+   "cov": 0.558,
+   "own_mass": 0.027987500000000002,
+   "exceed": 0,
+   "ind_mass": 0.101,
+   "ind_rate": 0.18199422729081205
+  }
+ },
+ "consistent_win|T6": {
+  "ind": {
+   "cov": 0.2962,
+   "own_mass": 0.03165,
+   "exceed": 11,
+   "ind_mass": 0.03165,
+   "ind_rate": 0.06978863588712074
+  },
+  "mag": {
+   "cov": 0.5152,
+   "own_mass": 0.024030000000000003,
+   "exceed": 0,
+   "ind_mass": 0.10315,
+   "ind_rate": 0.19989559697483458
+  }
+ },
+ "consistent_win|T7": {
+  "ind": {
+   "cov": 0.2806,
+   "own_mass": 0.03785,
+   "exceed": 9,
+   "ind_mass": 0.03785,
+   "ind_rate": 0.0971906408778268
+  },
+  "mag": {
+   "cov": 0.4608,
+   "own_mass": 0.02055,
+   "exceed": 0,
+   "ind_mass": 0.1031,
+   "ind_rate": 0.22439902114461904
+  }
+ },
+ "consistent_win|T8": {
+  "ind": {
+   "cov": 0.2798,
+   "own_mass": 0.0428,
+   "exceed": 11,
+   "ind_mass": 0.0428,
+   "ind_rate": 0.12226199608214915
+  },
+  "mag": {
+   "cov": 0.429,
+   "own_mass": 0.01831428571428571,
+   "exceed": 0,
+   "ind_mass": 0.1012,
+   "ind_rate": 0.23687836265042148
+  }
+ }
+}

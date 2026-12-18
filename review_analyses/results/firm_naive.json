@@ -1,0 +1,58 @@
+{
+ "absolute": {
+  "crc": {
+   "cov": 0.6346,
+   "mass": 0.0221,
+   "exceed": 1,
+   "thr_counts": {
+    "0.25": 59,
+    "0.0": 141
+   }
+  },
+  "uncorr": {
+   "cov": 0.784,
+   "mass": 0.05945,
+   "exceed": 10,
+   "thr_counts": {
+    "0.25": 170,
+    "0.0": 30
+   }
+  },
+  "naive": {
+   "cov": 0.8522,
+   "mass": 0.0765,
+   "exceed": 26,
+   "thr_counts": {
+    "0.25": 200
+   }
+  }
+ },
+ "consistent_win": {
+  "crc": {
+   "cov": 0.7538,
+   "mass": 0.03725,
+   "exceed": 0,
+   "thr_counts": {
+    "0.25": 152,
+    "0.0": 48
+   }
+  },
+  "uncorr": {
+   "cov": 0.8028,
+   "mass": 0.0495,
+   "exceed": 0,
+   "thr_counts": {
+    "0.25": 198,
+    "0.0": 2
+   }
+  },
+  "naive": {
+   "cov": 0.804,
+   "mass": 0.049800000000000004,
+   "exceed": 0,
+   "thr_counts": {
+    "0.25": 200
+   }
+  }
+ }
+}

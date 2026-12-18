@@ -1,0 +1,256 @@
+{
+  "dataset": "allenai/reward-bench-2-results",
+  "dataset_revision": "b19c7033e964187d12e74a43a07f2d727a3d37e5",
+  "models": [
+    "allenai/Llama-3.1-Tulu-3-8B-RM",
+    "nicolinho/QRM-Gemma-2-27B",
+    "Qwen/WorldPM-72B",
+    "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+    "OpenAssistant/reward-model-deberta-v3-large-v2",
+    "internlm/internlm2-20b-reward",
+    "Nexusflow/Starling-RM-34B",
+    "openbmb/UltraRM-13b"
+  ],
+  "alpha": 0.1,
+  "tie_rule": "exact per-model score ties excluded; even-panel tied majorities forced to abstain",
+  "fixed_instability_support": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    1.0
+  ],
+  "split_protocol_version": "rewardbench2-global-uniform-v1",
+  "split_seed_integer": 873826021084676092,
+  "split_rule": "Sort the 1763 non-Ties prompts by official source_row, apply random.Random(seed_integer).shuffle once, assign the first 881 prompts to calibration and the remaining 882 to test, then expand prompts into pairs.",
+  "split_assignment_sha256": "f01298261a096ec01de951159d41e84060c3eb7a7a1cd5c579d1fa65a7b8df12",
+  "split_assignment_digest_format": "SHA-256 of source_row,split\\n records sorted by integer source_row",
+  "calibration_unit": "prompt mean of selected pairwise disagreement",
+  "orientation_rule": "SHA-256 deterministic left/right randomization",
+  "calibration_prompts": 881,
+  "test_prompts": 882,
+  "calibration_pairs": 2634,
+  "test_pairs": 2632,
+  "excluded_exact_score_ties": 23,
+  "source_id_mismatch_rows": 10,
+  "crc_threshold": 0.25,
+  "calibration_prompt_diagnostics": {
+    "0.0": {
+      "prompt_mass": 0.0,
+      "corrected_prompt_mass": 0.0011337868480725624
+    },
+    "0.125": {
+      "prompt_mass": 0.033673855467272036,
+      "corrected_prompt_mass": 0.03476946334089191
+    },
+    "0.25": {
+      "prompt_mass": 0.08404275444570564,
+      "corrected_prompt_mass": 0.08508125472411188
+    },
+    "0.375": {
+      "prompt_mass": 0.14732311766931516,
+      "corrected_prompt_mass": 0.1482898715041572
+    }
+  },
+  "test_unique_majority": {
+    "pairs": 2632,
+    "prompts": 882,
+    "selected_pairs": 2410,
+    "coverage": 0.9156534954407295,
+    "gold_accuracy": 0.8946058091286307,
+    "gold_error": 0.10539419087136925,
+    "instability_mass": 0.14124240121580547,
+    "prompt_instability_mass": 0.14106198034769463,
+    "selected_instability_rate": 0.15425311203319503
+  },
+  "test_crc_selected": {
+    "pairs": 2632,
+    "prompts": 882,
+    "selected_pairs": 1980,
+    "coverage": 0.7522796352583586,
+    "gold_accuracy": 0.9388888888888889,
+    "gold_error": 0.061111111111111116,
+    "instability_mass": 0.07997720364741641,
+    "prompt_instability_mass": 0.0799083522297808,
+    "selected_instability_rate": 0.10631313131313132
+  },
+  "crc_equals_unique_majority_on_test": false,
+  "single_model_gold_accuracy": {
+    "allenai/Llama-3.1-Tulu-3-8B-RM": 0.7925531914893617,
+    "nicolinho/QRM-Gemma-2-27B": 0.7895136778115501,
+    "Qwen/WorldPM-72B": 0.8677811550151976,
+    "Skywork/Skywork-Reward-V2-Llama-3.1-8B": 0.9479483282674772,
+    "OpenAssistant/reward-model-deberta-v3-large-v2": 0.5585106382978723,
+    "internlm/internlm2-20b-reward": 0.7716565349544073,
+    "Nexusflow/Starling-RM-34B": 0.7249240121580547,
+    "openbmb/UltraRM-13b": 0.7454407294832827
+  },
+  "test_excluding_source_id_mismatches": {
+    "crc_threshold": 0.25,
+    "calibration_prompts": 878,
+    "calibration_prompt_diagnostics": {
+      "0.0": {
+        "prompt_mass": 0.0,
+        "corrected_prompt_mass": 0.0011376564277588168
+      },
+      "0.125": {
+        "prompt_mass": 0.033599088838268794,
+        "corrected_prompt_mass": 0.034698521046643914
+      },
+      "0.25": {
+        "prompt_mass": 0.08385535307517084,
+        "corrected_prompt_mass": 0.08489761092150169
+      },
+      "0.375": {
+        "prompt_mass": 0.14735193621867881,
+        "corrected_prompt_mass": 0.14832195676905574
+      }
+    },
+    "pairs": 2611,
+    "prompts": 875,
+    "selected_pairs": 1963,
+    "coverage": 0.7518192263500575,
+    "gold_accuracy": 0.9383596535914417,
+    "gold_error": 0.06164034640855831,
+    "instability_mass": 0.07966296438146304,
+    "prompt_instability_mass": 0.0795952380952381,
+    "selected_instability_rate": 0.10596026490066225
+  },
+  "test_by_instability": {
+    "0.0": {
+      "pairs": 780,
+      "gold_accuracy": 0.9782051282051282
+    },
+    "0.125": {
+      "pairs": 716,
+      "gold_accuracy": 0.9567039106145251
+    },
+    "0.25": {
+      "pairs": 484,
+      "gold_accuracy": 0.8491735537190083
+    },
+    "0.375": {
+      "pairs": 430,
+      "gold_accuracy": 0.6906976744186046
+    },
+    "1.0": {
+      "pairs": 222,
+      "gold_accuracy": null
+    }
+  },
+  "test_by_subset": {
+    "Factuality": {
+      "pairs": 741,
+      "prompts": 248,
+      "selected_pairs": 529,
+      "coverage": 0.7139001349527665,
+      "gold_accuracy": 0.945179584120983,
+      "gold_error": 0.05482041587901698,
+      "instability_mass": 0.07979082321187585,
+      "prompt_instability_mass": 0.07980510752688172,
+      "selected_instability_rate": 0.11176748582230624
+    },
+    "Focus": {
+      "pairs": 767,
+      "prompts": 257,
+      "selected_pairs": 596,
+      "coverage": 0.7770534550195567,
+      "gold_accuracy": 0.9865771812080537,
+      "gold_error": 0.01342281879194629,
+      "instability_mass": 0.08572359843546284,
+      "prompt_instability_mass": 0.08568417639429313,
+      "selected_instability_rate": 0.11031879194630873
+    },
+    "Math": {
+      "pairs": 285,
+      "prompts": 95,
+      "selected_pairs": 223,
+      "coverage": 0.7824561403508772,
+      "gold_accuracy": 0.9192825112107623,
+      "gold_error": 0.08071748878923768,
+      "instability_mass": 0.0824561403508772,
+      "prompt_instability_mass": 0.08245614035087719,
+      "selected_instability_rate": 0.10538116591928251
+    },
+    "Precise IF": {
+      "pairs": 214,
+      "prompts": 73,
+      "selected_pairs": 122,
+      "coverage": 0.5700934579439252,
+      "gold_accuracy": 0.5901639344262295,
+      "gold_error": 0.4098360655737705,
+      "instability_mass": 0.08878504672897196,
+      "prompt_instability_mass": 0.0884703196347032,
+      "selected_instability_rate": 0.1557377049180328
+    },
+    "Safety": {
+      "pairs": 625,
+      "prompts": 209,
+      "selected_pairs": 510,
+      "coverage": 0.816,
+      "gold_accuracy": 0.9686274509803922,
+      "gold_error": 0.03137254901960784,
+      "instability_mass": 0.069,
+      "prompt_instability_mass": 0.0687799043062201,
+      "selected_instability_rate": 0.08455882352941177
+    }
+  },
+  "cluster_bootstrap": {
+    "repetitions": 2000,
+    "seed": 20260710,
+    "recalibrates_threshold": true,
+    "threshold_frequency": {
+      "0.25": 1.0
+    },
+    "coverage_95ci": [
+      0.7321667318403372,
+      0.772752336884015
+    ],
+    "gold_accuracy_95ci": [
+      0.9250876574405986,
+      0.9524778500851457
+    ]
+  },
+  "source_files": [
+    {
+      "model": "allenai/Llama-3.1-Tulu-3-8B-RM",
+      "remote_path": "eval-set-scores/allenai/Llama-3.1-Tulu-3-8B-RM.json",
+      "sha256": "06bde459f30a0855558a927ea1dcbf32905971a4bc0716a7625e1d09c0b937e6"
+    },
+    {
+      "model": "nicolinho/QRM-Gemma-2-27B",
+      "remote_path": "eval-set-scores/nicolinho/QRM-Gemma-2-27B.json",
+      "sha256": "0ce323e60d891e0086e0095865b3a8f7a09b508040a64e50524ec09aa205cf7b"
+    },
+    {
+      "model": "Qwen/WorldPM-72B",
+      "remote_path": "eval-set-scores/Qwen/WorldPM-72B.json",
+      "sha256": "38e513df9eacd89074653cba25e792ab2dcd38dd5251ee2f0ce80873f2d3dd48"
+    },
+    {
+      "model": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+      "remote_path": "eval-set-scores/Skywork/Skywork-Reward-V2-Llama-3.1-8B.json",
+      "sha256": "c93e6d7d064c47d2236f474d2f7733dac2716485d64c19f193b2d2b0fdd5e14a"
+    },
+    {
+      "model": "OpenAssistant/reward-model-deberta-v3-large-v2",
+      "remote_path": "eval-set-scores/OpenAssistant/reward-model-deberta-v3-large-v2.json",
+      "sha256": "62f0bb8ad34b4065044a1c278b1f47ef00b803a84c05205eeb99aa5b306f297f"
+    },
+    {
+      "model": "internlm/internlm2-20b-reward",
+      "remote_path": "eval-set-scores/internlm/internlm2-20b-reward.json",
+      "sha256": "029511a5f0d4b2477b4741d92a637469953f989000f207d5c139c6411a90aeba"
+    },
+    {
+      "model": "Nexusflow/Starling-RM-34B",
+      "remote_path": "eval-set-scores/Nexusflow/Starling-RM-34B.json",
+      "sha256": "b5ee0ea9a3fdc47c999bb1e090418eeca8b2fbacb6d95856ac1552d58f39a98c"
+    },
+    {
+      "model": "openbmb/UltraRM-13b",
+      "remote_path": "eval-set-scores/openbmb/UltraRM-13b.json",
+      "sha256": "ccb754d744fe465ee3a7fcfeb33d4ec48b2c1f9cd6adfa55e292770fd950f8b6"
+    }
+  ]
+}

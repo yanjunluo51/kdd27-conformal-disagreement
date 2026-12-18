@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+*.part
+annotation/coordinator/
+annotation/blind_study/
+rb1_audit/data/

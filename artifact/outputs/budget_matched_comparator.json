@@ -1,0 +1,485 @@
+{
+  "protocol": {
+    "seed": 20260628,
+    "splits": 200,
+    "ridge": 0.1,
+    "api_calls": 0,
+    "anchor_grid": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16,
+      25
+    ],
+    "absolute_calls": 300,
+    "full_sparse_reference": "25 anchors corresponds to the manuscript fixed-split deployment."
+  },
+  "curve": [
+    {
+      "anchors": 1,
+      "deployment_calls": 2800,
+      "multiplier_vs_absolute": 9.333333333333334,
+      "coverage": 0.3194,
+      "coverage_split_interval": [
+        0.0,
+        0.72
+      ],
+      "mass": 0.00645,
+      "mass_split_interval": [
+        0.0,
+        0.03
+      ],
+      "rate": 0.028439036564635988,
+      "rate_split_interval": [
+        0.0,
+        0.25
+      ],
+      "threshold": 0.21375,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.11975799192458869,
+        "panel_flip": 0.18615965203097556,
+        "panel_scorable_fraction": 0.4596,
+        "certified_coverage": 0.3522,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.8823529411764706
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 7892,
+      "scorable_target_model_fits": 32108,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 2708,
+      "forced_abstention_test_items": 2702,
+      "forced_abstention_item_fraction": 0.541
+    },
+    {
+      "anchors": 2,
+      "deployment_calls": 3200,
+      "multiplier_vs_absolute": 10.666666666666666,
+      "coverage": 0.5608,
+      "coverage_split_interval": [
+        0.12,
+        0.92
+      ],
+      "mass": 0.02895,
+      "mass_split_interval": [
+        0.0,
+        0.09
+      ],
+      "rate": 0.045606564965849944,
+      "rate_split_interval": [
+        0.0,
+        0.15384615384615385
+      ],
+      "threshold": 0.16625,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.12701066671461503,
+        "panel_flip": 0.24143727728791078,
+        "panel_scorable_fraction": 0.8202,
+        "certified_coverage": 0.54465,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.5882352941176471
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 2158,
+      "scorable_target_model_fits": 37842,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 986,
+      "forced_abstention_test_items": 899,
+      "forced_abstention_item_fraction": 0.1885
+    },
+    {
+      "anchors": 3,
+      "deployment_calls": 3600,
+      "multiplier_vs_absolute": 12.0,
+      "coverage": 0.613,
+      "coverage_split_interval": [
+        0.2,
+        0.92
+      ],
+      "mass": 0.03125,
+      "mass_split_interval": [
+        0.0,
+        0.11
+      ],
+      "rate": 0.04278212972798802,
+      "rate_split_interval": [
+        0.0,
+        0.1388888888888889
+      ],
+      "threshold": 0.13125,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.12977288636398376,
+        "panel_flip": 0.2517935111431023,
+        "panel_scorable_fraction": 0.939,
+        "certified_coverage": 0.5760500000000001,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.5
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 706,
+      "scorable_target_model_fits": 39294,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 367,
+      "forced_abstention_test_items": 305,
+      "forced_abstention_item_fraction": 0.0672
+    },
+    {
+      "anchors": 4,
+      "deployment_calls": 4000,
+      "multiplier_vs_absolute": 13.333333333333334,
+      "coverage": 0.6554,
+      "coverage_split_interval": [
+        0.32,
+        0.96
+      ],
+      "mass": 0.03125,
+      "mass_split_interval": [
+        0.0,
+        0.11
+      ],
+      "rate": 0.039589990990261885,
+      "rate_split_interval": [
+        0.0,
+        0.125
+      ],
+      "threshold": 0.12375,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.11102187893091152,
+        "panel_flip": 0.25590365847920193,
+        "panel_scorable_fraction": 0.9798,
+        "certified_coverage": 0.60625,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.391304347826087
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 214,
+      "scorable_target_model_fits": 39786,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 110,
+      "forced_abstention_test_items": 101,
+      "forced_abstention_item_fraction": 0.0211
+    },
+    {
+      "anchors": 6,
+      "deployment_calls": 4800,
+      "multiplier_vs_absolute": 16.0,
+      "coverage": 0.6622,
+      "coverage_split_interval": [
+        0.32,
+        0.92
+      ],
+      "mass": 0.0282,
+      "mass_split_interval": [
+        0.0,
+        0.1
+      ],
+      "rate": 0.03516765720659667,
+      "rate_split_interval": [
+        0.0,
+        0.11904761904761904
+      ],
+      "threshold": 0.115,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.10772977060512774,
+        "panel_flip": 0.2508917160737813,
+        "panel_scorable_fraction": 0.9966,
+        "certified_coverage": 0.62315,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.35
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 40,
+      "scorable_target_model_fits": 39960,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 23,
+      "forced_abstention_test_items": 17,
+      "forced_abstention_item_fraction": 0.004
+    },
+    {
+      "anchors": 8,
+      "deployment_calls": 5600,
+      "multiplier_vs_absolute": 18.666666666666668,
+      "coverage": 0.6938,
+      "coverage_split_interval": [
+        0.4,
+        0.92
+      ],
+      "mass": 0.0316,
+      "mass_split_interval": [
+        0.0,
+        0.11
+      ],
+      "rate": 0.038547827378272254,
+      "rate_split_interval": [
+        0.0,
+        0.11956521739130435
+      ],
+      "threshold": 0.13125,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.09938027628121307,
+        "panel_flip": 0.24520208333333335,
+        "panel_scorable_fraction": 0.9996,
+        "certified_coverage": 0.6376000000000001,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.32
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 8,
+      "scorable_target_model_fits": 39992,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 6,
+      "forced_abstention_test_items": 2,
+      "forced_abstention_item_fraction": 0.0008
+    },
+    {
+      "anchors": 12,
+      "deployment_calls": 7200,
+      "multiplier_vs_absolute": 24.0,
+      "coverage": 0.7312,
+      "coverage_split_interval": [
+        0.44,
+        0.96
+      ],
+      "mass": 0.035250000000000004,
+      "mass_split_interval": [
+        0.0,
+        0.09
+      ],
+      "rate": 0.04327137419725882,
+      "rate_split_interval": [
+        0.0,
+        0.109375
+      ],
+      "threshold": 0.1575,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.08843824933698949,
+        "panel_flip": 0.24180000000000001,
+        "panel_scorable_fraction": 1.0,
+        "certified_coverage": 0.65535,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.2857142857142857
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 0,
+      "scorable_target_model_fits": 40000,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 0,
+      "forced_abstention_test_items": 0,
+      "forced_abstention_item_fraction": 0.0
+    },
+    {
+      "anchors": 16,
+      "deployment_calls": 8800,
+      "multiplier_vs_absolute": 29.333333333333332,
+      "coverage": 0.7546,
+      "coverage_split_interval": [
+        0.52,
+        0.96
+      ],
+      "mass": 0.03905,
+      "mass_split_interval": [
+        0.0,
+        0.09
+      ],
+      "rate": 0.04881528540954902,
+      "rate_split_interval": [
+        0.0,
+        0.1125
+      ],
+      "threshold": 0.18375,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.08529235091753305,
+        "panel_flip": 0.24365,
+        "panel_scorable_fraction": 1.0,
+        "certified_coverage": 0.6637,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.2857142857142857
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 0,
+      "scorable_target_model_fits": 40000,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 0,
+      "forced_abstention_test_items": 0,
+      "forced_abstention_item_fraction": 0.0
+    },
+    {
+      "anchors": 25,
+      "deployment_calls": 12400,
+      "multiplier_vs_absolute": 41.333333333333336,
+      "coverage": 0.776,
+      "coverage_split_interval": [
+        0.56,
+        0.96
+      ],
+      "mass": 0.0413,
+      "mass_split_interval": [
+        0.0,
+        0.09
+      ],
+      "rate": 0.050912526498446964,
+      "rate_split_interval": [
+        0.0,
+        0.10714285714285714
+      ],
+      "threshold": 0.205,
+      "empty_certificate_frequency": 0.0,
+      "splits": 200,
+      "vendor_swap": {
+        "certified_flip": 0.0790492631404842,
+        "panel_flip": 0.2392,
+        "panel_scorable_fraction": 1.0,
+        "certified_coverage": 0.67205,
+        "empty_certificate_frequency": 0,
+        "certified_flip_split_interval": [
+          0,
+          0.28
+        ]
+      },
+      "total_target_model_fits": 40000,
+      "unscorable_target_model_fits": 0,
+      "scorable_target_model_fits": 40000,
+      "all_scorable_target_fits_converged": true,
+      "failed_scorable_target_fits": 0,
+      "forced_abstention_calibration_items": 0,
+      "forced_abstention_test_items": 0,
+      "forced_abstention_item_fraction": 0.0
+    }
+  ],
+  "first_above_absolute": {
+    "anchors": 4,
+    "deployment_calls": 4000,
+    "multiplier_vs_absolute": 13.333333333333334,
+    "coverage": 0.6554,
+    "coverage_split_interval": [
+      0.32,
+      0.96
+    ],
+    "mass": 0.03125,
+    "mass_split_interval": [
+      0.0,
+      0.11
+    ],
+    "rate": 0.039589990990261885,
+    "rate_split_interval": [
+      0.0,
+      0.125
+    ],
+    "threshold": 0.12375,
+    "empty_certificate_frequency": 0.0,
+    "splits": 200,
+    "vendor_swap": {
+      "certified_flip": 0.11102187893091152,
+      "panel_flip": 0.25590365847920193,
+      "panel_scorable_fraction": 0.9798,
+      "certified_coverage": 0.60625,
+      "empty_certificate_frequency": 0,
+      "certified_flip_split_interval": [
+        0,
+        0.391304347826087
+      ]
+    },
+    "total_target_model_fits": 40000,
+    "unscorable_target_model_fits": 214,
+    "scorable_target_model_fits": 39786,
+    "all_scorable_target_fits_converged": true,
+    "failed_scorable_target_fits": 0,
+    "forced_abstention_calibration_items": 110,
+    "forced_abstention_test_items": 101,
+    "forced_abstention_item_fraction": 0.0211
+  },
+  "first_within_two_coverage_points_of_25_anchors": {
+    "anchors": 25,
+    "deployment_calls": 12400,
+    "multiplier_vs_absolute": 41.333333333333336,
+    "coverage": 0.776,
+    "coverage_split_interval": [
+      0.56,
+      0.96
+    ],
+    "mass": 0.0413,
+    "mass_split_interval": [
+      0.0,
+      0.09
+    ],
+    "rate": 0.050912526498446964,
+    "rate_split_interval": [
+      0.0,
+      0.10714285714285714
+    ],
+    "threshold": 0.205,
+    "empty_certificate_frequency": 0.0,
+    "splits": 200,
+    "vendor_swap": {
+      "certified_flip": 0.0790492631404842,
+      "panel_flip": 0.2392,
+      "panel_scorable_fraction": 1.0,
+      "certified_coverage": 0.67205,
+      "empty_certificate_frequency": 0,
+      "certified_flip_split_interval": [
+        0,
+        0.28
+      ]
+    },
+    "total_target_model_fits": 40000,
+    "unscorable_target_model_fits": 0,
+    "scorable_target_model_fits": 40000,
+    "all_scorable_target_fits_converged": true,
+    "failed_scorable_target_fits": 0,
+    "forced_abstention_calibration_items": 0,
+    "forced_abstention_test_items": 0,
+    "forced_abstention_item_fraction": 0.0
+  }
+}

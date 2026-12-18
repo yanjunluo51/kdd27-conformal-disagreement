@@ -1,0 +1,43 @@
+{
+  "providers": [
+    "deepseek",
+    "gpt",
+    "qwen"
+  ],
+  "repeats": 3,
+  "statuses": {
+    "ok": 1755
+  },
+  "completed_calls": 1755,
+  "estimated_usd": 0.383615,
+  "estimated_usd_by_provider": {
+    "deepseek": 0.01103,
+    "gpt": 0.27513,
+    "qwen": 0.097455
+  },
+  "token_usage": {
+    "deepseek": {
+      "prompt_tokens": 72933,
+      "completion_tokens": 2925
+    },
+    "gpt": {
+      "prompt_tokens": 88992,
+      "completion_tokens": 5265
+    },
+    "qwen": {
+      "prompt_tokens": 85755,
+      "completion_tokens": 2925
+    }
+  },
+  "absolute": {
+    "groups": 225,
+    "all_repeats_equal_rate": 0.942222,
+    "mean_score_range": 0.071111,
+    "frozen_exact_match_rate": 0.928889
+  },
+  "pairwise": {
+    "groups": 360,
+    "all_repeats_equal_rate": 0.955556,
+    "frozen_exact_match_rate": 0.963889
+  }
+}

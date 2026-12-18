@@ -1,0 +1,3610 @@
+{
+  "analysis": "finite-sample feasibility of reference-frozen CRC",
+  "seed": 20260713,
+  "alpha": 0.1,
+  "selection_uses_gold": false,
+  "calibration_sizes_are_nested_prefixes": true,
+  "repetitions_per_configuration": 1000,
+  "test_n": 200,
+  "model_counts": [
+    4,
+    6,
+    8,
+    12
+  ],
+  "tier_counts": [
+    2,
+    3,
+    4
+  ],
+  "calibration_sizes": [
+    25,
+    50,
+    100,
+    200
+  ],
+  "shared_outcome_probabilities": [
+    0.0,
+    0.6
+  ],
+  "hard_share": 0.3,
+  "easy_error": 0.05,
+  "hard_error": 0.4,
+  "rows": [
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.746735,
+        "median": 0.6775,
+        "min": 0.505,
+        "max": 0.955
+      },
+      "mass": {
+        "mean": 0.03273875,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.09125
+      },
+      "rate": {
+        "mean": 0.03693105052271049,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.09972677595628415
+      },
+      "mass_monte_carlo_se": 0.0010877584310598756,
+      "mass_plus_three_se": 0.036002025293179626,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 2.938,
+      "threshold_frequency": {
+        "0.0": 0.518,
+        "0.25": 0.482
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83725,
+        "median": 0.88,
+        "min": 0.545,
+        "max": 0.955
+      },
+      "mass": {
+        "mean": 0.0553675,
+        "median": 0.065,
+        "min": 0.0,
+        "max": 0.10625
+      },
+      "rate": {
+        "mean": 0.062461773447119305,
+        "median": 0.07386363636363637,
+        "min": 0.0,
+        "max": 0.11125654450261781
+      },
+      "mass_monte_carlo_se": 0.0008588852528875016,
+      "mass_plus_three_se": 0.057944155758662505,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 2.996,
+      "threshold_frequency": {
+        "0.0": 0.183,
+        "0.25": 0.817
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.88014,
+        "median": 0.885,
+        "min": 0.555,
+        "max": 0.955
+      },
+      "mass": {
+        "mean": 0.06609,
+        "median": 0.0675,
+        "min": 0.0,
+        "max": 0.10625
+      },
+      "rate": {
+        "mean": 0.07455155796177035,
+        "median": 0.07586777688603531,
+        "min": 0.0,
+        "max": 0.11125654450261781
+      },
+      "mass_monte_carlo_se": 0.000409994659258655,
+      "mass_plus_three_se": 0.06731998397777596,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3,
+      "threshold_frequency": {
+        "0.0": 0.024,
+        "0.25": 0.976
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.886665,
+        "median": 0.885,
+        "min": 0.815,
+        "max": 0.955
+      },
+      "mass": {
+        "mean": 0.06772125,
+        "median": 0.0675,
+        "min": 0.04625,
+        "max": 0.10625
+      },
+      "rate": {
+        "mean": 0.07638247158254513,
+        "median": 0.07608695652173914,
+        "min": 0.052486187845303865,
+        "max": 0.11125654450261781
+      },
+      "mass_monte_carlo_se": 0.00024861248783318715,
+      "mass_plus_three_se": 0.06846708746349955,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3,
+      "threshold_frequency": {
+        "0.25": 1.0
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.904985,
+        "median": 0.94,
+        "min": 0.67,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.03929375,
+        "median": 0.04625,
+        "min": 0.0,
+        "max": 0.0725
+      },
+      "rate": {
+        "mean": 0.04166702735753727,
+        "median": 0.04907470001690045,
+        "min": 0.0,
+        "max": 0.07591623036649214
+      },
+      "mass_monte_carlo_se": 0.000642719018058182,
+      "mass_plus_three_se": 0.04122190705417455,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 2.78,
+      "threshold_frequency": {
+        "0.0": 0.196,
+        "0.25": 0.804
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.941035,
+        "median": 0.945,
+        "min": 0.695,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.04830625,
+        "median": 0.04875,
+        "min": 0.0,
+        "max": 0.0725
+      },
+      "rate": {
+        "mean": 0.05123235363412758,
+        "median": 0.05160886818495514,
+        "min": 0.0,
+        "max": 0.07591623036649214
+      },
+      "mass_monte_carlo_se": 0.0002628366537301144,
+      "mass_plus_three_se": 0.049094759961190344,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 2.945,
+      "threshold_frequency": {
+        "0.0": 0.01,
+        "0.25": 0.99
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9430149999999999,
+        "median": 0.945,
+        "min": 0.885,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.04880125,
+        "median": 0.04875,
+        "min": 0.02875,
+        "max": 0.0725
+      },
+      "rate": {
+        "mean": 0.05175569880342181,
+        "median": 0.05181347150259067,
+        "min": 0.030263157894736843,
+        "max": 0.07591623036649214
+      },
+      "mass_monte_carlo_se": 0.00021424538973925325,
+      "mass_plus_three_se": 0.04944398616921776,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 2.998,
+      "threshold_frequency": {
+        "0.25": 1.0
+      }
+    },
+    {
+      "M": 4,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9430149999999999,
+        "median": 0.945,
+        "min": 0.885,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.04880125,
+        "median": 0.04875,
+        "min": 0.02875,
+        "max": 0.0725
+      },
+      "rate": {
+        "mean": 0.05175569880342181,
+        "median": 0.05181347150259067,
+        "min": 0.030263157894736843,
+        "max": 0.07591623036649214
+      },
+      "mass_monte_carlo_se": 0.00021424538973925325,
+      "mass_plus_three_se": 0.04944398616921776,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3,
+      "threshold_frequency": {
+        "0.25": 1.0
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.76832,
+        "median": 0.84,
+        "min": 0.51,
+        "max": 0.935
+      },
+      "mass": {
+        "mean": 0.04229625,
+        "median": 0.05875,
+        "min": 0.0,
+        "max": 0.1
+      },
+      "rate": {
+        "mean": 0.048756099680471385,
+        "median": 0.06824788583509514,
+        "min": 0.0,
+        "max": 0.11494252873563218
+      },
+      "mass_monte_carlo_se": 0.0010846553141842289,
+      "mass_plus_three_se": 0.04555021594255269,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.469,
+      "threshold_frequency": {
+        "0.0": 0.381,
+        "0.25": 0.246,
+        "0.5": 0.373
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.85,
+        "median": 0.87,
+        "min": 0.52,
+        "max": 0.94
+      },
+      "mass": {
+        "mean": 0.06500375,
+        "median": 0.06875,
+        "min": 0.0,
+        "max": 0.1025
+      },
+      "rate": {
+        "mean": 0.07461260418714342,
+        "median": 0.07913135593220338,
+        "min": 0.0,
+        "max": 0.11918604651162791
+      },
+      "mass_monte_carlo_se": 0.0006803390953945115,
+      "mass_plus_three_se": 0.06704476728618353,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.787,
+      "threshold_frequency": {
+        "0.0": 0.077,
+        "0.25": 0.256,
+        "0.5": 0.667
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.87467,
+        "median": 0.875,
+        "min": 0.64,
+        "max": 0.945
+      },
+      "mass": {
+        "mean": 0.0729,
+        "median": 0.07375,
+        "min": 0.0,
+        "max": 0.1025
+      },
+      "rate": {
+        "mean": 0.08325567985488312,
+        "median": 0.08333333333333333,
+        "min": 0.0,
+        "max": 0.11918604651162791
+      },
+      "mass_monte_carlo_se": 0.0003290300301807736,
+      "mass_plus_three_se": 0.07388709009054233,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.942,
+      "threshold_frequency": {
+        "0.0": 0.002,
+        "0.25": 0.096,
+        "0.5": 0.902
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.877565,
+        "median": 0.875,
+        "min": 0.8,
+        "max": 0.945
+      },
+      "mass": {
+        "mean": 0.0742325,
+        "median": 0.07375,
+        "min": 0.04375,
+        "max": 0.1025
+      },
+      "rate": {
+        "mean": 0.0845751185723013,
+        "median": 0.08428571428571428,
+        "min": 0.05142857142857143,
+        "max": 0.11918604651162791
+      },
+      "mass_monte_carlo_se": 0.00029107889080225423,
+      "mass_plus_three_se": 0.07510573667240678,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.999,
+      "threshold_frequency": {
+        "0.25": 0.017,
+        "0.5": 0.983
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.89834,
+        "median": 0.93,
+        "min": 0.645,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.042665,
+        "median": 0.05,
+        "min": 0.0,
+        "max": 0.07625
+      },
+      "rate": {
+        "mean": 0.04567650008158422,
+        "median": 0.05298913043478261,
+        "min": 0.0,
+        "max": 0.08111702127659574
+      },
+      "mass_monte_carlo_se": 0.0006662073492781599,
+      "mass_plus_three_se": 0.04466362204783448,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.048,
+      "threshold_frequency": {
+        "0.0": 0.178,
+        "0.25": 0.1,
+        "0.5": 0.722
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.93318,
+        "median": 0.935,
+        "min": 0.645,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.05202375,
+        "median": 0.0525,
+        "min": 0.0,
+        "max": 0.07625
+      },
+      "rate": {
+        "mean": 0.055640910219523755,
+        "median": 0.05570652173913043,
+        "min": 0.0,
+        "max": 0.08111702127659574
+      },
+      "mass_monte_carlo_se": 0.00028539437343067203,
+      "mass_plus_three_se": 0.052879933120292016,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.364,
+      "threshold_frequency": {
+        "0.0": 0.008,
+        "0.25": 0.022,
+        "0.5": 0.97
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.935195,
+        "median": 0.935,
+        "min": 0.88,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.05259125,
+        "median": 0.0525,
+        "min": 0.0275,
+        "max": 0.07625
+      },
+      "rate": {
+        "mean": 0.0562374083633348,
+        "median": 0.05585106382978723,
+        "min": 0.0291005291005291,
+        "max": 0.08111702127659574
+      },
+      "mass_monte_carlo_se": 0.00024439305207268354,
+      "mass_plus_three_se": 0.05332442915621805,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.661,
+      "threshold_frequency": {
+        "0.25": 0.001,
+        "0.5": 0.999
+      }
+    },
+    {
+      "M": 4,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9352,
+        "median": 0.935,
+        "min": 0.88,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.05259375,
+        "median": 0.0525,
+        "min": 0.0275,
+        "max": 0.07625
+      },
+      "rate": {
+        "mean": 0.05623974371742684,
+        "median": 0.05585106382978723,
+        "min": 0.0291005291005291,
+        "max": 0.08111702127659574
+      },
+      "mass_monte_carlo_se": 0.00024439210490201694,
+      "mass_plus_three_se": 0.05332692631470605,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.866,
+      "threshold_frequency": {
+        "0.5": 1.0
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.77094,
+        "median": 0.835,
+        "min": 0.485,
+        "max": 0.935
+      },
+      "mass": {
+        "mean": 0.04329125,
+        "median": 0.0575,
+        "min": 0.0,
+        "max": 0.1075
+      },
+      "rate": {
+        "mean": 0.05018385516893031,
+        "median": 0.0677710843373494,
+        "min": 0.0,
+        "max": 0.11878453038674033
+      },
+      "mass_monte_carlo_se": 0.0010747482005717117,
+      "mass_plus_three_se": 0.04651549460171514,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 0.998,
+      "mean_distinct_calibration_levels": 3.581,
+      "threshold_frequency": {
+        "0.0": 0.36,
+        "0.25": 0.298,
+        "0.5": 0.342
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.8503,
+        "median": 0.865,
+        "min": 0.515,
+        "max": 0.94
+      },
+      "mass": {
+        "mean": 0.0657675,
+        "median": 0.07,
+        "min": 0.0,
+        "max": 0.10875
+      },
+      "rate": {
+        "mean": 0.07580718767512636,
+        "median": 0.07967032967032966,
+        "min": 0.0,
+        "max": 0.12083333333333333
+      },
+      "mass_monte_carlo_se": 0.0006512565384154149,
+      "mass_plus_three_se": 0.06772126961524626,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.841,
+      "threshold_frequency": {
+        "0.0": 0.061,
+        "0.25": 0.304,
+        "0.5": 0.635
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.872115,
+        "median": 0.875,
+        "min": 0.57,
+        "max": 0.94
+      },
+      "mass": {
+        "mean": 0.07331875,
+        "median": 0.07375,
+        "min": 0.0,
+        "max": 0.10875
+      },
+      "rate": {
+        "mean": 0.08393576054221648,
+        "median": 0.08498007840113103,
+        "min": 0.0,
+        "max": 0.1257396449704142
+      },
+      "mass_monte_carlo_se": 0.00036355571608241314,
+      "mass_plus_three_se": 0.07440941714824724,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.978,
+      "threshold_frequency": {
+        "0.0": 0.002,
+        "0.25": 0.132,
+        "0.5": 0.866
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.87684,
+        "median": 0.88,
+        "min": 0.77,
+        "max": 0.94
+      },
+      "mass": {
+        "mean": 0.0755675,
+        "median": 0.07625,
+        "min": 0.05,
+        "max": 0.10875
+      },
+      "rate": {
+        "mean": 0.08617771410744104,
+        "median": 0.08615819209039548,
+        "min": 0.058333333333333334,
+        "max": 0.1257396449704142
+      },
+      "mass_monte_carlo_se": 0.0003044801338378284,
+      "mass_plus_three_se": 0.07648094040151349,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4,
+      "threshold_frequency": {
+        "0.25": 0.026,
+        "0.5": 0.974
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.89954,
+        "median": 0.925,
+        "min": 0.64,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.04467125,
+        "median": 0.05,
+        "min": 0.0,
+        "max": 0.0825
+      },
+      "rate": {
+        "mean": 0.047988114086767765,
+        "median": 0.05452127659574468,
+        "min": 0.0,
+        "max": 0.09065934065934066
+      },
+      "mass_monte_carlo_se": 0.000654429533220691,
+      "mass_plus_three_se": 0.04663453859966207,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.109,
+      "threshold_frequency": {
+        "0.0": 0.157,
+        "0.25": 0.117,
+        "0.5": 0.726
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.93091,
+        "median": 0.935,
+        "min": 0.685,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.053385,
+        "median": 0.0525,
+        "min": 0.0,
+        "max": 0.0825
+      },
+      "rate": {
+        "mean": 0.057261722246548,
+        "median": 0.057004830917874394,
+        "min": 0.0,
+        "max": 0.09065934065934066
+      },
+      "mass_monte_carlo_se": 0.0002810451678758886,
+      "mass_plus_three_se": 0.05422813550362767,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.458,
+      "threshold_frequency": {
+        "0.0": 0.006,
+        "0.25": 0.025,
+        "0.5": 0.969
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.93241,
+        "median": 0.935,
+        "min": 0.87,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.05386125,
+        "median": 0.0525,
+        "min": 0.03125,
+        "max": 0.0825
+      },
+      "rate": {
+        "mean": 0.05775808887564472,
+        "median": 0.05722171044811601,
+        "min": 0.03439153439153439,
+        "max": 0.09065934065934066
+      },
+      "mass_monte_carlo_se": 0.0002477346026918139,
+      "mass_plus_three_se": 0.054604453808075444,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.726,
+      "threshold_frequency": {
+        "0.25": 0.002,
+        "0.5": 0.998
+      }
+    },
+    {
+      "M": 4,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.93243,
+        "median": 0.935,
+        "min": 0.87,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.05387125,
+        "median": 0.0525,
+        "min": 0.03125,
+        "max": 0.0825
+      },
+      "rate": {
+        "mean": 0.05776777322843419,
+        "median": 0.05722171044811601,
+        "min": 0.03439153439153439,
+        "max": 0.09065934065934066
+      },
+      "mass_monte_carlo_se": 0.0002474266677086231,
+      "mass_plus_three_se": 0.054613530003125875,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.93,
+      "threshold_frequency": {
+        "0.5": 1.0
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.77038,
+        "median": 0.765,
+        "min": 0.46,
+        "max": 0.955
+      },
+      "mass": {
+        "mean": 0.044025000000000016,
+        "median": 0.03916666666666669,
+        "min": 0.0,
+        "max": 0.11166666666666661
+      },
+      "rate": {
+        "mean": 0.055250799478670225,
+        "median": 0.05145413870246085,
+        "min": 0.0,
+        "max": 0.12204007285974498
+      },
+      "mass_monte_carlo_se": 0.000655967649694964,
+      "mass_plus_three_se": 0.04599290294908491,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 0.996,
+      "mean_distinct_calibration_levels": 3.865,
+      "threshold_frequency": {
+        "0.0": 0.042,
+        "0.16666666666666666": 0.819,
+        "0.3333333333333333": 0.139
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.808405,
+        "median": 0.775,
+        "min": 0.665,
+        "max": 0.965
+      },
+      "mass": {
+        "mean": 0.055075833333333345,
+        "median": 0.041666666666666685,
+        "min": 0.025,
+        "max": 0.11166666666666664
+      },
+      "rate": {
+        "mean": 0.06613257034239736,
+        "median": 0.05517241379310345,
+        "min": 0.03424657534246575,
+        "max": 0.1227106227106227
+      },
+      "mass_monte_carlo_se": 0.0007857099093109152,
+      "mass_plus_three_se": 0.05743296306126609,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.985,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.679,
+        "0.3333333333333333": 0.321
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.844125,
+        "median": 0.89,
+        "min": 0.665,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.0669825,
+        "median": 0.07666666666666666,
+        "min": 0.025,
+        "max": 0.11416666666666662
+      },
+      "rate": {
+        "mean": 0.0771584661456155,
+        "median": 0.08516505636070854,
+        "min": 0.03424657534246575,
+        "max": 0.12685185185185185
+      },
+      "mass_monte_carlo_se": 0.0008503179705661488,
+      "mass_plus_three_se": 0.06953345391169845,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.454,
+        "0.3333333333333333": 0.546
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.87308,
+        "median": 0.905,
+        "min": 0.695,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.07663416666666667,
+        "median": 0.08583333333333336,
+        "min": 0.025833333333333333,
+        "max": 0.11416666666666662
+      },
+      "rate": {
+        "mean": 0.0860947379220926,
+        "median": 0.09445929887106358,
+        "min": 0.03508771929824561,
+        "max": 0.12685185185185185
+      },
+      "mass_monte_carlo_se": 0.0007707819757620924,
+      "mass_plus_three_se": 0.07894651259395295,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.268,
+        "0.3333333333333333": 0.732
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.91906,
+        "median": 0.94,
+        "min": 0.615,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.04833166666666667,
+        "median": 0.04875,
+        "min": 0.0,
+        "max": 0.09166666666666666
+      },
+      "rate": {
+        "mean": 0.05165756703140427,
+        "median": 0.05051908533583926,
+        "min": 0.0,
+        "max": 0.09499136442141623
+      },
+      "mass_monte_carlo_se": 0.0005596135552505037,
+      "mass_plus_three_se": 0.05001050733241818,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.47,
+      "threshold_frequency": {
+        "0.0": 0.016,
+        "0.16666666666666666": 0.474,
+        "0.3333333333333333": 0.51
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9557249999999999,
+        "median": 0.965,
+        "min": 0.815,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.06000083333333332,
+        "median": 0.06249999999999999,
+        "min": 0.020833333333333325,
+        "max": 0.09166666666666666
+      },
+      "rate": {
+        "mean": 0.06247586648782561,
+        "median": 0.06462585034013606,
+        "min": 0.024224806201550386,
+        "max": 0.09499136442141623
+      },
+      "mass_monte_carlo_se": 0.00039920100711668004,
+      "mass_plus_three_se": 0.06119843635468336,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.795,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.13,
+        "0.3333333333333333": 0.87
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.966885,
+        "median": 0.97,
+        "min": 0.835,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.06372083333333332,
+        "median": 0.06333333333333332,
+        "min": 0.03000000000000001,
+        "max": 0.09166666666666666
+      },
+      "rate": {
+        "mean": 0.06588067168488157,
+        "median": 0.06597222222222222,
+        "min": 0.03409090909090909,
+        "max": 0.09499136442141623
+      },
+      "mass_monte_carlo_se": 0.0002544711605344816,
+      "mass_plus_three_se": 0.06448424681493677,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.963,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.009,
+        "0.3333333333333333": 0.991
+      }
+    },
+    {
+      "M": 6,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9678249999999999,
+        "median": 0.97,
+        "min": 0.915,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.06403416666666666,
+        "median": 0.06416666666666662,
+        "min": 0.03916666666666668,
+        "max": 0.09166666666666666
+      },
+      "rate": {
+        "mean": 0.0661664622486536,
+        "median": 0.06598984771573603,
+        "min": 0.04144620811287478,
+        "max": 0.09499136442141623
+      },
+      "mass_monte_carlo_se": 0.00023787426680011968,
+      "mass_plus_three_se": 0.06474778946706701,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.999,
+      "threshold_frequency": {
+        "0.3333333333333333": 1.0
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.77766,
+        "median": 0.76,
+        "min": 0.445,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.04993166666666668,
+        "median": 0.03916666666666669,
+        "min": 0.0,
+        "max": 0.1308333333333334
+      },
+      "rate": {
+        "mean": 0.06169129375737049,
+        "median": 0.0525684047496128,
+        "min": 0.0,
+        "max": 0.13904235727440148
+      },
+      "mass_monte_carlo_se": 0.0008295414547424662,
+      "mass_plus_three_se": 0.05242029103089408,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 0.995,
+      "mean_distinct_calibration_levels": 4.695,
+      "threshold_frequency": {
+        "0.0": 0.032,
+        "0.16666666666666666": 0.697,
+        "0.3333333333333333": 0.139,
+        "0.5": 0.054,
+        "0.6666666666666666": 0.078
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.834075,
+        "median": 0.86,
+        "min": 0.65,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.06890833333333334,
+        "median": 0.07500000000000001,
+        "min": 0.022499999999999996,
+        "max": 0.13583333333333333
+      },
+      "rate": {
+        "mean": 0.08042217207213619,
+        "median": 0.08707865168539325,
+        "min": 0.028846153846153844,
+        "max": 0.14764492753623187
+      },
+      "mass_monte_carlo_se": 0.000884546568002102,
+      "mass_plus_three_se": 0.07156197303733965,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.284,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.386,
+        "0.3333333333333333": 0.321,
+        "0.5": 0.136,
+        "0.6666666666666666": 0.157
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.870835,
+        "median": 0.885,
+        "min": 0.655,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.08242,
+        "median": 0.0858333333333333,
+        "min": 0.024166666666666666,
+        "max": 0.13583333333333333
+      },
+      "rate": {
+        "mean": 0.09341646851346376,
+        "median": 0.09722222222222221,
+        "min": 0.033105022831050226,
+        "max": 0.14764492753623187
+      },
+      "mass_monte_carlo_se": 0.0007272476578322471,
+      "mass_plus_three_se": 0.08460174297349674,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.743,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.142,
+        "0.3333333333333333": 0.396,
+        "0.5": 0.227,
+        "0.6666666666666666": 0.235
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.891955,
+        "median": 0.895,
+        "min": 0.68,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.09045583333333333,
+        "median": 0.09083333333333332,
+        "min": 0.025,
+        "max": 0.13333333333333333
+      },
+      "rate": {
+        "mean": 0.10106263601750948,
+        "median": 0.10127180736252203,
+        "min": 0.03571428571428571,
+        "max": 0.14184397163120566
+      },
+      "mass_monte_carlo_se": 0.0005026980584574264,
+      "mass_plus_three_se": 0.0919639275087056,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.958,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.019,
+        "0.3333333333333333": 0.351,
+        "0.5": 0.381,
+        "0.6666666666666666": 0.249
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.90865,
+        "median": 0.935,
+        "min": 0.615,
+        "max": 0.995
+      },
+      "mass": {
+        "mean": 0.051157499999999995,
+        "median": 0.05583333333333331,
+        "min": 0.0,
+        "max": 0.09749999999999996
+      },
+      "rate": {
+        "mean": 0.05519493183957498,
+        "median": 0.0583780244151921,
+        "min": 0.0,
+        "max": 0.10317460317460317
+      },
+      "mass_monte_carlo_se": 0.0006417254776553638,
+      "mass_plus_three_se": 0.05308267643296609,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.849,
+      "threshold_frequency": {
+        "0.0": 0.005,
+        "0.16666666666666666": 0.454,
+        "0.3333333333333333": 0.079,
+        "0.5": 0.022,
+        "0.6666666666666666": 0.44
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9484049999999999,
+        "median": 0.96,
+        "min": 0.785,
+        "max": 0.995
+      },
+      "mass": {
+        "mean": 0.06513166666666666,
+        "median": 0.0675,
+        "min": 0.017499999999999995,
+        "max": 0.0983333333333333
+      },
+      "rate": {
+        "mean": 0.06829301805670776,
+        "median": 0.07062942978238415,
+        "min": 0.020833333333333332,
+        "max": 0.10405643738977072
+      },
+      "mass_monte_carlo_se": 0.0004512161146204822,
+      "mass_plus_three_se": 0.06648531501052811,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.338,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.103,
+        "0.3333333333333333": 0.064,
+        "0.5": 0.039,
+        "0.6666666666666666": 0.794
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.959135,
+        "median": 0.96,
+        "min": 0.805,
+        "max": 0.995
+      },
+      "mass": {
+        "mean": 0.06900249999999998,
+        "median": 0.06916666666666665,
+        "min": 0.025833333333333333,
+        "max": 0.0983333333333333
+      },
+      "rate": {
+        "mean": 0.07190483595205482,
+        "median": 0.07198921783625731,
+        "min": 0.029865125240847782,
+        "max": 0.10405643738977072
+      },
+      "mass_monte_carlo_se": 0.0002915959814724052,
+      "mass_plus_three_se": 0.0698772879444172,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.781,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.01,
+        "0.3333333333333333": 0.021,
+        "0.5": 0.01,
+        "0.6666666666666666": 0.959
+      }
+    },
+    {
+      "M": 6,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.96054,
+        "median": 0.96,
+        "min": 0.91,
+        "max": 0.995
+      },
+      "mass": {
+        "mean": 0.06956833333333332,
+        "median": 0.06916666666666667,
+        "min": 0.04583333333333333,
+        "max": 0.10333333333333333
+      },
+      "rate": {
+        "mean": 0.07243124560740816,
+        "median": 0.07227891156462585,
+        "min": 0.047495682210708115,
+        "max": 0.10652920962199312
+      },
+      "mass_monte_carlo_se": 0.0002661997444976935,
+      "mass_plus_three_se": 0.0703669325668264,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.22,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.002,
+        "0.6666666666666666": 0.998
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.78213,
+        "median": 0.765,
+        "min": 0.42,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.05096333333333334,
+        "median": 0.03916666666666669,
+        "min": 0.0,
+        "max": 0.13166666666666665
+      },
+      "rate": {
+        "mean": 0.06241110731599664,
+        "median": 0.052254901960784306,
+        "min": 0.0,
+        "max": 0.14389799635701275
+      },
+      "mass_monte_carlo_se": 0.0008598636642379023,
+      "mass_plus_three_se": 0.05354292432604705,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 0.992,
+      "mean_distinct_calibration_levels": 4.752,
+      "threshold_frequency": {
+        "0.0": 0.036,
+        "0.16666666666666666": 0.662,
+        "0.3333333333333333": 0.153,
+        "0.5": 0.055,
+        "0.6666666666666666": 0.094
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83434,
+        "median": 0.86,
+        "min": 0.63,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.06827416666666666,
+        "median": 0.07250000000000001,
+        "min": 0.020833333333333325,
+        "max": 0.13583333333333344
+      },
+      "rate": {
+        "mean": 0.07969663594946383,
+        "median": 0.08426966292134831,
+        "min": 0.029137529137529136,
+        "max": 0.14684684684684685
+      },
+      "mass_monte_carlo_se": 0.0008739254325363554,
+      "mass_plus_three_se": 0.07089594296427573,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.392,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.377,
+        "0.3333333333333333": 0.332,
+        "0.5": 0.131,
+        "0.6666666666666666": 0.16
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.87305,
+        "median": 0.885,
+        "min": 0.67,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.08241499999999999,
+        "median": 0.08250000000000002,
+        "min": 0.022499999999999996,
+        "max": 0.13333333333333333
+      },
+      "rate": {
+        "mean": 0.09339559379923677,
+        "median": 0.09469611235058902,
+        "min": 0.03214285714285714,
+        "max": 0.1431159420289855
+      },
+      "mass_monte_carlo_se": 0.0006682713399555815,
+      "mass_plus_three_se": 0.08441981401986673,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.78,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.104,
+        "0.3333333333333333": 0.441,
+        "0.5": 0.243,
+        "0.6666666666666666": 0.212
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.8895,
+        "median": 0.89,
+        "min": 0.67,
+        "max": 0.965
+      },
+      "mass": {
+        "mean": 0.08882749999999999,
+        "median": 0.08916666666666667,
+        "min": 0.02666666666666667,
+        "max": 0.13333333333333333
+      },
+      "rate": {
+        "mean": 0.09953202753853913,
+        "median": 0.10018726591760299,
+        "min": 0.037825059101654845,
+        "max": 0.1530214424951267
+      },
+      "mass_monte_carlo_se": 0.00048039456632649686,
+      "mass_plus_three_se": 0.09026868369897947,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.961,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.012,
+        "0.3333333333333333": 0.375,
+        "0.5": 0.392,
+        "0.6666666666666666": 0.221
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9006,
+        "median": 0.92,
+        "min": 0.64,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.0498,
+        "median": 0.05416666666666666,
+        "min": 0.0,
+        "max": 0.09999999999999996
+      },
+      "rate": {
+        "mean": 0.05412995101902775,
+        "median": 0.05701754385964912,
+        "min": 0.0,
+        "max": 0.10526315789473684
+      },
+      "mass_monte_carlo_se": 0.0006546083739415078,
+      "mass_plus_three_se": 0.05176382512182452,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 3.928,
+      "threshold_frequency": {
+        "0.0": 0.006,
+        "0.16666666666666666": 0.472,
+        "0.3333333333333333": 0.116,
+        "0.5": 0.022,
+        "0.6666666666666666": 0.384
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.943695,
+        "median": 0.955,
+        "min": 0.79,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.06517249999999998,
+        "median": 0.0675,
+        "min": 0.020833333333333325,
+        "max": 0.09999999999999996
+      },
+      "rate": {
+        "mean": 0.06865843418092453,
+        "median": 0.07081174438687392,
+        "min": 0.023809523809523808,
+        "max": 0.10526315789473684
+      },
+      "mass_monte_carlo_se": 0.0004677897663052326,
+      "mass_plus_three_se": 0.06657586929891568,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.476,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.106,
+        "0.3333333333333333": 0.107,
+        "0.5": 0.043,
+        "0.6666666666666666": 0.744
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9559,
+        "median": 0.955,
+        "min": 0.79,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.06982666666666665,
+        "median": 0.06999999999999998,
+        "min": 0.025,
+        "max": 0.1
+      },
+      "rate": {
+        "mean": 0.07301666262492675,
+        "median": 0.07319223985890652,
+        "min": 0.03048780487804878,
+        "max": 0.10582010582010581
+      },
+      "mass_monte_carlo_se": 0.0002922015163728878,
+      "mass_plus_three_se": 0.07070327121578532,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.947,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.004,
+        "0.3333333333333333": 0.026,
+        "0.5": 0.016,
+        "0.6666666666666666": 0.954
+      }
+    },
+    {
+      "M": 6,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.956785,
+        "median": 0.96,
+        "min": 0.905,
+        "max": 0.99
+      },
+      "mass": {
+        "mean": 0.07023249999999999,
+        "median": 0.06999999999999998,
+        "min": 0.04000000000000001,
+        "max": 0.1
+      },
+      "rate": {
+        "mean": 0.07339608576655884,
+        "median": 0.07340241796200345,
+        "min": 0.0427807486631016,
+        "max": 0.10582010582010581
+      },
+      "mass_monte_carlo_se": 0.000277581460907716,
+      "mass_plus_three_se": 0.07106524438272313,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.346,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.002,
+        "0.5": 0.001,
+        "0.6666666666666666": 0.997
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.778105,
+        "median": 0.79,
+        "min": 0.445,
+        "max": 0.975
+      },
+      "mass": {
+        "mean": 0.049404375,
+        "median": 0.0525,
+        "min": 0.0,
+        "max": 0.119375
+      },
+      "rate": {
+        "mean": 0.06208908256590137,
+        "median": 0.06542407660738714,
+        "min": 0.0,
+        "max": 0.12836021505376344
+      },
+      "mass_monte_carlo_se": 0.0005922648471195202,
+      "mass_plus_three_se": 0.05118116954135856,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 0.998,
+      "mean_distinct_calibration_levels": 4.754,
+      "threshold_frequency": {
+        "0.0": 0.002,
+        "0.125": 0.311,
+        "0.25": 0.636,
+        "0.375": 0.051
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.822265,
+        "median": 0.815,
+        "min": 0.64,
+        "max": 0.975
+      },
+      "mass": {
+        "mean": 0.06181125,
+        "median": 0.05625,
+        "min": 0.0225,
+        "max": 0.12875
+      },
+      "rate": {
+        "mean": 0.07429332234527089,
+        "median": 0.0701219512195122,
+        "min": 0.03260869565217391,
+        "max": 0.13790760869565216
+      },
+      "mass_monte_carlo_se": 0.0005909359504083204,
+      "mass_plus_three_se": 0.06358405785122496,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.969,
+      "threshold_frequency": {
+        "0.125": 0.019,
+        "0.25": 0.84,
+        "0.375": 0.141
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83066,
+        "median": 0.815,
+        "min": 0.72,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.064693125,
+        "median": 0.0575,
+        "min": 0.03875,
+        "max": 0.12875
+      },
+      "rate": {
+        "mean": 0.07694639146272488,
+        "median": 0.07104983357988165,
+        "min": 0.0484375,
+        "max": 0.13790760869565216
+      },
+      "mass_monte_carlo_se": 0.0006203392028446703,
+      "mass_plus_three_se": 0.06655414260853401,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5,
+      "threshold_frequency": {
+        "0.25": 0.809,
+        "0.375": 0.191
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83446,
+        "median": 0.815,
+        "min": 0.72,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.066118125,
+        "median": 0.058125,
+        "min": 0.03875,
+        "max": 0.126875
+      },
+      "rate": {
+        "mean": 0.07817425684209213,
+        "median": 0.07154088050314465,
+        "min": 0.0484375,
+        "max": 0.13790760869565216
+      },
+      "mass_monte_carlo_se": 0.0006555694964869088,
+      "mass_plus_three_se": 0.06808483348946073,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5,
+      "threshold_frequency": {
+        "0.25": 0.779,
+        "0.375": 0.221
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.923275,
+        "median": 0.935,
+        "min": 0.74,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.052454375,
+        "median": 0.0525,
+        "min": 0.01625,
+        "max": 0.095625
+      },
+      "rate": {
+        "mean": 0.055837340932984404,
+        "median": 0.056249228299790094,
+        "min": 0.01878612716763006,
+        "max": 0.09807692307692308
+      },
+      "mass_monte_carlo_se": 0.0005824430380964322,
+      "mass_plus_three_se": 0.0542017041142893,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.096,
+      "threshold_frequency": {
+        "0.125": 0.211,
+        "0.25": 0.404,
+        "0.375": 0.385
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.96488,
+        "median": 0.975,
+        "min": 0.8,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.06546625,
+        "median": 0.0675,
+        "min": 0.021875,
+        "max": 0.09625
+      },
+      "rate": {
+        "mean": 0.06762518487983785,
+        "median": 0.06887755102040816,
+        "min": 0.02700617283950617,
+        "max": 0.09871794871794871
+      },
+      "mass_monte_carlo_se": 0.0003831924825282539,
+      "mass_plus_three_se": 0.06661582744758476,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.599,
+      "threshold_frequency": {
+        "0.125": 0.005,
+        "0.25": 0.245,
+        "0.375": 0.75
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9770949999999999,
+        "median": 0.98,
+        "min": 0.875,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.069993125,
+        "median": 0.07,
+        "min": 0.04,
+        "max": 0.09625
+      },
+      "rate": {
+        "mean": 0.07159583345017492,
+        "median": 0.07165754547377326,
+        "min": 0.043243243243243246,
+        "max": 0.09871794871794871
+      },
+      "mass_monte_carlo_se": 0.0002785463833853745,
+      "mass_plus_three_se": 0.07082876415015613,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.883,
+      "threshold_frequency": {
+        "0.25": 0.04,
+        "0.375": 0.96
+      }
+    },
+    {
+      "M": 8,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.979335,
+        "median": 0.98,
+        "min": 0.925,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.070833125,
+        "median": 0.070625,
+        "min": 0.046875,
+        "max": 0.09625
+      },
+      "rate": {
+        "mean": 0.07232746086309018,
+        "median": 0.07230032519035533,
+        "min": 0.048223350253807105,
+        "max": 0.09871794871794871
+      },
+      "mass_monte_carlo_se": 0.0002519118828203248,
+      "mass_plus_three_se": 0.07158886064846097,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.984,
+      "threshold_frequency": {
+        "0.25": 0.001,
+        "0.375": 0.999
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.78249,
+        "median": 0.78,
+        "min": 0.455,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.05373,
+        "median": 0.05125,
+        "min": 0.0,
+        "max": 0.1425
+      },
+      "rate": {
+        "mean": 0.06671587604712974,
+        "median": 0.06537841405878025,
+        "min": 0.0,
+        "max": 0.15240641711229946
+      },
+      "mass_monte_carlo_se": 0.000754830171189081,
+      "mass_plus_three_se": 0.055994490513567245,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 0.998,
+      "mean_distinct_calibration_levels": 5.671,
+      "threshold_frequency": {
+        "0.0": 0.002,
+        "0.125": 0.255,
+        "0.25": 0.583,
+        "0.375": 0.081,
+        "0.5": 0.038,
+        "0.625": 0.01,
+        "0.75": 0.031
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.826085,
+        "median": 0.81,
+        "min": 0.645,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.067350625,
+        "median": 0.05625,
+        "min": 0.021875,
+        "max": 0.15125
+      },
+      "rate": {
+        "mean": 0.08014897919536892,
+        "median": 0.07107843137254902,
+        "min": 0.03209459459459459,
+        "max": 0.15755208333333334
+      },
+      "mass_monte_carlo_se": 0.0007487763935728389,
+      "mass_plus_three_se": 0.06959695418071851,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.629,
+      "threshold_frequency": {
+        "0.125": 0.014,
+        "0.25": 0.643,
+        "0.375": 0.196,
+        "0.5": 0.079,
+        "0.625": 0.02,
+        "0.75": 0.048
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.855055,
+        "median": 0.865,
+        "min": 0.71,
+        "max": 0.975
+      },
+      "mass": {
+        "mean": 0.078354375,
+        "median": 0.0825,
+        "min": 0.036875,
+        "max": 0.150625
+      },
+      "rate": {
+        "mean": 0.09040324203714141,
+        "median": 0.09339080459770115,
+        "min": 0.046974522292993634,
+        "max": 0.15690104166666666
+      },
+      "mass_monte_carlo_se": 0.0007359211796905238,
+      "mass_plus_three_se": 0.08056213853907157,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.357,
+      "threshold_frequency": {
+        "0.25": 0.388,
+        "0.375": 0.393,
+        "0.5": 0.139,
+        "0.625": 0.042,
+        "0.75": 0.038
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.8742300000000001,
+        "median": 0.885,
+        "min": 0.71,
+        "max": 0.965
+      },
+      "mass": {
+        "mean": 0.085603125,
+        "median": 0.08875,
+        "min": 0.036875,
+        "max": 0.150625
+      },
+      "rate": {
+        "mean": 0.09713044857858913,
+        "median": 0.09958209163717638,
+        "min": 0.05015923566878981,
+        "max": 0.16319444444444445
+      },
+      "mass_monte_carlo_se": 0.0006216041929009223,
+      "mass_plus_three_se": 0.08746793757870278,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.796,
+      "threshold_frequency": {
+        "0.25": 0.192,
+        "0.375": 0.511,
+        "0.5": 0.234,
+        "0.625": 0.045,
+        "0.75": 0.018
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.90629,
+        "median": 0.905,
+        "min": 0.73,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.0534375,
+        "median": 0.049375,
+        "min": 0.0125,
+        "max": 0.10375
+      },
+      "rate": {
+        "mean": 0.057804460482325994,
+        "median": 0.05544334441393265,
+        "min": 0.016129032258064516,
+        "max": 0.10586734693877552
+      },
+      "mass_monte_carlo_se": 0.0006518764542930368,
+      "mass_plus_three_se": 0.05539312936287911,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.448,
+      "threshold_frequency": {
+        "0.125": 0.175,
+        "0.25": 0.458,
+        "0.375": 0.046,
+        "0.5": 0.023,
+        "0.625": 0.008,
+        "0.75": 0.29
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9495049999999999,
+        "median": 0.965,
+        "min": 0.805,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.068299375,
+        "median": 0.07218749999999999,
+        "min": 0.023125,
+        "max": 0.108125
+      },
+      "rate": {
+        "mean": 0.07147074407248064,
+        "median": 0.07429034197168047,
+        "min": 0.028374233128834355,
+        "max": 0.10977157360406091
+      },
+      "mass_monte_carlo_se": 0.0005147137327788002,
+      "mass_plus_three_se": 0.0698435161983364,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.109,
+      "threshold_frequency": {
+        "0.125": 0.006,
+        "0.25": 0.274,
+        "0.375": 0.074,
+        "0.5": 0.018,
+        "0.625": 0.019,
+        "0.75": 0.609
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9677749999999999,
+        "median": 0.97,
+        "min": 0.845,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.07552125,
+        "median": 0.07625,
+        "min": 0.03375,
+        "max": 0.108125
+      },
+      "rate": {
+        "mean": 0.0779454775269772,
+        "median": 0.07848073274535945,
+        "min": 0.03888888888888889,
+        "max": 0.10977157360406091
+      },
+      "mass_monte_carlo_se": 0.0003429533630053753,
+      "mass_plus_three_se": 0.07655011008901612,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.722,
+      "threshold_frequency": {
+        "0.25": 0.045,
+        "0.375": 0.056,
+        "0.5": 0.024,
+        "0.625": 0.019,
+        "0.75": 0.856
+      }
+    },
+    {
+      "M": 8,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.97166,
+        "median": 0.975,
+        "min": 0.865,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.077173125,
+        "median": 0.076875,
+        "min": 0.049375,
+        "max": 0.108125
+      },
+      "rate": {
+        "mean": 0.07942658094616442,
+        "median": 0.07948717948717948,
+        "min": 0.04962311557788945,
+        "max": 0.10977157360406091
+      },
+      "mass_monte_carlo_se": 0.000282602251214966,
+      "mass_plus_three_se": 0.0780209317536449,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.317,
+      "threshold_frequency": {
+        "0.25": 0.002,
+        "0.375": 0.004,
+        "0.5": 0.009,
+        "0.625": 0.003,
+        "0.75": 0.982
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.78008,
+        "median": 0.785,
+        "min": 0.6,
+        "max": 0.965
+      },
+      "mass": {
+        "mean": 0.052589375,
+        "median": 0.05125,
+        "min": 0.015,
+        "max": 0.140625
+      },
+      "rate": {
+        "mean": 0.06552444274971203,
+        "median": 0.06446540880503145,
+        "min": 0.022388059701492536,
+        "max": 0.1523224043715847
+      },
+      "mass_monte_carlo_se": 0.0007418129408237285,
+      "mass_plus_three_se": 0.054814813822471185,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.686,
+      "threshold_frequency": {
+        "0.125": 0.281,
+        "0.25": 0.57,
+        "0.375": 0.079,
+        "0.5": 0.021,
+        "0.625": 0.014,
+        "0.75": 0.035
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83364,
+        "median": 0.82,
+        "min": 0.655,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.069755,
+        "median": 0.058125,
+        "min": 0.015,
+        "max": 0.144375
+      },
+      "rate": {
+        "mean": 0.08232792288345822,
+        "median": 0.07357594936708861,
+        "min": 0.022388059701492536,
+        "max": 0.15400552486187846
+      },
+      "mass_monte_carlo_se": 0.000748710189725102,
+      "mass_plus_three_se": 0.0720011305691753,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.654,
+      "threshold_frequency": {
+        "0.125": 0.006,
+        "0.25": 0.587,
+        "0.375": 0.256,
+        "0.5": 0.073,
+        "0.625": 0.026,
+        "0.75": 0.052
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.858545,
+        "median": 0.87,
+        "min": 0.715,
+        "max": 0.98
+      },
+      "mass": {
+        "mean": 0.079168125,
+        "median": 0.083125,
+        "min": 0.03625,
+        "max": 0.140625
+      },
+      "rate": {
+        "mean": 0.09109436919638435,
+        "median": 0.09431169949413411,
+        "min": 0.044753086419753084,
+        "max": 0.15040106951871657
+      },
+      "mass_monte_carlo_se": 0.0007006794345700495,
+      "mass_plus_three_se": 0.08127016330371016,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.413,
+      "threshold_frequency": {
+        "0.25": 0.339,
+        "0.375": 0.449,
+        "0.5": 0.137,
+        "0.625": 0.051,
+        "0.75": 0.024
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.87839,
+        "median": 0.885,
+        "min": 0.725,
+        "max": 0.975
+      },
+      "mass": {
+        "mean": 0.08675,
+        "median": 0.088125,
+        "min": 0.04125,
+        "max": 0.144375
+      },
+      "rate": {
+        "mean": 0.09815557659116758,
+        "median": 0.1,
+        "min": 0.05138036809815951,
+        "max": 0.15069444444444444
+      },
+      "mass_monte_carlo_se": 0.0005696451433474522,
+      "mass_plus_three_se": 0.08845893543004235,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.849,
+      "threshold_frequency": {
+        "0.25": 0.13,
+        "0.375": 0.597,
+        "0.5": 0.211,
+        "0.625": 0.053,
+        "0.75": 0.009
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.903675,
+        "median": 0.9,
+        "min": 0.725,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.053280625,
+        "median": 0.048125,
+        "min": 0.014375,
+        "max": 0.100625
+      },
+      "rate": {
+        "mean": 0.057902997463125994,
+        "median": 0.054332122679580305,
+        "min": 0.018518518518518517,
+        "max": 0.10373711340206186
+      },
+      "mass_monte_carlo_se": 0.0006323086801565959,
+      "mass_plus_three_se": 0.055177551040469786,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 4.608,
+      "threshold_frequency": {
+        "0.125": 0.136,
+        "0.25": 0.5,
+        "0.375": 0.082,
+        "0.5": 0.015,
+        "0.625": 0.006,
+        "0.75": 0.261
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.94763,
+        "median": 0.96,
+        "min": 0.81,
+        "max": 0.995
+      },
+      "mass": {
+        "mean": 0.069044375,
+        "median": 0.0725,
+        "min": 0.02,
+        "max": 0.108125
+      },
+      "rate": {
+        "mean": 0.07242485678322318,
+        "median": 0.07532418902142818,
+        "min": 0.024691358024691357,
+        "max": 0.11089743589743589
+      },
+      "mass_monte_carlo_se": 0.0005081085041468617,
+      "mass_plus_three_se": 0.07056870051244059,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.317,
+      "threshold_frequency": {
+        "0.125": 0.001,
+        "0.25": 0.24,
+        "0.375": 0.118,
+        "0.5": 0.035,
+        "0.625": 0.028,
+        "0.75": 0.578
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.964815,
+        "median": 0.97,
+        "min": 0.83,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.076131875,
+        "median": 0.076875,
+        "min": 0.03,
+        "max": 0.108125
+      },
+      "rate": {
+        "mean": 0.0788168026135804,
+        "median": 0.07931472081218274,
+        "min": 0.03389830508474576,
+        "max": 0.11089743589743589
+      },
+      "mass_monte_carlo_se": 0.0003473246539977398,
+      "mass_plus_three_se": 0.07717384896199322,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.947,
+      "threshold_frequency": {
+        "0.25": 0.034,
+        "0.375": 0.064,
+        "0.5": 0.019,
+        "0.625": 0.027,
+        "0.75": 0.856
+      }
+    },
+    {
+      "M": 8,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.968375,
+        "median": 0.97,
+        "min": 0.925,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.077704375,
+        "median": 0.0775,
+        "min": 0.05375,
+        "max": 0.108125
+      },
+      "rate": {
+        "mean": 0.08023828671026785,
+        "median": 0.08012820512820513,
+        "min": 0.054924242424242424,
+        "max": 0.11089743589743589
+      },
+      "mass_monte_carlo_se": 0.000286925258278551,
+      "mass_plus_three_se": 0.07856515077483565,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.518,
+      "threshold_frequency": {
+        "0.375": 0.014,
+        "0.5": 0.006,
+        "0.625": 0.009,
+        "0.75": 0.971
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.790555,
+        "median": 0.785,
+        "min": 0.61,
+        "max": 0.98
+      },
+      "mass": {
+        "mean": 0.05778416666666668,
+        "median": 0.05291666666666666,
+        "min": 0.01875000000000001,
+        "max": 0.13624999999999998
+      },
+      "rate": {
+        "mean": 0.0720136527094417,
+        "median": 0.06782898614795166,
+        "min": 0.030737704918032786,
+        "max": 0.14572192513368984
+      },
+      "mass_monte_carlo_se": 0.0005803715020449763,
+      "mass_plus_three_se": 0.059525281172801606,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.219,
+      "threshold_frequency": {
+        "0.08333333333333333": 0.005,
+        "0.16666666666666666": 0.134,
+        "0.25": 0.519,
+        "0.3333333333333333": 0.319,
+        "0.4166666666666667": 0.023
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.82813,
+        "median": 0.835,
+        "min": 0.665,
+        "max": 0.98
+      },
+      "mass": {
+        "mean": 0.06972875000000002,
+        "median": 0.0716666666666667,
+        "min": 0.02916666666666667,
+        "max": 0.13541666666666666
+      },
+      "rate": {
+        "mean": 0.08345970664231352,
+        "median": 0.08505135043454867,
+        "min": 0.043859649122807015,
+        "max": 0.1417975567190227
+      },
+      "mass_monte_carlo_se": 0.0005376770372842902,
+      "mass_plus_three_se": 0.0713417811118529,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.859,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.005,
+        "0.25": 0.302,
+        "0.3333333333333333": 0.653,
+        "0.4166666666666667": 0.04
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.84622,
+        "median": 0.845,
+        "min": 0.695,
+        "max": 0.975
+      },
+      "mass": {
+        "mean": 0.0756554166666667,
+        "median": 0.07583333333333335,
+        "min": 0.0383333333333333,
+        "max": 0.13749999999999996
+      },
+      "rate": {
+        "mean": 0.08912867905162732,
+        "median": 0.08917663053600029,
+        "min": 0.05111111111111111,
+        "max": 0.14397905759162302
+      },
+      "mass_monte_carlo_se": 0.0003899048003776359,
+      "mass_plus_three_se": 0.0768251310677996,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.992,
+      "threshold_frequency": {
+        "0.25": 0.061,
+        "0.3333333333333333": 0.907,
+        "0.4166666666666667": 0.032
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.84941,
+        "median": 0.85,
+        "min": 0.745,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.07659250000000004,
+        "median": 0.07625000000000004,
+        "min": 0.04583333333333334,
+        "max": 0.13749999999999996
+      },
+      "rate": {
+        "mean": 0.09009883570580626,
+        "median": 0.08982035928143713,
+        "min": 0.05876068376068376,
+        "max": 0.1460573476702509
+      },
+      "mass_monte_carlo_se": 0.00029352757199086437,
+      "mass_plus_three_se": 0.07747308271597263,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7,
+      "threshold_frequency": {
+        "0.25": 0.002,
+        "0.3333333333333333": 0.981,
+        "0.4166666666666667": 0.017
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.932175,
+        "median": 0.94,
+        "min": 0.67,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.05784833333333334,
+        "median": 0.056666666666666685,
+        "min": 0.012083333333333333,
+        "max": 0.09666666666666668
+      },
+      "rate": {
+        "mean": 0.06125631632647599,
+        "median": 0.061260681886832896,
+        "min": 0.016666666666666666,
+        "max": 0.0968013468013468
+      },
+      "mass_monte_carlo_se": 0.0005427934021846925,
+      "mass_plus_three_se": 0.05947671353988742,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.189,
+      "threshold_frequency": {
+        "0.08333333333333333": 0.008,
+        "0.16666666666666666": 0.17,
+        "0.25": 0.338,
+        "0.3333333333333333": 0.214,
+        "0.4166666666666667": 0.27
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9729099999999999,
+        "median": 0.985,
+        "min": 0.81,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.07102375000000002,
+        "median": 0.07250000000000004,
+        "min": 0.038749999999999986,
+        "max": 0.09833333333333333
+      },
+      "rate": {
+        "mean": 0.07279175266941915,
+        "median": 0.07366870458975722,
+        "min": 0.041666666666666664,
+        "max": 0.09833333333333333
+      },
+      "mass_monte_carlo_se": 0.0003723981380930895,
+      "mass_plus_three_se": 0.07214094441427929,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.028,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.001,
+        "0.25": 0.127,
+        "0.3333333333333333": 0.263,
+        "0.4166666666666667": 0.609
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9858899999999999,
+        "median": 0.99,
+        "min": 0.885,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.07596625000000001,
+        "median": 0.07583333333333336,
+        "min": 0.04541666666666669,
+        "max": 0.10291666666666668
+      },
+      "rate": {
+        "mean": 0.07700903301086251,
+        "median": 0.07690621585421734,
+        "min": 0.05046296296296296,
+        "max": 0.10343383584589615
+      },
+      "mass_monte_carlo_se": 0.00028085422232604053,
+      "mass_plus_three_se": 0.07680881266697813,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.583,
+      "threshold_frequency": {
+        "0.25": 0.005,
+        "0.3333333333333333": 0.118,
+        "0.4166666666666667": 0.877
+      }
+    },
+    {
+      "M": 12,
+      "T": 2,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.989435,
+        "median": 0.99,
+        "min": 0.935,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.07741875000000002,
+        "median": 0.07708333333333336,
+        "min": 0.05166666666666668,
+        "max": 0.10291666666666668
+      },
+      "rate": {
+        "mean": 0.07824141665051476,
+        "median": 0.0782051282051282,
+        "min": 0.05410122164048865,
+        "max": 0.10343383584589615
+      },
+      "mass_monte_carlo_se": 0.0002491187389250025,
+      "mass_plus_three_se": 0.07816610621677503,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.868,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.014,
+        "0.4166666666666667": 0.986
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.79525,
+        "median": 0.79,
+        "min": 0.57,
+        "max": 0.98
+      },
+      "mass": {
+        "mean": 0.060104166666666674,
+        "median": 0.05333333333333333,
+        "min": 0.019583333333333345,
+        "max": 0.15749999999999992
+      },
+      "rate": {
+        "mean": 0.07411193746735986,
+        "median": 0.06827607401656315,
+        "min": 0.03236914600550964,
+        "max": 0.16666666666666666
+      },
+      "mass_monte_carlo_se": 0.0007165601932803184,
+      "mass_plus_three_se": 0.06225384724650763,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.189,
+      "threshold_frequency": {
+        "0.08333333333333333": 0.003,
+        "0.16666666666666666": 0.116,
+        "0.25": 0.477,
+        "0.3333333333333333": 0.304,
+        "0.4166666666666667": 0.041,
+        "0.5": 0.023,
+        "0.5833333333333334": 0.013,
+        "0.6666666666666666": 0.006,
+        "0.75": 0.001,
+        "0.8333333333333334": 0.016
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83414,
+        "median": 0.83,
+        "min": 0.685,
+        "max": 0.975
+      },
+      "mass": {
+        "mean": 0.07295458333333335,
+        "median": 0.07000000000000003,
+        "min": 0.035416666666666645,
+        "max": 0.14749999999999996
+      },
+      "rate": {
+        "mean": 0.08653740452740102,
+        "median": 0.08385093167701863,
+        "min": 0.04875283446712018,
+        "max": 0.15357766143106458
+      },
+      "mass_monte_carlo_se": 0.0006367656758242014,
+      "mass_plus_three_se": 0.07486488036080595,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 8.824,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.001,
+        "0.25": 0.192,
+        "0.3333333333333333": 0.637,
+        "0.4166666666666667": 0.085,
+        "0.5": 0.037,
+        "0.5833333333333334": 0.022,
+        "0.6666666666666666": 0.012,
+        "0.75": 0.005,
+        "0.8333333333333334": 0.009
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.852095,
+        "median": 0.845,
+        "min": 0.735,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.07939083333333335,
+        "median": 0.07375000000000002,
+        "min": 0.03916666666666665,
+        "max": 0.1441666666666666
+      },
+      "rate": {
+        "mean": 0.09255484839990721,
+        "median": 0.08829365079365079,
+        "min": 0.05292792792792793,
+        "max": 0.15175438596491228
+      },
+      "mass_monte_carlo_se": 0.0005680117227472412,
+      "mass_plus_three_se": 0.08109486850157507,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 10.163,
+      "threshold_frequency": {
+        "0.25": 0.018,
+        "0.3333333333333333": 0.715,
+        "0.4166666666666667": 0.161,
+        "0.5": 0.077,
+        "0.5833333333333334": 0.018,
+        "0.6666666666666666": 0.007,
+        "0.75": 0.002,
+        "0.8333333333333334": 0.002
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.85718,
+        "median": 0.85,
+        "min": 0.75,
+        "max": 0.96
+      },
+      "mass": {
+        "mean": 0.08132916666666669,
+        "median": 0.07500000000000004,
+        "min": 0.04833333333333332,
+        "max": 0.1441666666666666
+      },
+      "rate": {
+        "mean": 0.09429532633477686,
+        "median": 0.08997955010224948,
+        "min": 0.06079664570230608,
+        "max": 0.15175438596491228
+      },
+      "mass_monte_carlo_se": 0.0005594737797392927,
+      "mass_plus_three_se": 0.08300758800588456,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 11.129,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.667,
+        "0.4166666666666667": 0.248,
+        "0.5": 0.068,
+        "0.5833333333333334": 0.013,
+        "0.6666666666666666": 0.004
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.91836,
+        "median": 0.925,
+        "min": 0.725,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.059696250000000006,
+        "median": 0.05729166666666668,
+        "min": 0.018333333333333326,
+        "max": 0.11249999999999996
+      },
+      "rate": {
+        "mean": 0.06403552994264085,
+        "median": 0.0625,
+        "min": 0.022633744855967076,
+        "max": 0.11363636363636363
+      },
+      "mass_monte_carlo_se": 0.0006273492660793202,
+      "mass_plus_three_se": 0.061578297798237966,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.587,
+      "threshold_frequency": {
+        "0.08333333333333333": 0.001,
+        "0.16666666666666666": 0.138,
+        "0.25": 0.312,
+        "0.3333333333333333": 0.263,
+        "0.4166666666666667": 0.028,
+        "0.5": 0.009,
+        "0.5833333333333334": 0.007,
+        "0.6666666666666666": 0.003,
+        "0.75": 0.007,
+        "0.8333333333333334": 0.232
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.95788,
+        "median": 0.97,
+        "min": 0.815,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.07338458333333335,
+        "median": 0.07416666666666667,
+        "min": 0.029999999999999995,
+        "max": 0.11249999999999996
+      },
+      "rate": {
+        "mean": 0.07625928372106068,
+        "median": 0.0765993265993266,
+        "min": 0.03636363636363636,
+        "max": 0.11363636363636363
+      },
+      "mass_monte_carlo_se": 0.00047250658851646633,
+      "mass_plus_three_se": 0.07480210309888274,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.67,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.002,
+        "0.25": 0.085,
+        "0.3333333333333333": 0.364,
+        "0.4166666666666667": 0.05,
+        "0.5": 0.017,
+        "0.5833333333333334": 0.007,
+        "0.6666666666666666": 0.008,
+        "0.75": 0.01,
+        "0.8333333333333334": 0.457
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.974565,
+        "median": 0.98,
+        "min": 0.865,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.08026916666666668,
+        "median": 0.08125000000000002,
+        "min": 0.03958333333333332,
+        "max": 0.11249999999999996
+      },
+      "rate": {
+        "mean": 0.08223918669022835,
+        "median": 0.08248730964467005,
+        "min": 0.04422718808193669,
+        "max": 0.11363636363636363
+      },
+      "mass_monte_carlo_se": 0.0003713224477746159,
+      "mass_plus_three_se": 0.08138313400999053,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.479,
+      "threshold_frequency": {
+        "0.25": 0.005,
+        "0.3333333333333333": 0.171,
+        "0.4166666666666667": 0.066,
+        "0.5": 0.021,
+        "0.5833333333333334": 0.013,
+        "0.6666666666666666": 0.01,
+        "0.75": 0.011,
+        "0.8333333333333334": 0.703
+      }
+    },
+    {
+      "M": 12,
+      "T": 3,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.9807,
+        "median": 0.985,
+        "min": 0.88,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.08297875000000002,
+        "median": 0.08333333333333333,
+        "min": 0.04583333333333332,
+        "max": 0.11249999999999996
+      },
+      "rate": {
+        "mean": 0.08457443202906714,
+        "median": 0.0845959595959596,
+        "min": 0.04824561403508772,
+        "max": 0.11363636363636363
+      },
+      "mass_monte_carlo_se": 0.00031420630233465333,
+      "mass_plus_three_se": 0.08392136890700398,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 8.184,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.051,
+        "0.4166666666666667": 0.034,
+        "0.5": 0.021,
+        "0.5833333333333334": 0.006,
+        "0.6666666666666666": 0.009,
+        "0.75": 0.007,
+        "0.8333333333333334": 0.872
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.795485,
+        "median": 0.79,
+        "min": 0.56,
+        "max": 0.985
+      },
+      "mass": {
+        "mean": 0.06030375000000001,
+        "median": 0.053541666666666675,
+        "min": 0.016666666666666673,
+        "max": 0.1587499999999999
+      },
+      "rate": {
+        "mean": 0.07433211953075601,
+        "median": 0.06944444444444445,
+        "min": 0.02976190476190476,
+        "max": 0.1662303664921466
+      },
+      "mass_monte_carlo_se": 0.0007079769509906147,
+      "mass_plus_three_se": 0.06242768085297185,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.186,
+      "threshold_frequency": {
+        "0.08333333333333333": 0.003,
+        "0.16666666666666666": 0.134,
+        "0.25": 0.428,
+        "0.3333333333333333": 0.336,
+        "0.4166666666666667": 0.048,
+        "0.5": 0.02,
+        "0.5833333333333334": 0.007,
+        "0.6666666666666666": 0.006,
+        "0.75": 0.002,
+        "0.8333333333333334": 0.016
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.83248,
+        "median": 0.83,
+        "min": 0.69,
+        "max": 0.98
+      },
+      "mass": {
+        "mean": 0.07245833333333335,
+        "median": 0.07000000000000003,
+        "min": 0.03416666666666666,
+        "max": 0.1587499999999999
+      },
+      "rate": {
+        "mean": 0.08611001756166535,
+        "median": 0.0842995250257651,
+        "min": 0.04586129753914989,
+        "max": 0.1662303664921466
+      },
+      "mass_monte_carlo_se": 0.0006334549345004201,
+      "mass_plus_three_se": 0.0743586981368346,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 8.884,
+      "threshold_frequency": {
+        "0.25": 0.202,
+        "0.3333333333333333": 0.623,
+        "0.4166666666666667": 0.102,
+        "0.5": 0.038,
+        "0.5833333333333334": 0.009,
+        "0.6666666666666666": 0.011,
+        "0.75": 0.004,
+        "0.8333333333333334": 0.011
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.850095,
+        "median": 0.8425,
+        "min": 0.695,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.07875625000000003,
+        "median": 0.07333333333333336,
+        "min": 0.03416666666666666,
+        "max": 0.15291666666666656
+      },
+      "rate": {
+        "mean": 0.09200536397575225,
+        "median": 0.08806524162089005,
+        "min": 0.04586129753914989,
+        "max": 0.16012216404886562
+      },
+      "mass_monte_carlo_se": 0.0005704937314697302,
+      "mass_plus_three_se": 0.08046773119440921,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 10.193,
+      "threshold_frequency": {
+        "0.25": 0.026,
+        "0.3333333333333333": 0.706,
+        "0.4166666666666667": 0.201,
+        "0.5": 0.037,
+        "0.5833333333333334": 0.016,
+        "0.6666666666666666": 0.008,
+        "0.75": 0.003,
+        "0.8333333333333334": 0.003
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.0,
+      "coverage": {
+        "mean": 0.857975,
+        "median": 0.855,
+        "min": 0.75,
+        "max": 0.97
+      },
+      "mass": {
+        "mean": 0.08178083333333336,
+        "median": 0.07583333333333338,
+        "min": 0.05208333333333332,
+        "max": 0.14874999999999988
+      },
+      "rate": {
+        "mean": 0.09477386918911082,
+        "median": 0.09088627236217597,
+        "min": 0.06372549019607843,
+        "max": 0.15657894736842104
+      },
+      "mass_monte_carlo_se": 0.0005416398642017514,
+      "mass_plus_three_se": 0.08340575292593862,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 11.18,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.632,
+        "0.4166666666666667": 0.319,
+        "0.5": 0.037,
+        "0.5833333333333334": 0.005,
+        "0.6666666666666666": 0.005,
+        "0.75": 0.001,
+        "0.8333333333333334": 0.001
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 25,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.91246,
+        "median": 0.92,
+        "min": 0.72,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.05992333333333334,
+        "median": 0.0579166666666667,
+        "min": 0.017916666666666678,
+        "max": 0.11000000000000007
+      },
+      "rate": {
+        "mean": 0.06465542303327898,
+        "median": 0.06307663292249033,
+        "min": 0.02421171171171171,
+        "max": 0.11254295532646048
+      },
+      "mass_monte_carlo_se": 0.0006423027756700195,
+      "mass_plus_three_se": 0.0618502416603434,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 5.719,
+      "threshold_frequency": {
+        "0.08333333333333333": 0.002,
+        "0.16666666666666666": 0.109,
+        "0.25": 0.315,
+        "0.3333333333333333": 0.287,
+        "0.4166666666666667": 0.034,
+        "0.5": 0.014,
+        "0.5833333333333334": 0.003,
+        "0.6666666666666666": 0.004,
+        "0.75": 0.01,
+        "0.8333333333333334": 0.222
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 50,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.95281,
+        "median": 0.965,
+        "min": 0.82,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.07440333333333335,
+        "median": 0.07500000000000005,
+        "min": 0.03374999999999999,
+        "max": 0.1170833333333333
+      },
+      "rate": {
+        "mean": 0.07767523012311334,
+        "median": 0.07828282828282829,
+        "min": 0.038640595903165736,
+        "max": 0.1188663282571912
+      },
+      "mass_monte_carlo_se": 0.000501511274053183,
+      "mass_plus_three_se": 0.0759078671554929,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 6.905,
+      "threshold_frequency": {
+        "0.16666666666666666": 0.001,
+        "0.25": 0.075,
+        "0.3333333333333333": 0.348,
+        "0.4166666666666667": 0.07,
+        "0.5": 0.022,
+        "0.5833333333333334": 0.007,
+        "0.6666666666666666": 0.008,
+        "0.75": 0.016,
+        "0.8333333333333334": 0.453
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 100,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.970575,
+        "median": 0.98,
+        "min": 0.87,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.08183041666666668,
+        "median": 0.08333333333333336,
+        "min": 0.03416666666666666,
+        "max": 0.11708333333333332
+      },
+      "rate": {
+        "mean": 0.08415379166063172,
+        "median": 0.08507398923792903,
+        "min": 0.039047619047619046,
+        "max": 0.1188663282571912
+      },
+      "mass_monte_carlo_se": 0.0003921358602056792,
+      "mass_plus_three_se": 0.08300682424728371,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 7.73,
+      "threshold_frequency": {
+        "0.25": 0.004,
+        "0.3333333333333333": 0.149,
+        "0.4166666666666667": 0.091,
+        "0.5": 0.038,
+        "0.5833333333333334": 0.019,
+        "0.6666666666666666": 0.011,
+        "0.75": 0.032,
+        "0.8333333333333334": 0.656
+      }
+    },
+    {
+      "M": 12,
+      "T": 4,
+      "calibration_n": 200,
+      "shared_outcome_probability": 0.6,
+      "coverage": {
+        "mean": 0.97836,
+        "median": 0.98,
+        "min": 0.89,
+        "max": 1.0
+      },
+      "mass": {
+        "mean": 0.08540458333333334,
+        "median": 0.085625,
+        "min": 0.05125000000000001,
+        "max": 0.11708333333333332
+      },
+      "rate": {
+        "mean": 0.08726229326506987,
+        "median": 0.08755276965936865,
+        "min": 0.05423280423280423,
+        "max": 0.1188663282571912
+      },
+      "mass_monte_carlo_se": 0.00031473222848396007,
+      "mass_plus_three_se": 0.08634878001878522,
+      "mass_controlled_three_se": true,
+      "feasible_threshold_frequency": 1.0,
+      "nonzero_test_coverage_frequency": 1,
+      "coverage_at_least_half_frequency": 1.0,
+      "mean_distinct_calibration_levels": 8.531,
+      "threshold_frequency": {
+        "0.3333333333333333": 0.028,
+        "0.4166666666666667": 0.037,
+        "0.5": 0.022,
+        "0.5833333333333334": 0.01,
+        "0.6666666666666666": 0.01,
+        "0.75": 0.019,
+        "0.8333333333333334": 0.874
+      }
+    }
+  ],
+  "all_mass_controlled_three_se": true
+}

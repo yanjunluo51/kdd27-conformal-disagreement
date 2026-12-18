@@ -1,0 +1,70 @@
+{
+  "api_calls": 4,
+  "firm_id": "F069",
+  "providers": [
+    {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "status": "ok",
+      "latency_seconds": 0.548,
+      "parsed_score": 2.0,
+      "content_length": 11,
+      "usage": {
+        "prompt_tokens": 109,
+        "completion_tokens": 5,
+        "total_tokens": 114,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 109
+      }
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "status": "http_error",
+      "http_code": 429,
+      "error_excerpt": "[{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n]"
+    },
+    {
+      "provider": "gpt",
+      "model": "gpt-4o",
+      "status": "ok",
+      "latency_seconds": 2.049,
+      "parsed_score": 3.0,
+      "content_length": 23,
+      "usage": {
+        "prompt_tokens": 134,
+        "completion_tokens": 9,
+        "total_tokens": 143,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    },
+    {
+      "provider": "qwen",
+      "model": "qwen-plus",
+      "status": "ok",
+      "latency_seconds": 1.357,
+      "parsed_score": 2.0,
+      "content_length": 11,
+      "usage": {
+        "total_tokens": 138,
+        "completion_tokens": 5,
+        "prompt_tokens": 133,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ]
+}

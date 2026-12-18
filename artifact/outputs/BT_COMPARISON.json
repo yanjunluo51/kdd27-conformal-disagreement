@@ -1,0 +1,49 @@
+{
+  "source": "Synchronized with BT_COMPARISON.md and results.json on 2026-07-12.",
+  "selected_bt_ridge": 0.1,
+  "primary_pairwise_method": "consistent_win",
+  "methods": {
+    "consistent_win": {
+      "T": 2,
+      "coverage": 0.7538,
+      "mass": 0.03725,
+      "rate": 0.046185,
+      "heldout_flip": 0.078685
+    },
+    "ridge_bradley_terry": {
+      "T": 2,
+      "ridge": 0.1,
+      "coverage": 0.776,
+      "mass": 0.0413,
+      "rate": 0.050913,
+      "heldout_flip": 0.07882
+    }
+  },
+  "bt_ridge_sensitivity": {
+    "0.0001": {
+      "coverage_T2": 0.7644,
+      "mass_T2": 0.04005,
+      "all_converged": false
+    },
+    "0.001": {
+      "coverage_T2": 0.7676,
+      "mass_T2": 0.0407,
+      "all_converged": false
+    },
+    "0.01": {
+      "coverage_T2": 0.7706,
+      "mass_T2": 0.0407,
+      "all_converged": false
+    },
+    "0.1": {
+      "coverage_T2": 0.776,
+      "mass_T2": 0.0413,
+      "all_converged": true
+    }
+  },
+  "analysis_roles": {
+    "primary": "counterbalanced_consistent_win_fraction",
+    "sensitivity": "ridge_bradley_terry_gamma_0.1",
+    "selection_uses_evaluation_outcomes": false
+  }
+}

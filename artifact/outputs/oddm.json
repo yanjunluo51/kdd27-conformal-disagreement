@@ -1,0 +1,8 @@
+{
+  "note": "Odd-M strict-majority sensitivity on RewardBench 2; support has no forced-abstain level.",
+  "M5_first_five": {
+    "threshold": 0.2,
+    "coverage": 0.7511,
+    "accuracy": 0.956
+  }
+}

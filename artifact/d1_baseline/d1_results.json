@@ -1,0 +1,193 @@
+{
+  "gate": {
+    "expected_targets": {
+      "absolute.coverage": {
+        "expected": 0.6346,
+        "tolerance": 1e-05
+      },
+      "absolute.mass": {
+        "expected": 0.0221,
+        "tolerance": 1e-05
+      },
+      "absolute.rate": {
+        "expected": 0.025079,
+        "tolerance": 1e-06
+      },
+      "pairwise.coverage": {
+        "expected": 0.7538,
+        "tolerance": 1e-05
+      },
+      "pairwise.mass": {
+        "expected": 0.03725,
+        "tolerance": 1e-05
+      },
+      "pairwise.rate": {
+        "expected": 0.046185,
+        "tolerance": 1e-06
+      }
+    },
+    "failures": [],
+    "passed": true,
+    "recomputed_crc": {
+      "absolute": {
+        "coverage": 0.6346,
+        "mass": 0.0221,
+        "rate": 0.025079100357118092
+      },
+      "pairwise": {
+        "coverage": 0.7538,
+        "mass": 0.03725,
+        "rate": 0.04618459095971631
+      }
+    },
+    "run_inductive_scheme_crc": {
+      "absolute": {
+        "coverage": 0.6346,
+        "mass": 0.0221,
+        "rate": 0.025079100357118092
+      },
+      "pairwise": {
+        "coverage": 0.7538,
+        "mass": 0.03725,
+        "rate": 0.04618459095971631
+      }
+    }
+  },
+  "meta": {
+    "alpha": 0.1,
+    "api_calls": 0,
+    "description": "Single-model confidence abstention baseline at coverage matched to CRC, per PROTOCOL_D1.md.",
+    "models": [
+      "deepseek",
+      "gemini",
+      "gpt",
+      "qwen"
+    ],
+    "seed": 20260628,
+    "splits": 200,
+    "test_size": 25,
+    "tiers": 2
+  },
+  "results": {
+    "absolute": {
+      "crc": {
+        "coverage": 0.6346,
+        "mass": 0.0221,
+        "rate": 0.025079100357118092
+      },
+      "per_model": {
+        "deepseek": {
+          "coverage": 0.6346,
+          "mass": 0.133,
+          "rate": 0.22600943249721517
+        },
+        "gemini": {
+          "coverage": 0.6346,
+          "mass": 0.1281,
+          "rate": 0.20726494863841158
+        },
+        "gpt": {
+          "coverage": 0.6346,
+          "mass": 0.12705,
+          "rate": 0.20844800391247004
+        },
+        "qwen": {
+          "coverage": 0.6346,
+          "mass": 0.14775,
+          "rate": 0.2386666289834158
+        }
+      },
+      "post_hoc_best_single_model": {
+        "coverage": 0.6346,
+        "mass": 0.1281,
+        "model": "gemini",
+        "note": "chosen post hoc (lowest mean rate); NOT an a-priori rule",
+        "rate": 0.20726494863841158
+      },
+      "scheme": "absolute",
+      "summary_across_models": {
+        "coverage": {
+          "argmax_model": "qwen",
+          "argmin_model": "deepseek",
+          "max": 0.6346,
+          "mean": 0.6346,
+          "min": 0.6346
+        },
+        "mass": {
+          "argmax_model": "qwen",
+          "argmin_model": "gpt",
+          "max": 0.14775,
+          "mean": 0.133975,
+          "min": 0.12705
+        },
+        "rate": {
+          "argmax_model": "qwen",
+          "argmin_model": "gemini",
+          "max": 0.2386666289834158,
+          "mean": 0.22009725350787815,
+          "min": 0.20726494863841158
+        }
+      }
+    },
+    "pairwise": {
+      "crc": {
+        "coverage": 0.7538,
+        "mass": 0.03725,
+        "rate": 0.04618459095971631
+      },
+      "per_model": {
+        "deepseek": {
+          "coverage": 0.7538,
+          "mass": 0.1318,
+          "rate": 0.17571240546570546
+        },
+        "gemini": {
+          "coverage": 0.7538,
+          "mass": 0.15940000000000001,
+          "rate": 0.2189084979738016
+        },
+        "gpt": {
+          "coverage": 0.7538,
+          "mass": 0.15825,
+          "rate": 0.2164722737336081
+        },
+        "qwen": {
+          "coverage": 0.7538,
+          "mass": 0.13875,
+          "rate": 0.18729320675865466
+        }
+      },
+      "post_hoc_best_single_model": {
+        "coverage": 0.7538,
+        "mass": 0.1318,
+        "model": "deepseek",
+        "note": "chosen post hoc (lowest mean rate); NOT an a-priori rule",
+        "rate": 0.17571240546570546
+      },
+      "scheme": "consistent_win",
+      "summary_across_models": {
+        "coverage": {
+          "argmax_model": "qwen",
+          "argmin_model": "deepseek",
+          "max": 0.7538,
+          "mean": 0.7538,
+          "min": 0.7538
+        },
+        "mass": {
+          "argmax_model": "gemini",
+          "argmin_model": "deepseek",
+          "max": 0.15940000000000001,
+          "mean": 0.14705000000000001,
+          "min": 0.1318
+        },
+        "rate": {
+          "argmax_model": "gemini",
+          "argmin_model": "deepseek",
+          "max": 0.2189084979738016,
+          "mean": 0.19959659598294247,
+          "min": 0.17571240546570546
+        }
+      }
+    }
+  }
+}

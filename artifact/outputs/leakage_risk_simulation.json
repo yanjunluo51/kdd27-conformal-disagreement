@@ -1,0 +1,381 @@
+{
+  "analysis": "exchangeable Gaussian latent-score risk calibration",
+  "seed": 20260713,
+  "repetitions_per_setting": 5000,
+  "reference_n": 25,
+  "calibration_n": 25,
+  "test_sizes": [
+    25,
+    100
+  ],
+  "correlation_parameters": [
+    0.0,
+    0.5,
+    0.9
+  ],
+  "model_noise_scales": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+  ],
+  "alpha": 0.1,
+  "formal_guarantee_applies_to": "frozen",
+  "realized_mass_exceedance_is_descriptive_not_a_guaranteed_tail_probability": true,
+  "overall": {
+    "all_method_setting_three_se_checks_pass": true,
+    "max_nonfrozen_minus_frozen_mean_mass": 0.001341000000000002,
+    "min_nonfrozen_minus_frozen_mean_mass": -0.00102,
+    "interpretation": "no empirical risk inflation under the predeclared benign exchangeable settings; freezing remains the sufficient condition covered by the inductive proof"
+  },
+  "settings": [
+    {
+      "test_n": 25,
+      "model_error_correlation_parameter": 0.0,
+      "methods": {
+        "frozen": {
+          "mean_test_mass": 0.010406,
+          "mass_monte_carlo_se": 0.00043568910681764805,
+          "mass_plus_three_se": 0.011713067320452944,
+          "mean_test_coverage": 0.490288,
+          "mean_selected_rate": 0.01250208022599512,
+          "fraction_realized_mass_above_alpha": 0.0366,
+          "threshold_frequency": {
+            "0.0": 0.891,
+            "0.25": 0.109
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "pooled_joint": {
+          "mean_test_mass": 0.009456,
+          "mass_monte_carlo_se": 0.0004151617572187151,
+          "mass_plus_three_se": 0.010701485271656146,
+          "mean_test_coverage": 0.490016,
+          "mean_selected_rate": 0.011405604310925535,
+          "fraction_realized_mass_above_alpha": 0.0328,
+          "threshold_frequency": {
+            "0.0": 0.9004,
+            "0.25": 0.0996
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "separate_batch": {
+          "mean_test_mass": 0.009386,
+          "mass_monte_carlo_se": 0.00041392132944968496,
+          "mass_plus_three_se": 0.010627763988349056,
+          "mean_test_coverage": 0.487648,
+          "mean_selected_rate": 0.011294626886327654,
+          "fraction_realized_mass_above_alpha": 0.033,
+          "threshold_frequency": {
+            "0.0": 0.9008,
+            "0.25": 0.0992
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "deployment_only": {
+          "mean_test_mass": 0.010432,
+          "mass_monte_carlo_se": 0.00043728356770374616,
+          "mass_plus_three_se": 0.01174385070311124,
+          "mean_test_coverage": 0.491832,
+          "mean_selected_rate": 0.01257356132321523,
+          "fraction_realized_mass_above_alpha": 0.0374,
+          "threshold_frequency": {
+            "0.0": 0.891,
+            "0.25": 0.109
+          },
+          "mean_controlled_under_three_se_check": true
+        }
+      }
+    },
+    {
+      "test_n": 25,
+      "model_error_correlation_parameter": 0.5,
+      "methods": {
+        "frozen": {
+          "mean_test_mass": 0.017306000000000002,
+          "mass_monte_carlo_se": 0.0005031849678024618,
+          "mass_plus_three_se": 0.01881555490340739,
+          "mean_test_coverage": 0.5886480000000001,
+          "mean_selected_rate": 0.020206042540239708,
+          "fraction_realized_mass_above_alpha": 0.0368,
+          "threshold_frequency": {
+            "0.0": 0.7928,
+            "0.25": 0.2072
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "pooled_joint": {
+          "mean_test_mass": 0.017868000000000002,
+          "mass_monte_carlo_se": 0.000508171784845029,
+          "mass_plus_three_se": 0.019392515354535088,
+          "mean_test_coverage": 0.59388,
+          "mean_selected_rate": 0.02086702490367203,
+          "fraction_realized_mass_above_alpha": 0.0394,
+          "threshold_frequency": {
+            "0.0": 0.786,
+            "0.25": 0.214
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "separate_batch": {
+          "mean_test_mass": 0.017478,
+          "mass_monte_carlo_se": 0.0005045382195265218,
+          "mass_plus_three_se": 0.018991614658579566,
+          "mean_test_coverage": 0.590448,
+          "mean_selected_rate": 0.02047313205262342,
+          "fraction_realized_mass_above_alpha": 0.0368,
+          "threshold_frequency": {
+            "0.0": 0.791,
+            "0.25": 0.209
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "deployment_only": {
+          "mean_test_mass": 0.017162,
+          "mass_monte_carlo_se": 0.0004979184026998294,
+          "mass_plus_three_se": 0.01865575520809949,
+          "mean_test_coverage": 0.589184,
+          "mean_selected_rate": 0.020083085375569524,
+          "fraction_realized_mass_above_alpha": 0.0354,
+          "threshold_frequency": {
+            "0.0": 0.7928,
+            "0.25": 0.2072
+          },
+          "mean_controlled_under_three_se_check": true
+        }
+      }
+    },
+    {
+      "test_n": 25,
+      "model_error_correlation_parameter": 0.9,
+      "methods": {
+        "frozen": {
+          "mean_test_mass": 0.038676,
+          "mass_monte_carlo_se": 0.0004035467442502281,
+          "mass_plus_three_se": 0.03988664023275069,
+          "mean_test_coverage": 0.858568,
+          "mean_selected_rate": 0.04247261989712326,
+          "fraction_realized_mass_above_alpha": 0.0068,
+          "threshold_frequency": {
+            "0.0": 0.2486,
+            "0.25": 0.7514
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "pooled_joint": {
+          "mean_test_mass": 0.039244,
+          "mass_monte_carlo_se": 0.00039584470617438,
+          "mass_plus_three_se": 0.04043153411852314,
+          "mean_test_coverage": 0.866136,
+          "mean_selected_rate": 0.042955645968608645,
+          "fraction_realized_mass_above_alpha": 0.0064,
+          "threshold_frequency": {
+            "0.0": 0.2296,
+            "0.25": 0.7704
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "separate_batch": {
+          "mean_test_mass": 0.03932,
+          "mass_monte_carlo_se": 0.00040209931207520644,
+          "mass_plus_three_se": 0.04052629793622562,
+          "mean_test_coverage": 0.863784,
+          "mean_selected_rate": 0.043081878938316887,
+          "fraction_realized_mass_above_alpha": 0.0072,
+          "threshold_frequency": {
+            "0.0": 0.2356,
+            "0.25": 0.7644
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "deployment_only": {
+          "mean_test_mass": 0.03859,
+          "mass_monte_carlo_se": 0.00040354299571406015,
+          "mass_plus_three_se": 0.03980062898714218,
+          "mean_test_coverage": 0.860864,
+          "mean_selected_rate": 0.042264410372789295,
+          "fraction_realized_mass_above_alpha": 0.006,
+          "threshold_frequency": {
+            "0.0": 0.2486,
+            "0.25": 0.7514
+          },
+          "mean_controlled_under_three_se_check": true
+        }
+      }
+    },
+    {
+      "test_n": 100,
+      "model_error_correlation_parameter": 0.0,
+      "methods": {
+        "frozen": {
+          "mean_test_mass": 0.0095675,
+          "mass_monte_carlo_se": 0.0004063346654200997,
+          "mass_plus_three_se": 0.0107865039962603,
+          "mean_test_coverage": 0.48842,
+          "mean_selected_rate": 0.011510924684197397,
+          "fraction_realized_mass_above_alpha": 0.029,
+          "threshold_frequency": {
+            "0.0": 0.8984,
+            "0.25": 0.1016
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "pooled_joint": {
+          "mean_test_mass": 0.009541000000000001,
+          "mass_monte_carlo_se": 0.0004075408957593621,
+          "mass_plus_three_se": 0.010763622687278087,
+          "mean_test_coverage": 0.492056,
+          "mean_selected_rate": 0.011420135454377473,
+          "fraction_realized_mass_above_alpha": 0.0292,
+          "threshold_frequency": {
+            "0.0": 0.8994,
+            "0.25": 0.1006
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "separate_batch": {
+          "mean_test_mass": 0.0095275,
+          "mass_monte_carlo_se": 0.0004072717431943455,
+          "mass_plus_three_se": 0.010749315229583035,
+          "mean_test_coverage": 0.491758,
+          "mean_selected_rate": 0.011382922019718498,
+          "fraction_realized_mass_above_alpha": 0.0284,
+          "threshold_frequency": {
+            "0.0": 0.8996,
+            "0.25": 0.1004
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "deployment_only": {
+          "mean_test_mass": 0.009586,
+          "mass_monte_carlo_se": 0.00040715706573168426,
+          "mass_plus_three_se": 0.010807471197195054,
+          "mean_test_coverage": 0.491992,
+          "mean_selected_rate": 0.01149020550107131,
+          "fraction_realized_mass_above_alpha": 0.0306,
+          "threshold_frequency": {
+            "0.0": 0.8984,
+            "0.25": 0.1016
+          },
+          "mean_controlled_under_three_se_check": true
+        }
+      }
+    },
+    {
+      "test_n": 100,
+      "model_error_correlation_parameter": 0.5,
+      "methods": {
+        "frozen": {
+          "mean_test_mass": 0.017119,
+          "mass_monte_carlo_se": 0.00048535923038148075,
+          "mass_plus_three_se": 0.018575077691144443,
+          "mean_test_coverage": 0.582674,
+          "mean_selected_rate": 0.02008816343641956,
+          "fraction_realized_mass_above_alpha": 0.017,
+          "threshold_frequency": {
+            "0.0": 0.7966,
+            "0.25": 0.2034
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "pooled_joint": {
+          "mean_test_mass": 0.01846,
+          "mass_monte_carlo_se": 0.000498645575014856,
+          "mass_plus_three_se": 0.01995593672504457,
+          "mean_test_coverage": 0.592904,
+          "mean_selected_rate": 0.021544025332069762,
+          "fraction_realized_mass_above_alpha": 0.0158,
+          "threshold_frequency": {
+            "0.0": 0.781,
+            "0.25": 0.219
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "separate_batch": {
+          "mean_test_mass": 0.018208,
+          "mass_monte_carlo_se": 0.0004959263410902444,
+          "mass_plus_three_se": 0.019695779023270733,
+          "mean_test_coverage": 0.59127,
+          "mean_selected_rate": 0.02132203349097777,
+          "fraction_realized_mass_above_alpha": 0.0158,
+          "threshold_frequency": {
+            "0.0": 0.7836,
+            "0.25": 0.2164
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "deployment_only": {
+          "mean_test_mass": 0.017122000000000002,
+          "mass_monte_carlo_se": 0.00048509018305583083,
+          "mass_plus_three_se": 0.018577270549167496,
+          "mean_test_coverage": 0.5869260000000001,
+          "mean_selected_rate": 0.020041839883235286,
+          "fraction_realized_mass_above_alpha": 0.0162,
+          "threshold_frequency": {
+            "0.0": 0.7966,
+            "0.25": 0.2034
+          },
+          "mean_controlled_under_three_se_check": true
+        }
+      }
+    },
+    {
+      "test_n": 100,
+      "model_error_correlation_parameter": 0.9,
+      "methods": {
+        "frozen": {
+          "mean_test_mass": 0.0387855,
+          "mass_monte_carlo_se": 0.00033853606792165697,
+          "mass_plus_three_se": 0.03980110820376497,
+          "mean_test_coverage": 0.860258,
+          "mean_selected_rate": 0.04257319997115087,
+          "fraction_realized_mass_above_alpha": 0,
+          "threshold_frequency": {
+            "0.0": 0.245,
+            "0.25": 0.755
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "pooled_joint": {
+          "mean_test_mass": 0.0387775,
+          "mass_monte_carlo_se": 0.00032375656350486936,
+          "mass_plus_three_se": 0.03974876969051461,
+          "mean_test_coverage": 0.867272,
+          "mean_selected_rate": 0.042458436721857735,
+          "fraction_realized_mass_above_alpha": 0,
+          "threshold_frequency": {
+            "0.0": 0.2292,
+            "0.25": 0.7708
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "separate_batch": {
+          "mean_test_mass": 0.0383125,
+          "mass_monte_carlo_se": 0.0003290446365230178,
+          "mass_plus_three_se": 0.03929963390956905,
+          "mean_test_coverage": 0.864926,
+          "mean_selected_rate": 0.04195688265410469,
+          "fraction_realized_mass_above_alpha": 0,
+          "threshold_frequency": {
+            "0.0": 0.2408,
+            "0.25": 0.7592
+          },
+          "mean_controlled_under_three_se_check": true
+        },
+        "deployment_only": {
+          "mean_test_mass": 0.038084,
+          "mass_monte_carlo_se": 0.0003303257662102133,
+          "mass_plus_three_se": 0.03907497729863064,
+          "mean_test_coverage": 0.864012,
+          "mean_selected_rate": 0.041694518900886726,
+          "fraction_realized_mass_above_alpha": 0,
+          "threshold_frequency": {
+            "0.0": 0.245,
+            "0.25": 0.755
+          },
+          "mean_controlled_under_three_se_check": true
+        }
+      }
+    }
+  ]
+}

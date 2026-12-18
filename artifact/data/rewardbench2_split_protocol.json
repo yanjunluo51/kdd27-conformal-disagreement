@@ -1,0 +1,11 @@
+{
+  "protocol_version": "rewardbench2-global-uniform-v1",
+  "frozen_at_utc": "2026-07-13T13:56:38Z",
+  "seed_hex": "0c207422ee3ebffc",
+  "seed_integer": 873826021084676092,
+  "seed_source": "One 64-bit value generated once with OpenSSL RAND_bytes before the revised split was evaluated.",
+  "assignment": "Sort the 1763 non-Ties prompts by official source_row, apply random.Random(seed_integer).shuffle once, assign the first 881 prompts to calibration and the remaining 882 to test, then expand prompts into pairs.",
+  "implementation_scope": "This seeded PRNG shuffle is the reproducible implementation of an ideal uniform permutation. The finite-panel theorem concerns expectation under the ideal assignment mechanism, not literal uniformity over all permutations from a finite seed.",
+  "exclusions": "The permutation key and assignment use neither subset nor gold outcomes.",
+  "commitment": "This first frozen assignment is retained regardless of the resulting coverage or accuracy; no alternative seed is screened."
+}

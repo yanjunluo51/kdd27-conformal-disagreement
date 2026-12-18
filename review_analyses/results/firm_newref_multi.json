@@ -1,0 +1,32 @@
+{
+ "2": {
+  "draws": 4000,
+  "cov_orig": 0.6346,
+  "cov_new": 0.66202,
+  "mass_new": 0.0243675,
+  "exceed_frac": 0.0115,
+  "status_change": 0.12044,
+  "jaccard": 0.8359910676728672,
+  "jac_undefined": 0
+ },
+ "3": {
+  "draws": 4000,
+  "cov_orig": 0.2644,
+  "cov_new": 0.28581,
+  "mass_new": 0.00055,
+  "exceed_frac": 0.004,
+  "status_change": 0.17659,
+  "jaccard": 0.5284056359556173,
+  "jac_undefined": 6
+ },
+ "6": {
+  "draws": 4000,
+  "cov_orig": 0.1596,
+  "cov_new": 0.14502,
+  "mass_new": 0.0196925,
+  "exceed_frac": 0.02,
+  "status_change": 0.11946,
+  "jaccard": 0.5076802785686971,
+  "jac_undefined": 103
+ }
+}

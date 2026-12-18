@@ -1,0 +1,123 @@
+{
+  "protocol": {
+    "seed": 20260628,
+    "splits": 200,
+    "ridge": 0.1,
+    "api_calls": 0,
+    "external_model": "claude",
+    "consensus_rule": "strict four-model majority; 2-2 ties excluded from disagreement rates"
+  },
+  "claude_position_inconsistency": 0.228108,
+  "absolute": {
+    "summary": {
+      "coverage": 0.6346,
+      "coverage_split_interval": [
+        0.16,
+        0.96
+      ],
+      "mass": 0.0221,
+      "mass_split_interval": [
+        0.0,
+        0.1
+      ],
+      "rate": 0.025079,
+      "rate_split_interval": [
+        0.0,
+        0.108696
+      ],
+      "strict_coverage": 0.6346,
+      "strict_coverage_split_interval": [
+        0.16,
+        0.96
+      ],
+      "tie_fraction_panel": 0.1478,
+      "tie_fraction_panel_split_interval": [
+        0.04,
+        0.36
+      ],
+      "tie_fraction_certified": 0.0,
+      "tie_fraction_certified_split_interval": [
+        0.0,
+        0.0
+      ],
+      "claude_flip_panel": 0.013789,
+      "claude_flip_panel_split_interval": [
+        0,
+        0.055556
+      ],
+      "claude_flip_certified": 0.003414,
+      "claude_flip_certified_split_interval": [
+        0,
+        0.047619
+      ],
+      "flip_gap_panel_minus_certified": 0.010374,
+      "flip_gap_panel_minus_certified_split_interval": [
+        0,
+        0.055556
+      ],
+      "empty_certificate_frequency": 0,
+      "threshold": 0.07375
+    },
+    "diagnostics": {
+      "fits": 0,
+      "all_converged": true,
+      "failed_fits": 0
+    }
+  },
+  "bradley_terry": {
+    "summary": {
+      "coverage": 0.776,
+      "coverage_split_interval": [
+        0.56,
+        0.96
+      ],
+      "mass": 0.0413,
+      "mass_split_interval": [
+        0.0,
+        0.09
+      ],
+      "rate": 0.050913,
+      "rate_split_interval": [
+        0.0,
+        0.107143
+      ],
+      "strict_coverage": 0.776,
+      "strict_coverage_split_interval": [
+        0.56,
+        0.96
+      ],
+      "tie_fraction_panel": 0.1892,
+      "tie_fraction_panel_split_interval": [
+        0.04,
+        0.4
+      ],
+      "tie_fraction_certified": 0.0,
+      "tie_fraction_certified_split_interval": [
+        0.0,
+        0.0
+      ],
+      "claude_flip_panel": 0.102917,
+      "claude_flip_panel_split_interval": [
+        0,
+        0.266667
+      ],
+      "claude_flip_certified": 0.092018,
+      "claude_flip_certified_split_interval": [
+        0,
+        0.266667
+      ],
+      "flip_gap_panel_minus_certified": 0.010899,
+      "flip_gap_panel_minus_certified_split_interval": [
+        0.0,
+        0.117647
+      ],
+      "empty_certificate_frequency": 0,
+      "threshold": 0.205
+    },
+    "diagnostics": {
+      "fits": 3000,
+      "all_converged": true,
+      "failed_fits": 0
+    }
+  }
+}

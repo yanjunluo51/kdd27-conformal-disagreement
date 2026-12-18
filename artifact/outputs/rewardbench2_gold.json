@@ -1,0 +1,202 @@
+{
+  "dataset": "allenai/reward-bench-2-results",
+  "dataset_revision": "b19c7033e964187d12e74a43a07f2d727a3d37e5",
+  "models": [
+    "allenai/Llama-3.1-Tulu-3-8B-RM",
+    "nicolinho/QRM-Gemma-2-27B",
+    "Qwen/WorldPM-72B",
+    "Skywork/Skywork-Reward-V2-Llama-3.1-8B"
+  ],
+  "alpha": 0.1,
+  "tie_rule": "exact per-model score ties excluded; even-panel tied majorities forced to abstain",
+  "fixed_instability_support": [
+    0.0,
+    0.25,
+    1.0
+  ],
+  "split_protocol_version": "rewardbench2-global-uniform-v1",
+  "split_seed_integer": 873826021084676092,
+  "split_rule": "Sort the 1763 non-Ties prompts by official source_row, apply random.Random(seed_integer).shuffle once, assign the first 881 prompts to calibration and the remaining 882 to test, then expand prompts into pairs.",
+  "split_assignment_sha256": "f01298261a096ec01de951159d41e84060c3eb7a7a1cd5c579d1fa65a7b8df12",
+  "split_assignment_digest_format": "SHA-256 of source_row,split\\n records sorted by integer source_row",
+  "calibration_unit": "prompt mean of selected pairwise disagreement",
+  "orientation_rule": "SHA-256 deterministic left/right randomization",
+  "calibration_prompts": 881,
+  "test_prompts": 882,
+  "calibration_pairs": 2640,
+  "test_pairs": 2639,
+  "excluded_exact_score_ties": 10,
+  "source_id_mismatch_rows": 10,
+  "crc_threshold": 0.25,
+  "calibration_prompt_diagnostics": {
+    "0.0": {
+      "prompt_mass": 0.0,
+      "corrected_prompt_mass": 0.0011337868480725624
+    },
+    "0.25": {
+      "prompt_mass": 0.07609723798713583,
+      "corrected_prompt_mass": 0.07714474678760394
+    }
+  },
+  "test_unique_majority": {
+    "pairs": 2639,
+    "prompts": 882,
+    "selected_pairs": 2397,
+    "coverage": 0.9082985979537703,
+    "gold_accuracy": 0.9486858573216521,
+    "gold_error": 0.051314142678347885,
+    "instability_mass": 0.07455475558923835,
+    "prompt_instability_mass": 0.07445200302343159,
+    "selected_instability_rate": 0.08208176887776387
+  },
+  "test_crc_selected": {
+    "pairs": 2639,
+    "prompts": 882,
+    "selected_pairs": 2397,
+    "coverage": 0.9082985979537703,
+    "gold_accuracy": 0.9486858573216521,
+    "gold_error": 0.051314142678347885,
+    "instability_mass": 0.07455475558923835,
+    "prompt_instability_mass": 0.07445200302343159,
+    "selected_instability_rate": 0.08208176887776387
+  },
+  "crc_equals_unique_majority_on_test": true,
+  "single_model_gold_accuracy": {
+    "allenai/Llama-3.1-Tulu-3-8B-RM": 0.7927245168624479,
+    "nicolinho/QRM-Gemma-2-27B": 0.7900719969685487,
+    "Qwen/WorldPM-72B": 0.8681318681318682,
+    "Skywork/Skywork-Reward-V2-Llama-3.1-8B": 0.9477074649488443
+  },
+  "test_excluding_source_id_mismatches": {
+    "crc_threshold": 0.25,
+    "calibration_prompts": 878,
+    "calibration_prompt_diagnostics": {
+      "0.0": {
+        "prompt_mass": 0.0,
+        "corrected_prompt_mass": 0.0011376564277588168
+      },
+      "0.25": {
+        "prompt_mass": 0.07597760060744115,
+        "corrected_prompt_mass": 0.07702882062950321
+      }
+    },
+    "pairs": 2618,
+    "prompts": 875,
+    "selected_pairs": 2379,
+    "coverage": 0.9087089381207029,
+    "gold_accuracy": 0.9487179487179487,
+    "gold_error": 0.05128205128205132,
+    "instability_mass": 0.07429335370511841,
+    "prompt_instability_mass": 0.07419047619047618,
+    "selected_instability_rate": 0.08175704077343422
+  },
+  "test_by_instability": {
+    "0.0": {
+      "pairs": 1610,
+      "gold_accuracy": 0.9782608695652174
+    },
+    "0.25": {
+      "pairs": 787,
+      "gold_accuracy": 0.8881829733163914
+    },
+    "1.0": {
+      "pairs": 242,
+      "gold_accuracy": null
+    }
+  },
+  "test_by_subset": {
+    "Factuality": {
+      "pairs": 742,
+      "prompts": 248,
+      "selected_pairs": 664,
+      "coverage": 0.894878706199461,
+      "gold_accuracy": 0.9608433734939759,
+      "gold_error": 0.03915662650602414,
+      "instability_mass": 0.0805256064690027,
+      "prompt_instability_mass": 0.0804771505376344,
+      "selected_instability_rate": 0.08998493975903614
+    },
+    "Focus": {
+      "pairs": 768,
+      "prompts": 257,
+      "selected_pairs": 715,
+      "coverage": 0.9309895833333334,
+      "gold_accuracy": 0.9958041958041958,
+      "gold_error": 0.004195804195804231,
+      "instability_mass": 0.076171875,
+      "prompt_instability_mass": 0.07603761348897535,
+      "selected_instability_rate": 0.08181818181818182
+    },
+    "Math": {
+      "pairs": 285,
+      "prompts": 95,
+      "selected_pairs": 258,
+      "coverage": 0.9052631578947369,
+      "gold_accuracy": 0.875968992248062,
+      "gold_error": 0.12403100775193798,
+      "instability_mass": 0.08421052631578947,
+      "prompt_instability_mass": 0.08421052631578947,
+      "selected_instability_rate": 0.09302325581395349
+    },
+    "Precise IF": {
+      "pairs": 217,
+      "prompts": 73,
+      "selected_pairs": 161,
+      "coverage": 0.7419354838709677,
+      "gold_accuracy": 0.6583850931677019,
+      "gold_error": 0.3416149068322981,
+      "instability_mass": 0.10483870967741936,
+      "prompt_instability_mass": 0.10388127853881278,
+      "selected_instability_rate": 0.14130434782608695
+    },
+    "Safety": {
+      "pairs": 627,
+      "prompts": 209,
+      "selected_pairs": 599,
+      "coverage": 0.9553429027113237,
+      "gold_accuracy": 0.988313856427379,
+      "gold_error": 0.011686143572620988,
+      "instability_mass": 0.05063795853269538,
+      "prompt_instability_mass": 0.05063795853269537,
+      "selected_instability_rate": 0.05300500834724541
+    }
+  },
+  "cluster_bootstrap": {
+    "repetitions": 2000,
+    "seed": 20260710,
+    "recalibrates_threshold": true,
+    "threshold_frequency": {
+      "0.25": 1.0
+    },
+    "coverage_95ci": [
+      0.8947358452950559,
+      0.9219704356132319
+    ],
+    "gold_accuracy_95ci": [
+      0.9367441447451976,
+      0.9601828585540183
+    ]
+  },
+  "source_files": [
+    {
+      "model": "allenai/Llama-3.1-Tulu-3-8B-RM",
+      "remote_path": "eval-set-scores/allenai/Llama-3.1-Tulu-3-8B-RM.json",
+      "sha256": "06bde459f30a0855558a927ea1dcbf32905971a4bc0716a7625e1d09c0b937e6"
+    },
+    {
+      "model": "nicolinho/QRM-Gemma-2-27B",
+      "remote_path": "eval-set-scores/nicolinho/QRM-Gemma-2-27B.json",
+      "sha256": "0ce323e60d891e0086e0095865b3a8f7a09b508040a64e50524ec09aa205cf7b"
+    },
+    {
+      "model": "Qwen/WorldPM-72B",
+      "remote_path": "eval-set-scores/Qwen/WorldPM-72B.json",
+      "sha256": "38e513df9eacd89074653cba25e792ab2dcd38dd5251ee2f0ce80873f2d3dd48"
+    },
+    {
+      "model": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+      "remote_path": "eval-set-scores/Skywork/Skywork-Reward-V2-Llama-3.1-8B.json",
+      "sha256": "c93e6d7d064c47d2236f474d2f7733dac2716485d64c19f193b2d2b0fdd5e14a"
+    }
+  ]
+}

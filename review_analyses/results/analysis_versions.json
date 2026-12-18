@@ -1,0 +1,101 @@
+{
+ "missing": {},
+ "rows": [
+  {
+   "scheme": "abs",
+   "old": "llama33",
+   "new": "llama4",
+   "base": {
+    "cov": 0.6742,
+    "mass": 0.0291,
+    "exceed": 3,
+    "rate": 0.03377463848603723,
+    "fail_closed": 0,
+    "cov_scorable": 0.6742,
+    "mass_scorable": 0.0291
+   },
+   "swapped": {
+    "cov": 0.7764,
+    "mass": 0.0364,
+    "exceed": 0,
+    "rate": 0.042121885391178865,
+    "fail_closed": 0,
+    "cov_scorable": 0.7764,
+    "mass_scorable": 0.0364
+   },
+   "jac": 0.7646561469727458
+  },
+  {
+   "scheme": "abs",
+   "old": "qwen3",
+   "new": "qwen3next",
+   "base": {
+    "cov": 0.6742,
+    "mass": 0.0291,
+    "exceed": 3,
+    "rate": 0.03377463848603723,
+    "fail_closed": 0,
+    "cov_scorable": 0.6742,
+    "mass_scorable": 0.0291
+   },
+   "swapped": {
+    "cov": 0.4766,
+    "mass": 0.0111,
+    "exceed": 12,
+    "rate": 0.012492772444946358,
+    "fail_closed": 0,
+    "cov_scorable": 0.4766,
+    "mass_scorable": 0.0111
+   },
+   "jac": 0.6793550560483324
+  },
+  {
+   "scheme": "pw",
+   "old": "llama33",
+   "new": "llama4",
+   "base": {
+    "cov": 0.5272,
+    "mass": 0.00305,
+    "exceed": 4,
+    "rate": 0.003233695652173913,
+    "fail_closed": 3,
+    "cov_scorable": 0.5352284263959391,
+    "mass_scorable": 0.0030964467005076142
+   },
+   "swapped": {
+    "cov": 0.5574,
+    "mass": 0.0102,
+    "exceed": 5,
+    "rate": 0.011868557408401264,
+    "fail_closed": 3,
+    "cov_scorable": 0.5658883248730965,
+    "mass_scorable": 0.010355329949238578
+   },
+   "jac": 0.9330308046160843
+  },
+  {
+   "scheme": "pw",
+   "old": "qwen3",
+   "new": "qwen3next",
+   "base": {
+    "cov": 0.5272,
+    "mass": 0.00305,
+    "exceed": 4,
+    "rate": 0.003233695652173913,
+    "fail_closed": 3,
+    "cov_scorable": 0.5352284263959391,
+    "mass_scorable": 0.0030964467005076142
+   },
+   "swapped": {
+    "cov": 0.4968,
+    "mass": 0.0025,
+    "exceed": 3,
+    "rate": 0.002637310606060606,
+    "fail_closed": 3,
+    "cov_scorable": 0.5043654822335025,
+    "mass_scorable": 0.002538071065989848
+   },
+   "jac": 0.9146730082722417
+  }
+ ]
+}

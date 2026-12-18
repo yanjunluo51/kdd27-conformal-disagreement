@@ -1,0 +1,885 @@
+{
+  "frontier": {
+    "absolute": [
+      {
+        "T": 2,
+        "coverage": 0.6346,
+        "coverage_split_interval": [
+          0.16,
+          0.96
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.0221,
+        "mass_above_alpha_count": 1,
+        "mass_above_alpha_frequency": 0.005,
+        "mass_split_interval": [
+          0.0,
+          0.1
+        ],
+        "rate": 0.025079,
+        "rate_split_interval": [
+          0.0,
+          0.108696
+        ],
+        "threshold": 0.07375
+      },
+      {
+        "T": 3,
+        "coverage": 0.2644,
+        "coverage_split_interval": [
+          0.04,
+          0.88
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.0037,
+        "mass_above_alpha_count": 2,
+        "mass_above_alpha_frequency": 0.01,
+        "mass_split_interval": [
+          0.0,
+          0.08
+        ],
+        "rate": 0.004612,
+        "rate_split_interval": [
+          0.0,
+          0.083333
+        ],
+        "threshold": 0.0225
+      },
+      {
+        "T": 4,
+        "coverage": 0.17,
+        "coverage_split_interval": [
+          0.0,
+          0.56
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.00705,
+        "mass_above_alpha_count": 7,
+        "mass_above_alpha_frequency": 0.035,
+        "mass_split_interval": [
+          0.0,
+          0.12
+        ],
+        "rate": 0.014311,
+        "rate_split_interval": [
+          0.0,
+          0.225
+        ],
+        "threshold": 0.0325
+      },
+      {
+        "T": 5,
+        "coverage": 0.145,
+        "coverage_split_interval": [
+          0.0,
+          0.52
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.01585,
+        "mass_above_alpha_count": 8,
+        "mass_above_alpha_frequency": 0.04,
+        "mass_split_interval": [
+          0.0,
+          0.12
+        ],
+        "rate": 0.04105,
+        "rate_split_interval": [
+          0.0,
+          0.25
+        ],
+        "threshold": 0.0875
+      },
+      {
+        "T": 6,
+        "coverage": 0.1596,
+        "coverage_split_interval": [
+          0.0,
+          0.48
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.01985,
+        "mass_above_alpha_count": 9,
+        "mass_above_alpha_frequency": 0.045,
+        "mass_split_interval": [
+          0.0,
+          0.12
+        ],
+        "rate": 0.051602,
+        "rate_split_interval": [
+          0.0,
+          0.25
+        ],
+        "threshold": 0.10125
+      },
+      {
+        "T": 7,
+        "coverage": 0.1606,
+        "coverage_split_interval": [
+          0.0,
+          0.48
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.02565,
+        "mass_above_alpha_count": 8,
+        "mass_above_alpha_frequency": 0.04,
+        "mass_split_interval": [
+          0.0,
+          0.11
+        ],
+        "rate": 0.073259,
+        "rate_split_interval": [
+          0.0,
+          0.277778
+        ],
+        "threshold": 0.1225
+      },
+      {
+        "T": 8,
+        "coverage": 0.1596,
+        "coverage_split_interval": [
+          0.0,
+          0.48
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.0252,
+        "mass_above_alpha_count": 6,
+        "mass_above_alpha_frequency": 0.03,
+        "mass_split_interval": [
+          0.0,
+          0.11
+        ],
+        "rate": 0.071462,
+        "rate_split_interval": [
+          0.0,
+          0.277778
+        ],
+        "threshold": 0.1375
+      }
+    ],
+    "pairwise": [
+      {
+        "T": 2,
+        "coverage": 0.7538,
+        "coverage_split_interval": [
+          0.48,
+          0.96
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.03725,
+        "mass_above_alpha_count": 0,
+        "mass_above_alpha_frequency": 0.0,
+        "mass_split_interval": [
+          0.0,
+          0.09
+        ],
+        "rate": 0.046185,
+        "rate_split_interval": [
+          0.0,
+          0.109375
+        ],
+        "threshold": 0.19
+      },
+      {
+        "T": 3,
+        "coverage": 0.5748,
+        "coverage_split_interval": [
+          0.24,
+          0.84
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.0401,
+        "mass_above_alpha_count": 12,
+        "mass_above_alpha_frequency": 0.06,
+        "mass_split_interval": [
+          0.0,
+          0.12
+        ],
+        "rate": 0.05706,
+        "rate_split_interval": [
+          0.0,
+          0.154762
+        ],
+        "threshold": 0.2325
+      },
+      {
+        "T": 4,
+        "coverage": 0.4142,
+        "coverage_split_interval": [
+          0.12,
+          0.72
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.0289,
+        "mass_above_alpha_count": 9,
+        "mass_above_alpha_frequency": 0.045,
+        "mass_split_interval": [
+          0.0,
+          0.12
+        ],
+        "rate": 0.049362,
+        "rate_split_interval": [
+          0.0,
+          0.194444
+        ],
+        "threshold": 0.1475
+      },
+      {
+        "T": 5,
+        "coverage": 0.3238,
+        "coverage_split_interval": [
+          0.08,
+          0.68
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.028,
+        "mass_above_alpha_count": 10,
+        "mass_above_alpha_frequency": 0.05,
+        "mass_split_interval": [
+          0.0,
+          0.11
+        ],
+        "rate": 0.052928,
+        "rate_split_interval": [
+          0.0,
+          0.211538
+        ],
+        "threshold": 0.1125
+      },
+      {
+        "T": 6,
+        "coverage": 0.2962,
+        "coverage_split_interval": [
+          0.04,
+          0.64
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.03165,
+        "mass_above_alpha_count": 11,
+        "mass_above_alpha_frequency": 0.055,
+        "mass_split_interval": [
+          0.0,
+          0.13
+        ],
+        "rate": 0.069091,
+        "rate_split_interval": [
+          0.0,
+          0.25
+        ],
+        "threshold": 0.135
+      },
+      {
+        "T": 7,
+        "coverage": 0.2806,
+        "coverage_split_interval": [
+          0.04,
+          0.6
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.03785,
+        "mass_above_alpha_count": 9,
+        "mass_above_alpha_frequency": 0.045,
+        "mass_split_interval": [
+          0.0,
+          0.12
+        ],
+        "rate": 0.096705,
+        "rate_split_interval": [
+          0.0,
+          0.25
+        ],
+        "threshold": 0.16375
+      },
+      {
+        "T": 8,
+        "coverage": 0.2798,
+        "coverage_split_interval": [
+          0.04,
+          0.52
+        ],
+        "empty_certificate_frequency": 0.0,
+        "mass": 0.0428,
+        "mass_above_alpha_count": 11,
+        "mass_above_alpha_frequency": 0.055,
+        "mass_split_interval": [
+          0.0,
+          0.13
+        ],
+        "rate": 0.119817,
+        "rate_split_interval": [
+          0.0,
+          0.3125
+        ],
+        "threshold": 0.19875
+      }
+    ]
+  },
+  "input_counts": {
+    "absolute_calls": 300,
+    "firms": 75,
+    "models": 4,
+    "pairwise_calls": 22200
+  },
+  "no_certification_rate": {
+    "absolute": 0.2243,
+    "pairwise": 0.2458
+  },
+  "pairwise_comparison": {
+    "analysis_roles": {
+      "primary": "counterbalanced_consistent_win_fraction",
+      "selection_uses_evaluation_outcomes": false,
+      "sensitivity": "ridge_bradley_terry_gamma_0.1"
+    },
+    "bt_ridge_sensitivity": {
+      "0.0001": {
+        "all_converged": false,
+        "coverage_T2": 0.7644,
+        "mass_T2": 0.04005
+      },
+      "0.001": {
+        "all_converged": false,
+        "coverage_T2": 0.7676,
+        "mass_T2": 0.0407
+      },
+      "0.01": {
+        "all_converged": false,
+        "coverage_T2": 0.7706,
+        "mass_T2": 0.0407
+      },
+      "0.1": {
+        "all_converged": true,
+        "coverage_T2": 0.776,
+        "mass_T2": 0.0413
+      }
+    },
+    "primary_pairwise_method": "consistent_win",
+    "scheme_a": {
+      "diagnostics": {
+        "all_converged": true,
+        "failed_fits": 0,
+        "fits": 0
+      },
+      "frontier": [
+        {
+          "T": 2,
+          "coverage": 0.7538,
+          "coverage_split_interval": [
+            0.48,
+            0.96
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.03725,
+          "mass_above_alpha_count": 0,
+          "mass_above_alpha_frequency": 0.0,
+          "mass_split_interval": [
+            0.0,
+            0.09
+          ],
+          "rate": 0.046185,
+          "rate_split_interval": [
+            0.0,
+            0.109375
+          ],
+          "threshold": 0.19
+        },
+        {
+          "T": 3,
+          "coverage": 0.5748,
+          "coverage_split_interval": [
+            0.24,
+            0.84
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0401,
+          "mass_above_alpha_count": 12,
+          "mass_above_alpha_frequency": 0.06,
+          "mass_split_interval": [
+            0.0,
+            0.12
+          ],
+          "rate": 0.05706,
+          "rate_split_interval": [
+            0.0,
+            0.154762
+          ],
+          "threshold": 0.2325
+        },
+        {
+          "T": 4,
+          "coverage": 0.4142,
+          "coverage_split_interval": [
+            0.12,
+            0.72
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0289,
+          "mass_above_alpha_count": 9,
+          "mass_above_alpha_frequency": 0.045,
+          "mass_split_interval": [
+            0.0,
+            0.12
+          ],
+          "rate": 0.049362,
+          "rate_split_interval": [
+            0.0,
+            0.194444
+          ],
+          "threshold": 0.1475
+        },
+        {
+          "T": 5,
+          "coverage": 0.3238,
+          "coverage_split_interval": [
+            0.08,
+            0.68
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.028,
+          "mass_above_alpha_count": 10,
+          "mass_above_alpha_frequency": 0.05,
+          "mass_split_interval": [
+            0.0,
+            0.11
+          ],
+          "rate": 0.052928,
+          "rate_split_interval": [
+            0.0,
+            0.211538
+          ],
+          "threshold": 0.1125
+        },
+        {
+          "T": 6,
+          "coverage": 0.2962,
+          "coverage_split_interval": [
+            0.04,
+            0.64
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.03165,
+          "mass_above_alpha_count": 11,
+          "mass_above_alpha_frequency": 0.055,
+          "mass_split_interval": [
+            0.0,
+            0.13
+          ],
+          "rate": 0.069091,
+          "rate_split_interval": [
+            0.0,
+            0.25
+          ],
+          "threshold": 0.135
+        },
+        {
+          "T": 7,
+          "coverage": 0.2806,
+          "coverage_split_interval": [
+            0.04,
+            0.6
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.03785,
+          "mass_above_alpha_count": 9,
+          "mass_above_alpha_frequency": 0.045,
+          "mass_split_interval": [
+            0.0,
+            0.12
+          ],
+          "rate": 0.096705,
+          "rate_split_interval": [
+            0.0,
+            0.25
+          ],
+          "threshold": 0.16375
+        },
+        {
+          "T": 8,
+          "coverage": 0.2798,
+          "coverage_split_interval": [
+            0.04,
+            0.52
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0428,
+          "mass_above_alpha_count": 11,
+          "mass_above_alpha_frequency": 0.055,
+          "mass_split_interval": [
+            0.0,
+            0.13
+          ],
+          "rate": 0.119817,
+          "rate_split_interval": [
+            0.0,
+            0.3125
+          ],
+          "threshold": 0.19875
+        }
+      ],
+      "no_certification_rate": 0.2458,
+      "risk_coverage": {
+        "AuRC": 0.036284,
+        "coverage": [
+          0.6048,
+          0.804,
+          0.804,
+          0.804,
+          1.0
+        ],
+        "risk": [
+          0.0,
+          0.06172,
+          0.06172,
+          0.06172,
+          0.2458
+        ],
+        "thresholds": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      },
+      "unanimity": 0.6048,
+      "unique_majority": {
+        "coverage": 0.804,
+        "mass": 0.0498,
+        "rate": 0.06172
+      }
+    },
+    "scheme_b": {
+      "diagnostics": {
+        "all_converged": true,
+        "failed_fits": 0,
+        "fits": 2400
+      },
+      "frontier": [
+        {
+          "T": 2,
+          "coverage": 0.776,
+          "coverage_split_interval": [
+            0.56,
+            0.96
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0413,
+          "mass_above_alpha_count": 0,
+          "mass_above_alpha_frequency": 0.0,
+          "mass_split_interval": [
+            0.0,
+            0.09
+          ],
+          "rate": 0.050913,
+          "rate_split_interval": [
+            0.0,
+            0.107143
+          ],
+          "threshold": 0.205
+        },
+        {
+          "T": 3,
+          "coverage": 0.5708,
+          "coverage_split_interval": [
+            0.24,
+            0.84
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0403,
+          "mass_above_alpha_count": 7,
+          "mass_above_alpha_frequency": 0.035,
+          "mass_split_interval": [
+            0.0,
+            0.11
+          ],
+          "rate": 0.059677,
+          "rate_split_interval": [
+            0.0,
+            0.161765
+          ],
+          "threshold": 0.25125
+        },
+        {
+          "T": 4,
+          "coverage": 0.4274,
+          "coverage_split_interval": [
+            0.12,
+            0.76
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.03175,
+          "mass_above_alpha_count": 10,
+          "mass_above_alpha_frequency": 0.05,
+          "mass_split_interval": [
+            0.0,
+            0.12
+          ],
+          "rate": 0.054131,
+          "rate_split_interval": [
+            0.0,
+            0.196429
+          ],
+          "threshold": 0.16
+        },
+        {
+          "T": 5,
+          "coverage": 0.3352,
+          "coverage_split_interval": [
+            0.08,
+            0.68
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0329,
+          "mass_above_alpha_count": 13,
+          "mass_above_alpha_frequency": 0.065,
+          "mass_split_interval": [
+            0.0,
+            0.13
+          ],
+          "rate": 0.065102,
+          "rate_split_interval": [
+            0.0,
+            0.230769
+          ],
+          "threshold": 0.13875
+        },
+        {
+          "T": 6,
+          "coverage": 0.3238,
+          "coverage_split_interval": [
+            0.08,
+            0.64
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0386,
+          "mass_above_alpha_count": 11,
+          "mass_above_alpha_frequency": 0.055,
+          "mass_split_interval": [
+            0.0,
+            0.13
+          ],
+          "rate": 0.083465,
+          "rate_split_interval": [
+            0.0,
+            0.25
+          ],
+          "threshold": 0.16875
+        },
+        {
+          "T": 7,
+          "coverage": 0.2748,
+          "coverage_split_interval": [
+            0.04,
+            0.6
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.03635,
+          "mass_above_alpha_count": 12,
+          "mass_above_alpha_frequency": 0.06,
+          "mass_split_interval": [
+            0.0,
+            0.13
+          ],
+          "rate": 0.087778,
+          "rate_split_interval": [
+            0.0,
+            0.25
+          ],
+          "threshold": 0.155
+        },
+        {
+          "T": 8,
+          "coverage": 0.2784,
+          "coverage_split_interval": [
+            0.04,
+            0.56
+          ],
+          "empty_certificate_frequency": 0.0,
+          "mass": 0.0399,
+          "mass_above_alpha_count": 10,
+          "mass_above_alpha_frequency": 0.05,
+          "mass_split_interval": [
+            0.0,
+            0.12
+          ],
+          "rate": 0.109299,
+          "rate_split_interval": [
+            0.0,
+            0.25
+          ],
+          "threshold": 0.18625
+        }
+      ],
+      "no_certification_rate": 0.2392,
+      "risk_coverage": {
+        "AuRC": 0.034588,
+        "coverage": [
+          0.6108,
+          0.8108,
+          0.8108,
+          0.8108,
+          1.0
+        ],
+        "risk": [
+          0.0,
+          0.061457,
+          0.061457,
+          0.061457,
+          0.2392
+        ],
+        "thresholds": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      },
+      "unanimity": 0.6108,
+      "unique_majority": {
+        "coverage": 0.8108,
+        "mass": 0.05,
+        "rate": 0.061457
+      }
+    },
+    "selected_bt_ridge": 0.1,
+    "vendor_a": {
+      "certified_coverage": 0.66505,
+      "certified_flip": 0.078685,
+      "certified_flip_split_interval": [
+        0,
+        0.28
+      ],
+      "empty_certificate_frequency": 0,
+      "panel_flip": 0.2458
+    },
+    "vendor_b": {
+      "certified_coverage": 0.67205,
+      "certified_flip": 0.079049,
+      "certified_flip_split_interval": [
+        0,
+        0.28
+      ],
+      "empty_certificate_frequency": 0,
+      "panel_flip": 0.2392
+    }
+  },
+  "primary_pairwise_method": "consistent_win",
+  "protocol": {
+    "calibration_items": 25,
+    "reference_items": 25,
+    "splits": 200,
+    "test_items": 25
+  },
+  "real_anchor": {
+    "absolute_auc": 0.530093,
+    "absolute_auc_ci": [
+      0.414352,
+      0.662037
+    ],
+    "gap_ci": [
+      -0.060185,
+      0.211806
+    ],
+    "n_items": 24,
+    "n_positive": 6,
+    "pairwise_auc": 0.604167,
+    "pairwise_auc_ci": [
+      0.407407,
+      0.789352
+    ]
+  },
+  "risk_coverage": {
+    "absolute": {
+      "AuRC": 0.037307,
+      "coverage": [
+        0.5462,
+        0.8522,
+        0.8522,
+        0.8522,
+        1.0
+      ],
+      "risk": [
+        0.0,
+        0.091369,
+        0.091369,
+        0.091369,
+        0.2243
+      ],
+      "thresholds": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "pairwise": {
+      "AuRC": 0.036284,
+      "coverage": [
+        0.6048,
+        0.804,
+        0.804,
+        0.804,
+        1.0
+      ],
+      "risk": [
+        0.0,
+        0.06172,
+        0.06172,
+        0.06172,
+        0.2458
+      ],
+      "thresholds": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    }
+  },
+  "selected_bt_ridge": 0.1,
+  "synthetic": {
+    "reliability_absolute": 0.808271,
+    "reliability_pairwise": 0.953383,
+    "validity_absolute": 0.826692,
+    "validity_pairwise": 0.959774
+  },
+  "unanimity": {
+    "absolute": 0.5462,
+    "pairwise": 0.6048
+  },
+  "unique_majority": {
+    "absolute": {
+      "coverage": 0.8522,
+      "mass": 0.0765,
+      "rate": 0.091369
+    },
+    "pairwise": {
+      "coverage": 0.804,
+      "mass": 0.0498,
+      "rate": 0.06172
+    }
+  },
+  "vendor_swap": {
+    "absolute": {
+      "certified_coverage": 0.6394,
+      "certified_flip": 0.119285,
+      "certified_flip_split_interval": [
+        0,
+        0.571429
+      ],
+      "empty_certificate_frequency": 0,
+      "panel_flip": 0.2243
+    },
+    "pairwise": {
+      "certified_coverage": 0.66505,
+      "certified_flip": 0.078685,
+      "certified_flip_split_interval": [
+        0,
+        0.28
+      ],
+      "empty_certificate_frequency": 0,
+      "panel_flip": 0.2458
+    }
+  }
+}

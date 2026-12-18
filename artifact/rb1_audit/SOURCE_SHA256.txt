@@ -1,0 +1,7 @@
+# SHA-256 digests of the five upstream per-prompt score files (not redistributed).
+# Source: https://huggingface.co/datasets/allenai/reward-bench-results  eval-set-scores/{org}/{model}.json
+2cbdb0ea035dd7169d86a2289e3ca946597e100799766417e6a1585bf95c05fa  internlm__internlm2-20b-reward.json
+d81ba152555501ab26e526e0462295b53daa530c2bb91e1eecd05286e825da80  Nexusflow__Starling-RM-34B.json
+6ab29c0312d6ee5afe062b4424803c7f101d4ff7d4bc849909f77b09f3c7b278  nicolinho__QRM-Gemma-2-27B.json
+5dc76a6b8f2c0282a23e400a5c71c6cadfec721c5922a226b8c10fd70a574f2d  OpenAssistant__reward-model-deberta-v3-large-v2.json
+9ca0d85cc450b9ac243d70bc7beda53c922292c5fdc7348b9be15050fdac339e  openbmb__UltraRM-13b.json

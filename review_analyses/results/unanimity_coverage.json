@@ -1,0 +1,37 @@
+{
+ "2": {
+  "unanimity_cov": 0.5462,
+  "crc_chose_zero": 141,
+  "crc_cov": 0.6346
+ },
+ "3": {
+  "unanimity_cov": 0.24960000000000002,
+  "crc_chose_zero": 191,
+  "crc_cov": 0.2644
+ },
+ "4": {
+  "unanimity_cov": 0.1422,
+  "crc_chose_zero": 186,
+  "crc_cov": 0.17
+ },
+ "5": {
+  "unanimity_cov": 0.0826,
+  "crc_chose_zero": 163,
+  "crc_cov": 0.145
+ },
+ "6": {
+  "unanimity_cov": 0.0826,
+  "crc_chose_zero": 154,
+  "crc_cov": 0.1596
+ },
+ "7": {
+  "unanimity_cov": 0.0612,
+  "crc_chose_zero": 136,
+  "crc_cov": 0.1606
+ },
+ "8": {
+  "unanimity_cov": 0.0612,
+  "crc_chose_zero": 136,
+  "crc_cov": 0.1596
+ }
+}

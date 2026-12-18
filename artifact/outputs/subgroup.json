@@ -1,0 +1,18 @@
+{
+  "consistent_win": {
+    "selection_rate": {
+      "clear_yes": 0.7448,
+      "contested": 0.8584,
+      "clear_no": 0.6584
+    },
+    "overall": 0.7539
+  },
+  "absolute": {
+    "selection_rate": {
+      "clear_yes": 0.8984,
+      "contested": 0.7586,
+      "clear_no": 0.2406
+    },
+    "overall": 0.6325
+  }
+}

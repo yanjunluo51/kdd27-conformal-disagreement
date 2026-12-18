@@ -1,0 +1,74 @@
+{
+  "description": "Deterministic locks for the manuscript-facing alternative-score, selection-conditioned, and ensemble-simulation results. Alternative-score thresholds use candidate supports frozen before calibration. Runtime diagnostics are intentionally excluded because they are machine-dependent.",
+  "checks": [
+    {"path": ["firm", "selection", "pairwise", "2", "lomo", "coverage"], "expected": 0.776, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "3", "lomo", "coverage"], "expected": 0.5708, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "6", "lomo", "coverage"], "expected": 0.3238, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "2", "lomo", "rate"], "expected": 0.050913, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "pairwise", "lomo", "certified_flip"], "expected": 0.079049, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "pairwise", "2", "score_variance", "coverage"], "expected": 0.8002, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "3", "score_variance", "coverage"], "expected": 0.6454, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "6", "score_variance", "coverage"], "expected": 0.4104, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "2", "score_variance", "rate"], "expected": 0.059537, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "pairwise", "score_variance", "certified_flip"], "expected": 0.163885, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "pairwise", "2", "vote_entropy", "coverage"], "expected": 0.776, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "3", "vote_entropy", "coverage"], "expected": 0.5708, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "6", "vote_entropy", "coverage"], "expected": 0.3238, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "2", "vote_entropy", "rate"], "expected": 0.050913, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "pairwise", "vote_entropy", "certified_flip"], "expected": 0.079049, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "pairwise", "2", "dawid_skene", "coverage"], "expected": 0.8008, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "3", "dawid_skene", "coverage"], "expected": 0.6324, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "6", "dawid_skene", "coverage"], "expected": 0.3836, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "pairwise", "2", "dawid_skene", "rate"], "expected": 0.058817, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "pairwise", "dawid_skene", "certified_flip"], "expected": 0.161028, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "absolute", "2", "lomo", "coverage"], "expected": 0.6346, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "3", "lomo", "coverage"], "expected": 0.2644, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "6", "lomo", "coverage"], "expected": 0.1596, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "2", "lomo", "rate"], "expected": 0.025079, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "absolute", "lomo", "certified_flip"], "expected": 0.119285, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "absolute", "2", "score_variance", "coverage"], "expected": 0.6892, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "3", "score_variance", "coverage"], "expected": 0.385, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "6", "score_variance", "coverage"], "expected": 0.2786, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "2", "score_variance", "rate"], "expected": 0.089122, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "absolute", "score_variance", "certified_flip"], "expected": 0.179147, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "absolute", "2", "vote_entropy", "coverage"], "expected": 0.6346, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "3", "vote_entropy", "coverage"], "expected": 0.2644, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "6", "vote_entropy", "coverage"], "expected": 0.1596, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "2", "vote_entropy", "rate"], "expected": 0.025079, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "absolute", "vote_entropy", "certified_flip"], "expected": 0.119285, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection", "absolute", "2", "dawid_skene", "coverage"], "expected": 0.7098, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "3", "dawid_skene", "coverage"], "expected": 0.3286, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "6", "dawid_skene", "coverage"], "expected": 0.274, "tolerance": 1e-6},
+    {"path": ["firm", "selection", "absolute", "2", "dawid_skene", "rate"], "expected": 0.051963, "tolerance": 1e-6},
+    {"path": ["firm", "vendor", "absolute", "dawid_skene", "certified_flip"], "expected": 0.161763, "tolerance": 1e-6},
+
+    {"path": ["firm", "selection_conditioned", "pairwise", "deterministic", "mean_coverage"], "expected": 0.6108, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "pairwise", "ltt", "mean_coverage"], "expected": 0.708, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "pairwise", "ltt", "mean_conditional_rate"], "expected": 0.030034, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "pairwise", "ltt", "threshold_at_least_0.25_fraction"], "expected": 0.46, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "absolute", "deterministic", "mean_coverage"], "expected": 0.5462, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "absolute", "ltt", "mean_coverage"], "expected": 0.5816, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "absolute", "ltt", "mean_conditional_rate"], "expected": 0.013018, "tolerance": 1e-6},
+    {"path": ["firm", "selection_conditioned", "absolute", "ltt", "threshold_at_least_0.25_fraction"], "expected": 0.145, "tolerance": 1e-6},
+
+    {"path": ["firm", "entropy_identical_fraction_by_tier", "absolute", "2"], "expected": 1.0, "tolerance": 0},
+    {"path": ["firm", "entropy_identical_fraction_by_tier", "absolute", "3"], "expected": 1.0, "tolerance": 0},
+    {"path": ["firm", "entropy_identical_fraction_by_tier", "absolute", "6"], "expected": 1.0, "tolerance": 0},
+    {"path": ["firm", "entropy_identical_fraction_by_tier", "pairwise", "2"], "expected": 1.0, "tolerance": 0},
+    {"path": ["firm", "entropy_identical_fraction_by_tier", "pairwise", "3"], "expected": 1.0, "tolerance": 0},
+    {"path": ["firm", "entropy_identical_fraction_by_tier", "pairwise", "6"], "expected": 1.0, "tolerance": 0},
+
+    {"path": ["firm", "lomo_matches_locked_pipeline", "absolute"], "expected": true},
+    {"path": ["firm", "lomo_matches_locked_pipeline", "pairwise"], "expected": true},
+    {"path": ["firm", "consensus_operator_identical", "absolute"], "expected": true},
+    {"path": ["firm", "consensus_operator_identical", "pairwise"], "expected": true},
+    {"path": ["ensemble_simulation", "all_mass_controlled"], "expected": true}
+  ]
+}
