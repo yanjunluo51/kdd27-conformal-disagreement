@@ -30,6 +30,7 @@ when a reproduced value differs from its locked expected value.
 - The raw text of model responses is withheld because it restates the firm attributes. The parsed scores are included.
 - RewardBench upstream score files are not redistributed. Their revisions and SHA-256 digests are recorded, and
   `artifact/scripts/rewardbench2_gold.py --download` rebuilds the RewardBench 2 votes from the public files.
+  `artifact/scripts/rewardbench2_single_on_selected.py --download` recomputes the single-model comparison of Extended Appendix C.
 
 Code is released under the MIT License in `artifact/LICENSE_CODE`.
 Data and archived outputs remain subject to `artifact/DATA_STATEMENT.md` and the upstream terms.

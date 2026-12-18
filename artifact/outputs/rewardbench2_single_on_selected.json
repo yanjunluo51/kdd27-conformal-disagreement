@@ -1,0 +1,38 @@
+{
+  "test_pairs": 2632,
+  "crc_threshold": 0.25,
+  "crc": {
+    "selected_pairs": 1980,
+    "coverage": 0.7523,
+    "ensemble_accuracy": 0.9389,
+    "best_member": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+    "best_member_accuracy": 0.9606,
+    "member_accuracy": {
+      "allenai/Llama-3.1-Tulu-3-8B-RM": 0.8934,
+      "nicolinho/QRM-Gemma-2-27B": 0.8298,
+      "Qwen/WorldPM-72B": 0.9202,
+      "Skywork/Skywork-Reward-V2-Llama-3.1-8B": 0.9606,
+      "OpenAssistant/reward-model-deberta-v3-large-v2": 0.654,
+      "internlm/internlm2-20b-reward": 0.8687,
+      "Nexusflow/Starling-RM-34B": 0.8465,
+      "openbmb/UltraRM-13b": 0.8662
+    }
+  },
+  "unique_majority": {
+    "selected_pairs": 2410,
+    "coverage": 0.9157,
+    "ensemble_accuracy": 0.8946,
+    "best_member": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+    "best_member_accuracy": 0.9515,
+    "member_accuracy": {
+      "allenai/Llama-3.1-Tulu-3-8B-RM": 0.829,
+      "nicolinho/QRM-Gemma-2-27B": 0.8021,
+      "Qwen/WorldPM-72B": 0.8826,
+      "Skywork/Skywork-Reward-V2-Llama-3.1-8B": 0.9515,
+      "OpenAssistant/reward-model-deberta-v3-large-v2": 0.5867,
+      "internlm/internlm2-20b-reward": 0.7996,
+      "Nexusflow/Starling-RM-34B": 0.7614,
+      "openbmb/UltraRM-13b": 0.788
+    }
+  }
+}

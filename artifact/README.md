@@ -238,6 +238,8 @@ decision flipping to the opposite tier. Human-readable reports use
   curves over committee size, tier count, and nested calibration size;
 - `scripts/rewardbench2_gold.py`: download/checksum, prompt-level split and
   CRC calibration, gold-label audit, and full-pipeline prompt bootstrap;
+- `scripts/rewardbench2_single_on_selected.py`: member accuracy on the CRC and
+  unique-majority selected pairs (needs the pinned upstream score files);
 - `scripts/rewardbench2_panel_sensitivity.py`: recalibration of 99 fixed-pool
   ensembles: all 70 four-model and 28 six-model subensembles, plus the full
   eight-model RewardBench ensemble;
