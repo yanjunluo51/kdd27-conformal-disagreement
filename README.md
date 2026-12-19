@@ -7,6 +7,7 @@ Code, frozen model outputs, and the extended appendix for the KDD 2027 Research 
 | Path | Content |
 |---|---|
 | `extended_appendix.pdf` | Extended Appendix A–H, cited in the paper. Unprefixed table, figure, section, and equation numbers in it refer to the main paper. |
+| `extended_appendix_source/` | LaTeX source of the extended appendix, with its figures and bibliography. Run pdflatex, bibtex, and pdflatex twice to rebuild the PDF. |
 | `artifact/` | Main reproducibility package. It reproduces the firm-panel and simulation analyses, the RewardBench 2 audits with all 99 subensembles, and the RewardBench v1 audit (Sections 3–5 and Extended Appendices A–G). |
 | `review_analyses/` | Analyses added during review (Tables 7 and 8 of the paper and Extended Appendix H). |
 | `run_all.sh` | One command for every analysis above. |

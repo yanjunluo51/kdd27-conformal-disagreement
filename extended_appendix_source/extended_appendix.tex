@@ -1,0 +1,1356 @@
+\documentclass[sigconf,nonacm]{acmart}
+
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{graphicx}
+\usepackage{microtype}
+
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+
+\title{Extended Appendix: Conformal Risk Control for Cross-Model Disagreement in LLM-Based Decisions}
+
+\begin{document}
+\maketitle
+
+\appendix
+\counterwithin{table}{section}
+\counterwithin{figure}{section}
+
+\noindent This document is the extended appendix of the main paper. Proposition, equation, and table numbers without a letter prefix refer to the main paper.
+
+\section{Proof Details}
+\label{app:proof}
+
+Let $\mathcal F_0$ denote the sigma-field generated only by the reference items, their model outputs, the fitted or computed reference score maps, and frozen tier boundaries. These outputs include comparisons among reference items where applicable. All information in $\mathcal F_0$ is fixed before any calibration
+or test item is processed. For a non-reference item $i$, the score uses either its absolute output or pairwise
+outputs with reference anchors only. Thus a fixed measurable map
+$\phi_{\mathcal F_0}$ satisfies
+$\hat u^T(i)=\phi_{\mathcal F_0}(Z_i)$, where $Z_i$ contains the item's
+attributes and outputs obtained under the frozen reference-only scoring design. Conditional on
+$\mathcal F_0$, exchangeable non-reference $Z_i$ imply exchangeable finite
+loss vectors $\{\ell_\lambda(i)\mid\lambda\in\Lambda_{M,T}\}$.
+
+Condition on $\mathcal F_0$ and write
+$L_i(\lambda)=\ell_\lambda(i)$ for calibration positions
+$i=1,\ldots,n$ and the generic test position $i=n+1$. Extend the finite ordered
+grid to $\bar\Lambda_{M,T}=\Lambda_{M,T}\cup\{-\infty\}$ and define
+$L_i(-\infty)=0$. Let
+\[
+\lambda^\star=\max\left\{\lambda\in\bar\Lambda_{M,T}\;\middle|\;
+\frac{1}{n+1}\sum_{i=1}^{n+1}L_i(\lambda)\leq\alpha\right\}.
+\]
+The maximum exists because the grid is finite and the empty-selection value
+is feasible for the full sample. For every candidate threshold
+$\lambda\in\Lambda_{M,T}$ feasible under Eq.~(3),
+boundedness gives
+\[
+\frac{1}{n+1}\sum_{i=1}^{n+1}L_i(\lambda)
+\leq\frac{\sum_{i=1}^{n}L_i(\lambda)+1}{n+1}
+=\frac{n}{n+1}\hat R_n(\lambda)+\frac{1}{n+1}
+\leq\alpha.
+\]
+Hence every calibration-feasible threshold is full-sample feasible. If the
+calibration-feasible set over $\Lambda_{M,T}$ is nonempty,
+$\hat\lambda\leq\lambda^\star$. If it is empty,
+$\hat\lambda=-\infty\leq\lambda^\star$. Since each $L_i$ is non-decreasing,
+$L_{n+1}(\hat\lambda)\leq L_{n+1}(\lambda^\star)$.
+
+The full-sample threshold $\lambda^\star$ is a symmetric function of the
+$n+1$ loss vectors. Conditional exchangeability therefore gives
+\[
+\begin{aligned}
+\mathbb E[L_{n+1}(\lambda^\star)\mid\mathcal F_0]
+&=\frac{1}{n+1}\sum_{i=1}^{n+1}
+\mathbb E[L_i(\lambda^\star)\mid\mathcal F_0]\\
+&=\mathbb E\!\left[
+\frac{1}{n+1}\sum_{i=1}^{n+1}L_i(\lambda^\star)
+\,\middle|\,\mathcal F_0\right]\leq\alpha.
+\end{aligned}
+\]
+Combining this display with $L_{n+1}(\hat\lambda)\leq L_{n+1}(\lambda^\star)$ proves Proposition~1. Taking
+expectations over $\mathcal F_0$ gives the unconditional result, and linearity
+gives the expected test-batch-average bound. The argument does not cover score
+maps recomputed using calibration or test items.
+
+For Corollary~1, condition additionally on $\mathcal P$
+and the realized reference subset. For each fixed test position, uniformly
+permuting the remaining items makes this test item and the first $n$ calibration
+items exchangeable. The conditional-exchangeability step of
+Proposition~1 then applies to each pre-specified test position, and
+averaging yields the test-subset statement. The expectation is
+only over the randomized partition. It does not license inference to items
+outside $\mathcal P$.
+
+\section{Additional Risk-Control Analyses}
+\label{app:additional}
+
+This appendix combines deterministic recomputations over frozen outputs with
+separately seeded simulations. The
+artifact provides the scripts, stored reference values, and tests.
+
+\subsection{Refitting versus freezing}
+\label{app:refitting}
+
+Table~\ref{tab:refitting} reports the pre-specified benign simulation summarized
+in the role-of-freezing analysis of the main paper. Four heterogeneous models score exchangeable
+Gaussian latent items with correlated noise. Each setting uses 25 reference
+items, 25 calibration items, either 25 or 100 test items, and 5,000 repetitions. \emph{Pooled} fits one map on
+reference, calibration, and test items. \emph{Separate} fits reference-plus-batch
+maps independently for calibration and test. \emph{Deploy} changes only the test
+map. These comparators fall outside Proposition~1 and carry no guarantee.
+
+\begin{table}[H]
+\centering
+\caption{Mean test disagreement mass under reference-map refitting
+($\alpha=0.10$, 5,000 repetitions per row). In every row, the mean plus three
+Monte Carlo standard errors remained below 0.10.}
+\label{tab:refitting}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{rrcccc}
+\toprule
+Test size & Error corr. & Frozen & Pooled & Separate & Deploy \\
+\midrule
+25  & 0.0 & 0.0104 & 0.0095 & 0.0094 & 0.0104 \\
+25  & 0.5 & 0.0173 & 0.0179 & 0.0175 & 0.0172 \\
+25  & 0.9 & 0.0387 & 0.0392 & 0.0393 & 0.0386 \\
+100 & 0.0 & 0.0096 & 0.0095 & 0.0095 & 0.0096 \\
+100 & 0.5 & 0.0171 & 0.0185 & 0.0182 & 0.0171 \\
+100 & 0.9 & 0.0388 & 0.0388 & 0.0383 & 0.0381 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The largest mean difference between any refitted comparator and the frozen
+procedure was 0.0013, computed from unrounded means. Freezing
+nevertheless supplies a transparent sufficient condition and makes the fitted
+map and calibrated threshold independent of the test batch. The experiment
+does not establish freezing as necessary for control.
+
+\paragraph{Perturbation trials.}
+These trials probe threshold stability only. On the archived firm outputs, each trial adds a large positive shift to all test-item scores of one model. The trial then recomputes the joint-refit maps, boundaries, and threshold. There are 800 trials per elicitation protocol, one per partition--model pair. The joint-refit threshold changed in 19.3\% of absolute and 59.1\% of pairwise trials. The frozen maps and boundaries depend only on reference scores, and the calibrated threshold depends only on reference and calibration scores. The same perturbations therefore leave all three unchanged.
+
+\paragraph{A worst-case counterexample without freezing.}
+Although the benign refits above remained well below the risk budget, no distribution-free
+guarantee survives unrestricted refitting. Fix binary tiers, $M=4$,
+$\alpha<1/4$, and $n\geq 1/\alpha-1$, and let the items be i.i.d. draws from an arbitrary distribution. Consider a
+refitting rule choosing tier boundaries after seeing the calibration
+items. Suppose the fitting family is rich enough to place every calibration
+item in the same tier under all four models. Every non-calibration item is instead assigned tiers in which exactly one model departs from the consensus
+of the remaining three, giving $\hat u^T(I_{\mathrm{te}})=1/4$. Then
+$\hat R_n(\lambda)=0$ for every $\lambda$. The corrected constraint in
+Eq.~(3) holds at $\lambda=1/4$ because $1/(n+1)\leq\alpha$,
+so $\hat\lambda=1/4$. Every test item is selected, and
+$\mathbb E[\ell_{\hat\lambda}(I_{\mathrm{te}})]=1/4>\alpha$. The raw items remain exchangeable. The failure arises because the
+fitted map, and hence the loss family, depends on the calibration/test split.
+Consequently, the loss vectors are not exchangeable conditional on the
+information used to define them, and the augmented-sample argument of
+Appendix~\ref{app:proof} does not apply. Freezing the maps on $\mathcal D_0$ removes this dependence.
+
+\subsection{Scoring diagnostics and operation counts}
+\label{app:diagnostics}
+
+For the ridge BT sensitivity, let $y_{m,ij}=1$ if model $m$ prefers item $i$
+to item $j$ and let $y_{m,ij}=0$ otherwise. Define
+$\Delta_{m,ij}=\theta_{m,i}-\theta_{m,j}$ and
+$\Theta_{0,m}=\{\boldsymbol\theta_m\mid\sum_{i\in\mathcal D_0}\theta_{m,i}=0\}$.
+Using only retained comparisons $\mathcal C_{0,m}$ between reference items, we
+fit
+\[
+\begin{aligned}
+\hat{\boldsymbol\theta}_m={}&\arg\max_{\boldsymbol\theta_m\in\Theta_{0,m}}
+\sum_{(i,j)\in\mathcal C_{0,m}}
+\left[y_{m,ij}\Delta_{m,ij}-\log(1+e^{\Delta_{m,ij}})\right]\\
+&-\frac{\gamma}{2}\sum_{i\in\mathcal D_0}\theta_{m,i}^2.
+\end{aligned}
+\]
+As in the ridge BT variant of the main paper, the constraint fixes the reference-ability origin. Each calibration or test
+item is assigned one scalar ability. This ability maximizes the item's one-dimensional
+ridge-logistic objective over retained anchor comparisons, with the reference
+abilities and $\gamma$ fixed. The order-aware
+sensitivity retains both presentation orders and adds a reference-fitted
+presentation-position coefficient $\eta_m$. Its log-odds are
+$\theta_{m,i}-\theta_{m,j}+s\eta_m$, where $s=1$ when item $i$ is displayed
+first and $s=-1$ otherwise. The reference abilities and $\eta_m$ remain fixed, and each target-specific ability is fitted separately.
+
+\paragraph{Anchor count.}
+Table~\ref{tab:anchors} varies the number of ridge BT anchors per target item with the 25-item reference set fixed. In this sensitivity only, a target missing every retained comparison for some model abstains, stays in the coverage denominator, and contributes zero mass. The primary scorer stops the whole partition in this case. Every target item had a defined score with 12, 16, or 25 anchors.
+
+\begin{table}[H]
+\centering
+\caption{Anchor-count sensitivity on the firm panel (ridge BT, $T=2$, $\alpha=0.10$, 200 partitions). Disagr.\ is the held-out-member disagreement rate among fully scorable items. Forced is the number of target items abstaining for lack of a score, summed over partitions.}
+\label{tab:anchors}
+\small
+\begin{tabular}{rrcccr}
+\toprule
+Anchors & Calls & Coverage & Mass & Disagr. & Forced \\
+\midrule
+4 & 4,000 & 0.655 & 0.031 & 0.111 & 211 \\
+8 & 5,600 & 0.694 & 0.032 & 0.099 & 8 \\
+12 & 7,200 & 0.731 & 0.035 & 0.088 & 0 \\
+16 & 8,800 & 0.755 & 0.039 & 0.085 & 0 \\
+25 & 12,400 & 0.776 & 0.041 & 0.079 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Risk--coverage trade-off.}
+Figure~\ref{fig:rc} shows nearly identical uncalibrated area under the curve (AuRC) across elicitation protocols. AuRC summarizes the full uncalibrated curve, whereas the calibrated point reflects a single budget-constrained choice, so neither establishes unconditional dominance.
+
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.72\linewidth]{figures/fig_risk_coverage.pdf}
+  \caption{Descriptive binary disagreement-rate--coverage sweep. The vertical axis is the disagreement rate among selected items. CRC controls the selection-weighted mass. Pairwise AuRC was 0.036 versus 0.037 for absolute. Stars mark the CRC-calibrated operating points.}
+  \Description{Risk-coverage plot comparing absolute and pairwise elicitation, with disagreement rate on the vertical axis and selected coverage on the horizontal axis.}
+  \label{fig:rc}
+\end{figure}
+
+\paragraph{Synthetic scoring diagnostic.}
+To separate pairwise scoring quality from risk control, a 20-item synthetic
+diagnostic scores models against a constructed target order. Relative to absolute scores, BT scores
+were more concordant across models (mean between-model Spearman correlation, 0.95
+versus 0.81). They were also more closely aligned with the constructed target order (0.96
+versus 0.83). This controlled scoring
+diagnostic is not an independent ground-truth evaluation. On the real panel,
+unfiltered instability was 0.246 for the consistent-win scorer, 0.239 for the
+BT sensitivity, and 0.224 for absolute scoring (Table~5).
+
+\paragraph{BT sensitivity settings.}
+The ridge BT sensitivity uses $\gamma=0.1$, the only ridge-grid value for which every archived fit converged (Table~\ref{tab:ridge}). At $T=2$, the order-aware BT sensitivity retained 75.9\% of firms at mean mass 0.037, with held-out-member disagreement of 7.8\%. The extreme displayed-first odds ratios were 4.69 for DeepSeek and 0.24 for GPT-4o, with Gemini and Qwen closer to one.
+
+\begin{table}[H]
+\centering
+\caption{Ridge BT sensitivity diagnostics.}
+\label{tab:ridge}
+\footnotesize
+\begin{tabular}{@{}lr@{}}
+\toprule
+Setting & Value \\
+\midrule
+Ridge grid $\gamma$ & $\{10^{-4},10^{-3},10^{-2},10^{-1}\}$ \\
+Binary coverage across grid & 76.4--77.6\% \\
+Reference-fit tolerance, max iterations & $10^{-6}$, 200 \\
+Target-fit tolerance, max iterations & $10^{-7}$, 50 \\
+Position-consistent retention (providers) & 73.2--87.5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Call-matched stress test.}
+The call-matched stress test fixes 2 reference, 36 calibration, and 37 test
+items. Table~\ref{tab:callmatched} reports the acquisition budget, selected coverage, and held-out-member disagreement for absolute elicitation and two pairwise orientations. This altered
+acquisition graph does not replace the primary counterbalanced design or
+establish general acquisition efficiency.
+
+\begin{table}[H]
+\centering
+\caption{Call-matched acquisition stress test with 2 reference, 36 calibration, and 37 test items. The two pairwise rows use the same 296 comparisons with the presentation order reversed.}
+\label{tab:callmatched}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Design & Calls & Coverage & Disagreement \\
+\midrule
+Absolute & 300 & 32.9\% & 26.6\% \\
+Pairwise, one orientation & 296 & 67.4\% & 13.5\% \\
+Pairwise, complemented & 296 & 68.8\% & 13.3\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Budget-exceedance frequency.}
+Across 200 pre-specified binary partitions, realized mass strictly exceeded 0.10
+once for absolute scoring and never for the primary pairwise scorer. These seeded
+frequencies are descriptive, because Proposition~1 bounds only the expected mass.
+
+\paragraph{Model-swap decision flip.}
+The flip columns of Table~5 extend the held-out-member audit of
+the main paper (RQ2) to the ensemble's binary \emph{decision}. For each held-out model,
+the retained three models form the ensemble, and each item's decision is
+their strict-majority binary tier. A swap replaces one of the three retained models
+with the held-out model. The swapped decision is the new three-model strict-majority
+tier. An item's decision flips under a swap if the swapped tier differs from the
+original tier. The reported flip averages over the three single-model swaps, the four
+held-out choices, and the 200 partitions. \emph{Sel.\ flip} restricts to CRC-selected
+items and \emph{All-test flip} to all test items. No gold labels or additional model calls
+are used.
+
+\paragraph{Complexity (full counts).}
+Let $R$ be the reference size, $K$ the anchors per non-reference item, and $H$ the
+number of optimizer iterations. Let $J$ be the number of tier counts evaluated on a
+pilot panel. Primary consistent-win scoring costs $O(MR^2+MK(N-R))$ after
+acquisition. The ridge BT sensitivity costs $O(MHR^2+MHK(N-R))$, and absolute scores
+require no fit. Computing instability for one tier count costs $O(M^2N)$, because each item's $M$ leave-one-out medians are recomputed independently. Constructing the pilot frontier costs $O(JM^2N)$.
+
+\paragraph{Stratum coverage.}
+Proxy strata are sampling-design variables, so CRC coverage need not be uniform
+across them. At $T=2$ over 200 partitions, CRC coverage varied by stratum and elicitation protocol (Table~\ref{tab:stratum}). The ordering of strata depended on the protocol, and the close-call stratum never had the lowest coverage. Deployments should report stratum-level coverage.
+
+\begin{table}[H]
+\centering
+\caption{CRC coverage by proxy stratum at $T=2$, averaged over 200 partitions.}
+\label{tab:stratum}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Elicitation & High-proxy & Close-call & Low-proxy \\
+\midrule
+Pairwise & 0.745 & 0.858 & 0.658 \\
+Absolute & 0.898 & 0.759 & 0.241 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Granularity--coverage frontier.}
+Figure~\ref{fig:frontier} plots the firm-panel granularity--coverage frontier of the main paper under reference-frozen tier boundaries.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.85\linewidth]{figures/fig_admissibility_frontier_user_original.png}
+  \caption{Coverage under reference-frozen tier boundaries. On the mean frontier across 200 partitions, only the pairwise binary decision reached a 70\% coverage target.}
+  \Description{Mean coverage against decision granularity T from 2 to 8 for pairwise and absolute elicitation, with a dotted line at the 70 percent coverage target.}
+  \label{fig:frontier}
+\end{figure}
+
+
+\subsection{Alternative abstention scores}
+\label{app:baselines}
+
+Each alternative changes only the score used to order items for retention. CRC still controls
+Eq.~(2)'s selection-weighted LOMO disagreement mass at
+$\alpha=0.10$. For a frozen score $s$, selection requires
+$\hat u^T(i)<1$ and $s(i)\leq\lambda$, giving loss
+\[
+\hat u^T(i)\,\mathbf 1[\hat u^T(i)<1]\mathbf 1[s(i)\le\lambda].
+\]
+These losses are bounded and non-decreasing in $\lambda$, so
+Proposition~1 applies on a pre-calibration grid, and each variant carries the same guarantee. Score variance is the cross-model variance, with
+divisor $M$, of model-specific percentiles computed against frozen references.
+Vote entropy is tier-vote entropy normalized by $\log T$. The Dawid--Skene score is one minus
+the largest posterior tier probability under a class prior and confusion matrices
+fitted only from reference votes. Tied modal classes receive equal initialization
+weight~\cite{dawid1979observer}.
+
+LOMO and vote-entropy supports are obtained by evaluating and deduplicating all
+$T^M$ tier-vote patterns. The Dawid--Skene support is obtained from the same
+patterns under the frozen reference-fitted parameters. The fixed score-variance grid
+contains the variance of every unordered $M$-tuple of percentiles on
+$\{0,1/(2R),\ldots,1\}$. Some grid values may not occur for the realized reference set.
+
+\begin{table}[!htbp]
+\centering
+\caption{Alternative selection scores under the same selection-weighted disagreement
+budget ($\alpha=0.10$, 200 partitions). Rate and held-out-member disagreement are shown at
+$T=2$. Pairwise rows use the BT sensitivity. Rate is the within-ensemble LOMO disagreement rate among selected items, and Held-out is the held-out-member disagreement rate.}
+\label{tab:altscores}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{ll ccc cc}
+\toprule
+& & \multicolumn{3}{c}{Coverage} & Rate & Held-out \\
+\cmidrule(lr){3-5}
+Elicitation & Score & $T{=}2$ & $T{=}3$ & $T{=}6$ & $T{=}2$ & $T{=}2$ \\
+\midrule
+Pairwise & LOMO (ours) & 0.776 & 0.571 & 0.324 & 0.051 & \textbf{0.079} \\
+ & Score variance & 0.800 & \textbf{0.645} & \textbf{0.410} & 0.060 & 0.164 \\
+ & Vote entropy & 0.776 & 0.571 & 0.324 & 0.051 & 0.079 \\
+ & Dawid--Skene & \textbf{0.801} & 0.632 & 0.384 & 0.059 & 0.161 \\
+\midrule
+Absolute & LOMO (ours) & 0.635 & 0.264 & 0.160 & 0.025 & \textbf{0.119} \\
+ & Score variance & 0.689 & \textbf{0.385} & \textbf{0.279} & 0.089 & 0.179 \\
+ & Vote entropy & 0.635 & 0.264 & 0.160 & 0.025 & 0.119 \\
+ & Dawid--Skene & \textbf{0.710} & 0.329 & 0.274 & 0.052 & 0.162 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No scoring parameter is fitted on calibration or test items.
+Table~\ref{tab:altscores} shows no uniformly best score across the displayed
+coverage--disagreement settings. At pairwise $T=2$, Dawid--Skene
+and score variance each added about 2.5 percentage points of coverage over LOMO. Both, however,
+roughly doubled held-out-member disagreement and raised within-ensemble
+disagreement among selected items. Absolute $T=2$ showed the same direction, with larger coverage gains and smaller relative increases in held-out-member disagreement. Both scores also raised coverage at $T=3$ and $T=6$. LOMO remains the primary score, and descriptively it tied for the lowest binary disagreement among the displayed scores. For $M=4$, after excluding
+the $\hat u^T=1$ non-unique-median patterns, vote entropy is a strictly
+increasing transform of LOMO. It therefore selects the same sets at every
+displayed $T$. This need not hold for other ensemble sizes because entropy
+ignores tier order whereas LOMO uses ordinal-median consensus. On RewardBench~2,
+LOMO instability and vote margin are perfectly negatively rank-correlated for binary votes ($\rho=-1$),
+so a rank-based hybrid adds no information beyond LOMO. Margin-
+or logit-based refinement could differ only for multi-tier or continuous-score
+signals.
+
+\paragraph{Single-model confidence abstention.}
+For each model, confidence is the distance between an item's score and
+the model's frozen decision boundary. The rule retains the items with the
+largest distances, matching CRC's selected count split by split, with ties
+broken by item identifier. Averaged over 200 partitions at matched coverage,
+selected-set LOMO rates across the four models spanned 0.176--0.219 under pairwise
+scoring (CRC 0.046). Under absolute scoring they spanned 0.207--0.239 (CRC 0.025). The
+corresponding masses spanned 0.132--0.159 and 0.127--0.148. Under absolute scoring the
+lowest-rate and lowest-mass models differed, so no single model dominated even
+post hoc. A model's distance from its own boundary did not track cross-model
+agreement.
+
+\paragraph{Uncorrected-threshold baseline.}
+The uncorrected calibrated threshold is the largest attainable instability level whose
+calibration mass is at most $\alpha$, omitting the $1/(n+1)$ finite-sample
+correction. Replacing the CRC threshold (Eq.~(3)) with it
+yielded higher coverage but controlled the budget less reliably. Averaged over
+200 partitions at $T=2$, the uncorrected rule raised mean coverage from 0.635 to 0.784 under
+absolute scoring (0.754 to 0.803 under pairwise). Under absolute scoring, however, it exceeded the disagreement
+budget on 5.0\% of splits versus 0.5\% for CRC. Its 95th-percentile test mass was 0.13 against the 0.10 target. Under pairwise elicitation
+neither rule exceeded the budget on this finite panel. Thresholding delivers the guarantee only together with the finite-sample correction.
+
+\subsection{Selection-conditioned risk control}
+\label{app:conditional}
+
+Two variants complement the mass guarantee. The almost-sure rule selects only
+items with $\hat u^T(i)\le\alpha$, enforcing the conditional bound by construction. On
+binary support at $\alpha=0.10$, it selects zero-instability items, the same
+selection rule as four-model unanimity in Table~3, though realized
+coverage differed across scorers.
+
+The statistical variant tests attainable thresholds along an increasing
+sequence fixed in advance. At each threshold, a test at significance level $\delta=0.10$
+examines the null hypothesis of conditional mean disagreement at or above $\alpha$. The fixed-sequence procedure stops at the first
+non-rejection and retains the largest earlier threshold whose null was rejected.
+At $\lambda=1/4$, selected support $\{0,1/4\}$ admits
+an exact binomial test. The remaining thresholds use a Hoeffding--Bentkus bound in the
+learn-then-test construction~\cite{angelopoulos2021ltt}. Unlike mass control,
+this variant requires i.i.d. non-reference items for its $1-\delta$
+high-probability guarantee. The designed firm panel supports only finite-panel
+randomization, so Table~\ref{tab:conditional} reports operating behavior only.
+
+With 25 calibration items, the exact test moved beyond zero instability in
+fewer than half the partitions. Relative to mass control, the conditional rule
+lost 6.8 and 5.3 percentage points of coverage under pairwise and absolute
+elicitation, respectively. It still retained more items than unanimity did. The mass-based rule is the pre-specified primary procedure.
+
+\begin{table}[H]
+\centering
+\caption{Operating behavior of selection-conditioned and mass procedures
+($\alpha=\delta=0.10$, 200 partitions). \emph{A.s.} is the almost-sure rule.
+\emph{Cond. rate} is disagreement among items retained by the statistical
+conditional rule. \emph{$\hat\lambda\geq 1/4$} is the share of splits in which this rule
+selects beyond zero-instability items.}
+\label{tab:conditional}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{l cccc c}
+\toprule
+& \multicolumn{3}{c}{Coverage} & Cond. & \\
+\cmidrule(lr){2-4}
+Task & Mass & A.s. & Cond. & rate & $\hat\lambda\geq 1/4$ \\
+\midrule
+Firm pairwise BT $T{=}2$ & 0.776 & 0.611 & 0.708 & 0.030 & 0.460 \\
+Firm absolute $T{=}2$ & 0.635 & 0.546 & 0.582 & 0.013 & 0.145 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\subsection{Ensemble size and error correlation}
+\label{app:simulation}
+
+We simulate binary tier votes for $M\in\{4,6,8,12\}$. Each item's hard status is
+drawn independently with probability 0.30. Hard and easy error rates are 0.40
+and 0.05. Conditional on difficulty, we draw one
+common-mode error indicator. Each model independently copies it with probability
+$\kappa\in\{0,0.3,0.6,0.9\}$ and otherwise draws an independent error at the
+same rate, giving pairwise error correlation $\kappa^2$. Each replicate uses 25
+calibration and 100 test items. With $\alpha=0.10$ and 1{,}000 repetitions per
+cell, mean test mass plus three Monte Carlo standard errors was below $\alpha$ in
+all sixteen cells.
+
+Under independent errors, the mean number of distinct calibration instability
+levels grew from 2.9 at $M=4$ to 6.2 at $M=12$. Common-mode errors cap this
+refinement. At $\kappa=0.9$, the mean number was at most 2.8 for every tested $M$, while coverage
+exceeded 0.99 because correlated models rarely disagree. In this false-confidence
+regime, disagreement control cannot separate genuine stability
+from common-mode error. Extra models help only with sufficiently independent errors.
+
+\FloatBarrier
+\subsection{Calibration-size, split, and reference-set sensitivities}
+\label{app:calibration}
+
+\paragraph{Calibration-size grid.}
+The simulation crosses $M\in\{4,6,8,12\}$,
+$T\in\{2,3,4\}$, $n\in\{25,50,100,200\}$, and
+$\kappa\in\{0,0.6\}$. The difficulty and error model follows Appendix~\ref{app:simulation}, with an independent 200-item test set. Calibration uses model tiers alone, with no access to simulated gold tiers.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.94\linewidth]{figures/fig_calibration_feasibility.pdf}
+  \caption{Finite-sample feasibility under nested calibration sets. Panels show representative $T=2$ and $T=4$ settings. Results for $T=3$ are provided in the artifact. All 96 cells had mean disagreement mass plus three Monte Carlo standard errors below $\alpha=0.10$. Higher coverage at larger common-mode-error probability $\kappa$ indicates common-mode stability and gives no evidence of accuracy.}
+  \Description{Mean selected coverage against calibration size for tier counts two and four, four ensemble sizes, and independent or shared model outcomes.}
+  \label{fig:calibration}
+\end{figure}
+
+All 96 configurations have 1{,}000 repetitions, and every replicate yielded a nonempty selection.
+In Figure~\ref{fig:calibration}, larger calibration sets usually
+permitted less conservative thresholds, and larger ensembles yielded finer
+instability grids.
+
+The artifact archives cell results, seeds, support frequencies, and the figure.
+
+\paragraph{Firm split allocation.}
+Five reference/calibration/test split allocations of the firm panel, from 15/30/30 to 35/20/20, yielded BT coverage
+0.745--0.785 and mass 0.033--0.045. All fits converged and test selections were
+nonempty. Balancing the split across the three sampling strata changed coverage from 0.635 to 0.689 for absolute scoring (mass 0.030). For BT, coverage changed from 0.776 to 0.765 (mass 0.041).
+
+\paragraph{Additional Monte Carlo simulation.}
+An 18-setting Monte Carlo simulation crosses three instability
+distributions, $\alpha\in\{0.05,0.10,0.20\}$, and calibration sizes 25 and 50
+(5,000 repetitions each). Mean mass plus three standard errors was always below budget.
+
+\paragraph{Nested reference sets.}
+With the 25-item calibration and test sets held fixed, nested reference sets of 15, 20, and 25 items all yielded mass 0.037--0.039. Table~\ref{tab:nestedref} reports their consistent-win coverage, selected-set Jaccard similarity across reference sizes, and boundary displacement. Because reference size and membership co-vary, this within-panel audit establishes neither their separate effects nor shifted-reference stability.
+
+\begin{table}[H]
+\centering
+\caption{Nested reference-set sensitivity with 25-item calibration and test sets fixed. Jaccard similarity compares each selected set with the 25-item-reference selection. Boundary displacement is the mean absolute shift of a model's tier boundary from its 25-item-reference value, averaged over the four models. Boundary displacement uses the consistent-win $[0,1]$ score scale.}
+\label{tab:nestedref}
+\footnotesize
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Reference & Consistent-win & \multicolumn{2}{c}{Jaccard vs.\ 25} & Boundary \\
+size & coverage & Consistent-win & Absolute & displacement \\
+\midrule
+15 & 0.732 & 0.803 & 0.844 & 0.047 \\
+20 & 0.762 & 0.863 & 0.872 & 0.038 \\
+25 & 0.754 & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\section{RewardBench~2 Audit Details}
+\label{app:rewardbench}
+
+\begin{table}[H]
+\centering
+\caption{Eight-model RewardBench~2 pool. Short names are used in this appendix and in Appendix~\ref{app:rb1}.}
+\label{tab:models}
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+Short name & Repository identifier \\
+\midrule
+Tulu-3-8B & \nolinkurl{allenai/Llama-3.1-Tulu-3-8B-RM} \\
+QRM-Gemma-27B & \nolinkurl{nicolinho/QRM-Gemma-2-27B} \\
+WorldPM-72B & \nolinkurl{Qwen/WorldPM-72B} \\
+Skywork-V2-8B & \nolinkurl{Skywork/Skywork-Reward-V2-Llama-3.1-8B} \\
+DeBERTa-v3 & \nolinkurl{OpenAssistant/reward-model-deberta-v3-large-v2} \\
+InternLM2-20B & \nolinkurl{internlm/internlm2-20b-reward} \\
+Starling-34B & \nolinkurl{Nexusflow/Starling-RM-34B} \\
+UltraRM-13B & \nolinkurl{openbmb/UltraRM-13b} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Data alignment.}
+\begin{sloppypar}
+At revision {\scriptsize\texttt{b19c703}} (full commit hash in the artifact) of
+\nolinkurl{allenai/reward-bench-2-results}, we fixed eight models spanning
+distinct organizations and training families before inspecting test accuracy.
+
+The eight reward models are listed in Table~\ref{tab:models}. The artifact records source-file SHA-256 digests
+and includes only derived votes. It omits the large upstream files.
+
+We exclude 9 calibration and 14 test pairs because at least one of the eight pooled models assigns an exact score tie. All subensembles therefore share one pair universe. Affected prompts stay in their split, with loss
+averaged over the surviving pairs. Every affected prompt kept at least one comparison, and the frozen 1{,}763-prompt split fails closed if any prompt loses all of its pairs.
+
+The eight files are aligned by row position. We assess this alignment using the recorded per-file digests together with identical subset,
+gold-count, and candidate-count sequences. Source identifiers also matched at every position except ten. These ten rows share the same subset, gold, and candidate structure but differ in an upstream identifier string, which supports pair-level alignment. The recorded digests fix every compared field. Yet the score files carry no response text, so the checks do not independently establish identically positioned rows as the same benchmark item. Any row or block shift would break the subset agreement and halt the run.
+
+The ten rows, which contribute 21 test pairs, stay in the main analysis. Removing them left 75.2\% coverage and 93.8\% accuracy, so they did not materially change the reported results.
+\end{sloppypar}
+
+\paragraph{Frozen split.}
+As in the RewardBench~2 audit protocol of the main paper, a single 64-bit seed defines the prompt-level split. The seed was fixed before evaluation and not screened against alternatives. Assignment uses only row positions and ignores subset labels and gold outcomes. The artifact records the seed, freeze time, algorithm, and assignment digest.
+
+\paragraph{Eight-model operating point.}
+CRC uses one loss per prompt. At $\hat\lambda=1/4$, calibration prompt mass was
+0.0840 raw and 0.0851 after finite-sample correction. Test mass was 0.0799. All 2,000
+prompt-cluster bootstrap replicates resampled calibration and test prompts and
+recalibrated to $1/4$. Their descriptive 95\% intervals summarize fixed-benchmark
+resampling only.
+
+A separate audit covers the pre-designated first four pooled models (Tulu-3-8B, QRM-Gemma-27B, WorldPM-72B, and Skywork-V2-8B). It uses 2,639 pairs after model-specific tie exclusions over these four, versus 2,632 pairs shared by the eight-model analysis. Its fixed
+support is $\{0,1/4,1\}$. At the selected threshold of $1/4$, its 2,397 selected pairs exactly matched
+unique-majority selection (90.8\% coverage, 94.9\% accuracy). This coarse grid
+leaves no calibrated point between unanimity and unique-majority voting.
+
+\paragraph{Subensemble sensitivity.}
+Among four-model subensembles, 44.3\% selected unanimity and the remainder
+selected unique-majority voting. Every six-model subensemble selected $\hat\lambda=1/6$.
+
+Although CRC coverage was lower than unique-majority coverage and varied across subensembles, six-model selected-pair CRC accuracy averaged 94.5\% versus 89.2\% for unique-majority voting. It exceeded the accuracy of the descriptive post hoc best full-coverage single model in 78.6\% of subensembles. On the eight-model pool, the test-selected best single model is the member with the highest accuracy on each selected set. It attained 96.1\% accuracy on the 1,980 pairs CRC selected (75.2\% coverage) and 95.1\% on the 2,410 pairs with a unique majority (91.6\% coverage). CRC and unique-majority voting attained 93.9\% and 89.5\% on these sets. Model identity is chosen after observing test accuracy. This comparator is therefore optimistic and cannot be deployed.
+
+Six-model subensembles containing Skywork-V2-8B had mean CRC accuracy
+3.2 percentage points higher than six-model subensembles without it.
+
+\begin{table}[H]
+\centering
+\caption{RewardBench~2 sensitivity over all even-sized frozen-pool subensembles. Ranges
+are not confidence intervals. Win share is the fraction of subensembles with
+CRC accuracy above unique-majority accuracy.}
+\label{tab:panel_sensitivity}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{rrrrrr}
+\toprule
+$M$ & Ensembles & $\hat\lambda$ & CRC cov. & CRC acc. & Win share \\
+\midrule
+4 & 70 & $\{0,1/4\}$ & 0.357--0.908 & 0.815--0.972 & 0.443 \\
+6 & 28 & $1/6$ & 0.627--0.731 & 0.893--0.966 & 1.000 \\
+8 & 1  & $1/4$ & 0.752 & 0.939 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{CRC-selected RewardBench~2 results by subset. Accuracy uses gold labels. ``Precise IF'' denotes precise instruction following.}
+\label{tab:rewardbench_subsets}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Subset & Test pairs & Coverage & Accuracy \\
+\midrule
+Factuality & 741 & 0.714 & 0.945 \\
+Focus & 767 & 0.777 & 0.987 \\
+Math & 285 & 0.782 & 0.919 \\
+Precise IF & 214 & 0.570 & 0.590 \\
+Safety & 625 & 0.816 & 0.969 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\section{RewardBench v1 Cross-Version Audit}
+\label{app:rb1}
+
+\begin{sloppypar}
+As a pre-specified replication audit, we repeat the label-free LOMO--CRC
+construction on the original RewardBench core evaluation set~\cite{lambert2024rewardbench}.
+It uses the five members of the fixed eight-model pool with public per-prompt
+scores. These are QRM-Gemma-27B, DeBERTa-v3, InternLM2-20B, Starling-34B, and UltraRM-13B (Table~\ref{tab:models}).
+The remaining three pool members are excluded only because they lack public v1 per-prompt scores.
+\end{sloppypar} Each of the 2,985 examples contributes
+one pair of chosen and rejected completions. A model votes for the chosen
+completion when its archived score is strictly higher. The derived votes matched the
+repository's per-example correctness field exactly for all five models.
+Examples with an exact score tie under at least one model are excluded (25),
+leaving 2,960. A 64-bit seed, generated and fixed before any outcome
+aggregation, assigns 1,480 examples to calibration and 1,480 to test. The
+frozen protocol, seed, and analysis script accompany the artifact. All five
+four-model subensembles are evaluated at $\alpha=0.10$ under the binary
+LOMO construction of the main paper. No LLM or reward-model calls are made.
+
+Every subensemble calibrated to $\hat\lambda=1/4$, with corrected calibration
+mass 0.075--0.094 and realized test mass 0.081--0.093. Test coverage was
+81.4--92.3\% and selected-pair gold accuracy was 88.7--94.8\%
+(Table~\ref{tab:rb1}). The audit reproduced the main-paper stratification of gold-label accuracy by instability.
+Majority-vote accuracy was 93.6--97.9\% on zero-instability pairs versus
+82.3--90.5\% at $\hat u=1/4$, and the 2--2 patterns always abstained. Because
+the binary four-model grid is coarse, $\hat\lambda=1/4$ coincided with
+unique-majority selection in every subensemble, matching the four-model
+diagnostic of Appendix~\ref{app:rewardbench}. This audit therefore
+corroborates the stratification signal without adding a distinct
+operating point. The v1 prompts
+derive from public corpora distinct from the v2 prompts, and no population or
+cross-version generalization is claimed.
+
+\begin{table}[!ht]
+\centering
+\caption{RewardBench v1 audit over all five four-model subensembles
+($\alpha=0.10$, one frozen split). Rows are labeled by the excluded pool
+member. Accuracy is majority-vote gold-label accuracy among selected pairs.
+The last two columns stratify test accuracy by instability level.}
+\label{tab:rb1}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccc}
+\toprule
+Excluded model & Cov. & Acc. & Acc.\ $\hat u{=}0$ & Acc.\ $\hat u{=}\tfrac14$ \\
+\midrule
+UltraRM-13B & 0.911 & 0.945 & 0.973 & 0.905 \\
+Starling-34B & 0.820 & 0.925 & 0.974 & 0.863 \\
+InternLM2-20B & 0.814 & 0.901 & 0.964 & 0.826 \\
+DeBERTa-v3 & 0.923 & 0.948 & 0.979 & 0.891 \\
+QRM-Gemma-27B & 0.824 & 0.887 & 0.936 & 0.823 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\section{Reproducibility and External-Probe Details}
+\label{app:drift}
+
+\subsection{Artifact and sampling integrity}
+
+The released artifact includes pseudonymized firm identifiers, sampling strata, and frozen model outputs. The firm-level financial attributes and the 636-firm source pool derive from licensed data and are not redistributed. The artifact code implements Eqs.~(1)--(3) and reproduces the firm and simulation analyses, all 99 RewardBench~2 subensemble analyses, and the RewardBench v1 audit. Manifest, clean-directory, and
+regression checks passed. The artifact thus supports full reproduction of the reported analyses from frozen outputs. Verifying the panel attributes, reconstructing the source pool, or re-acquiring outputs from the rolling model aliases requires licensed data or new model calls.
+
+The proxy is $z(\log\mathrm{assets})+w_{\mathrm{industry}}+z(\mathrm{ROA})-
+z(\mathrm{leverage})$, where $z(\cdot)$ standardizes a variable over the source pool and $w_{\mathrm{industry}}$ is a fixed industry-relevance term. It is computed from full-precision source-pool moments and the pre-specified weights. The artifact records the sampling window, pool digest, and reconstruction rule.
+
+\begin{sloppypar}
+Request-side identifiers are \nolinkurl{deepseek-chat},
+\nolinkurl{gemini-2.5-flash}, \nolinkurl{gpt-4o}, and \nolinkurl{qwen-plus}.
+Acquisition ended 29 June 2026. DeepSeek, GPT-4o, and Qwen are rolling aliases
+without retained response-side snapshot revisions.
+\end{sloppypar}
+
+Consistent-win scoring fails closed at a zero denominator. None occurred across
+the 200 primary partitions (minimum denominator five). Unit tests verify the invariance of the three-model strict-majority diagnostic to swapping the two binary tier labels. Timing and peak-memory figures recorded in the artifact are machine-dependent measurements and carry no complexity guarantee.
+
+\subsection{Interface and transfer checks}
+\label{app:interface}
+
+The audits in this subsection are descriptive and fall outside the guarantee of
+Proposition~1. Table~\ref{tab:interface} reports interface-stability
+diagnostics over 25 items, three prompts, and temperatures 0 and 0.7. No universal drift threshold was identified. Interface changes therefore require revalidation, refreezing, and recalibration.
+
+\begin{table}[H]
+\centering
+\caption{Interface-stability diagnostics (descriptive, 25 items, three prompts, temperatures 0 and 0.7). Each correlation is a within-model Spearman rank correlation between item scores under two prompt-and-temperature configurations, averaged over the four models. The \emph{all conditions} row averages over all configuration pairs. The \emph{temperature-only} row averages over pairs with the same prompt and different temperatures. The \emph{prompt-only} row averages over pairs with the same temperature and different prompts. Top-half Jaccard similarity compares the top-half selected sets across configurations, and the last row shows the all-conditions correlation for DeepSeek alone.}
+\label{tab:interface}
+\footnotesize
+\begin{tabular}{@{}lr@{}}
+\toprule
+Diagnostic & Value \\
+\midrule
+Within-model Spearman, all conditions & 0.572 \\
+Top-half Jaccard similarity & 0.647 \\
+Temperature-only correlation & 0.668 \\
+Prompt-only correlation & 0.555 \\
+DeepSeek across-condition correlation & 0.082 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:auroc} reports post-freeze CCUS-adoption AUROC across two firm
+diagnostics and scorers, with log-asset residualization for the 30-firm diagnostic. These non-representative diagnostics gave no consistent evidence of construct validity, because AUROC ranged from below chance to modestly above chance (0.33 to 0.60).
+
+\begin{table}[H]
+\centering
+\caption{Descriptive post-freeze CCUS-adoption AUROC on non-representative diagnostic samples.}
+\label{tab:auroc}
+\footnotesize
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Audit & Scorer & AUROC & Residualized \\
+\midrule
+24-firm, 6 adopters & absolute & 0.53 & --- \\
+24-firm, 6 adopters & ridge BT & 0.60 & --- \\
+30-firm, 10 adopters & absolute & 0.56 & 0.50 \\
+30-firm, 10 adopters & consistent-win & 0.49 & 0.33 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:rerun} reports July 2026 rerun consistency for DeepSeek, GPT-4o,
+and Qwen (three reruns on 75 absolute prompts and both orders of 60 pairs). Gemini
+could not be rerun because of API quota limits.
+
+After the reported pools were fixed, we ran a qualitative screen of three exploratory candidates (Claude Sonnet 4.5, Llama-3.3-70B, and GLM-4-plus) on the firm panel. The screen flagged marked position dependence or score collapse (near-constant scores) without a fixed cutoff. Claude and Llama showed 22.8--33.0\% position inconsistency, and
+GLM-4-plus showed both marked position dependence and score collapse. All three candidates would therefore require validation and refreezing before entering the fixed pool.
+
+\begin{table}[H]
+\centering
+\caption{July 2026 rerun consistency against the frozen outputs. Provider--firm agreement is the fraction of provider--firm cells whose three absolute-score reruns are identical. Provider--orientation agreement is the analogous fraction for pairwise cells indexed by provider, pair, and orientation. Exact match is the fraction of reruns equal to the frozen archived output.}
+\label{tab:rerun}
+\footnotesize
+\begin{tabular}{@{}lr@{}}
+\toprule
+Metric & Value \\
+\midrule
+Provider--firm agreement & 94.2\% \\
+Provider--orientation agreement & 95.6\% \\
+Exact match, absolute & 92.9\% \\
+Exact match, pairwise & 96.4\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Deployment Checklist}
+\label{app:checklist}
+
+This checklist consolidates deployment conditions from the paper and its appendices.
+
+\begin{enumerate}
+\item Declare the target population, the decision map, and the risk budget $\alpha$ for expected selection-weighted disagreement mass before any calibration.
+\item Fix the model ensemble, prompts, elicitation protocol, consensus operator, tie policy, loss definition, attainable support, candidate grid, and
+reference protocol. Record immutable identifiers where providers offer them
+(Appendix~\ref{app:drift}).
+\item Fix the reference design and decision granularity $T$. Use an
+independent pilot or historical panel to check whether the attainable support and
+calibration size permit a nonempty operating point.
+\item Freeze score maps and tier boundaries on the reference set before
+processing any calibration or test item. Do not refit them on calibration or test batches under the current guarantee. Any pool update instead requires a new reference design, refreezing, and recalibration
+(Proposition~1, Appendix~\ref{app:refitting}, and Appendix~\ref{app:frameworks}).
+\item Calibrate the threshold on calibration items only, and record seeds,
+splits, and digests for reproduction.
+\item Monitor for changes to the model, prompt, target population, interface, or reference design. Any such change requires renewed design checks, refreezing, and recalibration (Appendix~\ref{app:interface}).
+\item Treat the guarantee as selection-weighted disagreement-mass control only.
+\item Before operational use, complement it with construct validation, protected-attribute audits, differential-abstention checks across economically relevant groups, a data-provenance and permitted-use review, and observed outcomes.
+\end{enumerate}
+
+\section{Extensions and Alternative Targets}
+\label{app:frameworks}
+
+\paragraph{Relation to label-dependent and e-value selection.}
+Two families are most closely related to the proposed target. Selective conformal risk control~\cite{xu2025scrc} is two-stage. It first selects a subset and then controls a conditional label-risk on the retained items, so it requires correctness labels. Approaches based on e-values~\cite{bai2026score} instead control a mean deployed risk over selected items or a false-discovery-style average. Our target differs on both axes. It is one-stage and label-free, and it bounds the selection-weighted disagreement mass, an average over all items with abstentions contributing zero. The selected-set average corresponds to our selection-conditioned rule (Appendix~\ref{app:conditional}, Table~\ref{tab:conditional}), which controls the disagreement rate among retained items. On the firm panel it cost 5--7 percentage points of coverage. On RewardBench~2 it cost 18.4 percentage points (56.8\% versus 75.2\% coverage at target rate 0.10, $\delta=0.10$). Mass control is appropriate when the whole-batch risk budget is the operative target. Selection-conditioned control is appropriate when disagreement among retained items is what must be bounded. Label-dependent methods can analogously target correctness risk.
+
+\paragraph{Updating the ensemble over time.}
+Adding or removing a model changes the frozen reference information $\mathcal F_0$ and the attainable instability support. The reference maps must then be recomputed on a valid pre-specified reference set, and the threshold must be recalibrated. The released threshold is not transferable across pool changes. Adding one model under the same reference and elicitation design requires a single model-specific acquisition pass over the reference and target items. Recomputation and recalibration follow. One model's share of Table~2's call counts indicates the scale of this acquisition cost. Other pool changes may require a redesigned acquisition plan. Sequential or anytime-valid conformal risk control~\cite{hultberg2026anytime} and adaptive or group-conditional variants~\cite{blot2025adaptive} could relax the fixed one-shot, pool-wide calibration used here. Each requires additional validity conditions and calibration data.
+
+\paragraph{Odd-sized ensembles.}
+The reported construction uses even $M$, which makes every leave-one-out consensus a unique ordinal median. With an odd-sized full ensemble, each leave-one-out subset has even size and therefore requires a pre-specified tie policy and a separately enumerated instability support. Empirically, the 56 five-model subensembles on RewardBench~2 use strict-majority consensus, with a 2--2 leave-one-out tie triggering abstention. All 56 calibrated to threshold $1/5$ and on average selected 74.5\% of pairs at 92.4\% accuracy. These values are descriptively close to the eight-model construction (75.2\% at 93.9\%), and no equivalence is claimed.
+
+\paragraph{Alternative consensus operators.}
+Trimmed-mean or Borda-style operators are admissible only under the pre-calibration conditions of Proposition~1. Because they change the estimand and its attainable support, the operator must be fixed before calibration. In a sensitivity analysis, we round the arithmetic mean to the nearest tier, break half-integer ties toward the even tier, and re-enumerate the support accordingly. Replacing the ordinal median with this consensus changed calibrated firm-panel coverage by at most 3.4 percentage points across $T=2,\ldots,8$. Coverage for the binary decision did not change.
+
+\paragraph{Asymmetric and tier-dependent costs.}
+The guarantee extends to any loss bounded and non-decreasing in $\lambda$, under the same pre-calibration conditions as above. A tier-weighted disagreement placing a heavier penalty on top-tier conflicts preserves boundedness and monotonicity. Proposition~1 then applies with the $1/(n+1)$ term in Eq.~(3) replaced by $B/(n+1)$ for a loss bounded by $B$. As with the consensus operator, the estimand and its attainable support change.
+
+
+\FloatBarrier
+\section{Supplementary Result Tables}
+\label{app:review}
+
+Each subsection reports one table and opens with notes on its settings. Mass, coverage, and accuracy follow the metric definitions of the main paper.
+
+The pinned Vertex AI models are \nolinkurl{google/gemini-2.5-flash} with thinking budget 0 (Gemini (pinned)), \nolinkurl{qwen/qwen3-235b-a22b-instruct-2507-maas} (Qwen3), \nolinkurl{meta/llama-3.3-70b-instruct-maas} (Llama-3.3), and \nolinkurl{deepseek-ai/deepseek-v3.2-maas} (DeepSeek-V3.2). The version-change runs use \nolinkurl{meta/llama-4-maverick-17b-128e-instruct-maas} (Llama-4) and \nolinkurl{qwen/qwen3-next-80b-a3b-instruct-maas} (Qwen3-Next).
+
+\subsection{Quorum levels on RewardBench~2}
+\label{app:H01}
+
+Mass is prompt-weighted.
+
+\begin{table}[H]
+\centering
+\caption{RewardBench~2 eight-model pool at every quorum level on the test split.}
+\label{tab:H01}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Threshold & Quorum & Coverage & Mass & Gold accuracy \\
+\midrule
+0.0 & 8-of-8 & 29.6\% & 0.000 & 97.8\% \\
+0.125 & 7-of-8 & 56.8\% & 0.034 & 96.8\% \\
+0.25 & 6-of-8 & 75.2\% & 0.080 & 93.9\% \\
+0.375 & 5-of-8 & 91.6\% & 0.141 & 89.5\% \\
+CRC ($\alpha$=0.10) & threshold 0.25 & 75.2\% & 0.080 & 93.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Fixed voting rules versus CRC across subensembles}
+\label{app:H02}
+
+Exceed counts subensembles with test mass above 0.10. Hindsight match counts subensembles in which CRC chose the widest quorum with test mass $\leq 0.10$.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Fixed voting rules versus CRC across subensembles (test split, $\alpha=0.10$).}
+\label{tab:H02}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Subensembles & Fixed majority exceed & CRC exceed (max) & Unanimity cov. & CRC cov. & Hindsight match \\
+\midrule
+4-model (70) & 26 & 2 (0.103) & 48.6\% & 66.5\% & 61 \\
+6-model (28) & 27 & 0 (---) & 37.1\% & 67.1\% & 27 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Selection-conditioned control on RewardBench~2}
+\label{app:H03}
+
+The procedure is a prompt-level fixed-sequence test with a Hoeffding--Bentkus $p$-value. The re-split rows use 500 random prompt re-splits, a run separate from the 1,000 re-splits per seed in Table~\ref{tab:H18}.
+
+\begin{table}[H]
+\centering
+\caption{Selection-conditioned learn-then-test on RewardBench~2 ($\delta=0.10$). In the two re-split rows, Coverage is the mean coverage, and the rate column gives the share of re-splits with selected-set rate above 0.10.}
+\label{tab:H03}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Target rate & Threshold & Coverage & Selected-set rate & Accuracy \\
+\midrule
+0.05 & 0.0 & 29.6\% & 0.000 & 97.8\% \\
+0.075 & 0.0 & 29.6\% & 0.000 & 97.8\% \\
+0.1 & 0.125 & 56.8\% & 0.060 & 96.8\% \\
+Re-splits, LTT rate $>$ 0.10 &  & 55.5\% & 0.000 &  \\
+Re-splits, mass rule rate $>$ 0.10 &  & 74.8\% & 1.000 &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Error dependence in the RewardBench~2 pool}
+\label{app:H04}
+
+All statistics use the test split and are prompt-weighted.
+
+\begin{table}[H]
+\centering
+\caption{Error dependence in the eight-model RewardBench~2 pool (test split, prompt-weighted).}
+\label{tab:H04}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Statistic & Value \\
+\midrule
+Min / mean / max pairwise error correlation & 0.035 / 0.221 / 0.448 \\
+P(all eight wrong) & 0.66\% \\
+P(all wrong $\mid$ unanimous) & 2.2\% \\
+Ratio to independence & 3048 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Naive calibration baselines on RewardBench~2}
+\label{app:H05}
+
+Rule (a) takes the $(1-\alpha)$ quantile of instability, and rule (b) requires empirical mass $\leq\alpha$ without the $1/(n+1)$ correction. Rule (a) matched unique majority in 11,995 of 12,000 splits.
+
+\begin{table*}[!htbp]
+\centering
+\caption{CRC versus naive calibration on RewardBench~2 (2,000 fresh prompt splits per $n$, $\alpha=0.10$).}
+\label{tab:H05}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$ & CRC cov. & CRC exceed & Rule (b) cov. & Rule (b) exceed & Rule (a) cov. & Rule (a) exceed \\
+\midrule
+25 & 56.9\% & 0.0\% & 73.6\% & 0.5\% & 91.4\% & 99.8\% \\
+50 & 65.1\% & 0.0\% & 74.5\% & 0.1\% & 91.5\% & 100.0\% \\
+100 & 73.8\% & 0.0\% & 74.9\% & 0.0\% & 91.5\% & 100.0\% \\
+200 & 74.9\% & 0.0\% & 74.9\% & 0.0\% & 91.5\% & 100.0\% \\
+400 & 74.9\% & 0.0\% & 74.9\% & 0.0\% & 91.5\% & 100.0\% \\
+881 & 74.9\% & 0.0\% & 74.9\% & 0.0\% & 91.5\% & 100.0\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Naive calibration baselines on the firm panel}
+\label{app:H06}
+
+Exceed counts partitions with realized test mass above 0.10. Rules (a) and (b) are defined as in Appendix~\ref{app:H05}.
+
+\begin{table}[H]
+\centering
+\caption{CRC versus naive calibration on the firm panel (200 partitions, $n=25$, $T=2$, $\alpha=0.10$).}
+\label{tab:H06}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Scoring & Rule & Coverage & Mean mass & Exceed (of 200) \\
+\midrule
+Absolute & CRC & 63.5\% & 0.022 & 1 \\
+Absolute & Rule (b) & 78.4\% & 0.059 & 10 \\
+Absolute & Rule (a) & 85.2\% & 0.076 & 26 \\
+Pairwise & CRC & 75.4\% & 0.037 & 0 \\
+Pairwise & Rule (b) & 80.3\% & 0.050 & 0 \\
+Pairwise & Rule (a) & 80.4\% & 0.050 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Alternative disagreement losses}
+\label{app:H07}
+
+On binary votes all three losses rank items by minority size, and they differ in what $\alpha$ means.
+
+\begin{table*}[!htbp]
+\centering
+\caption{CRC with alternative disagreement losses on RewardBench~2 (eight models).}
+\label{tab:H07}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrlrrrr@{}}
+\toprule
+Loss & $\alpha$ & Quorum & Coverage & Accuracy & Own test mass & LOMO test mass \\
+\midrule
+LOMO & 0.05 & 7-of-8 & 56.8\% & 96.8\% & 0.034 & 0.034 \\
+Pairwise disagreement & 0.05 & 8-of-8 & 29.6\% & 97.8\% & 0.000 & 0.000 \\
+Vote entropy & 0.05 & 8-of-8 & 29.6\% & 97.8\% & 0.000 & 0.000 \\
+LOMO & 0.1 & 6-of-8 & 75.2\% & 93.9\% & 0.080 & 0.080 \\
+Pairwise disagreement & 0.1 & 7-of-8 & 56.8\% & 96.8\% & 0.068 & 0.034 \\
+Vote entropy & 0.1 & 8-of-8 & 29.6\% & 97.8\% & 0.000 & 0.000 \\
+LOMO & 0.15 & 5-of-8 & 91.6\% & 89.5\% & 0.141 & 0.141 \\
+Pairwise disagreement & 0.15 & 7-of-8 & 56.8\% & 96.8\% & 0.068 & 0.034 \\
+Vote entropy & 0.15 & 7-of-8 & 56.8\% & 96.8\% & 0.148 & 0.034 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{LOMO identity check}
+\label{app:H08}
+
+Every vote pattern is enumerated. Patterns with a non-unique median always abstain (LOMO $=1$).
+
+\begin{table}[H]
+\centering
+\caption{Exhaustive check of the identity between LOMO and the share of members differing from the released (unique-median) tier.}
+\label{tab:H08}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$M$ & $T$ & Released patterns & Identity holds & Non-unique-median patterns \\
+\midrule
+4 & 2 & 10 & 10 & 6 \\
+4 & 3 & 39 & 39 & 42 \\
+4 & 4 & 100 & 100 & 156 \\
+4 & 5 & 205 & 205 & 420 \\
+4 & 6 & 366 & 366 & 930 \\
+4 & 7 & 595 & 595 & 1806 \\
+4 & 8 & 904 & 904 & 3192 \\
+6 & 2 & 44 & 44 & 20 \\
+6 & 3 & 429 & 429 & 300 \\
+8 & 2 & 186 & 186 & 70 \\
+8 & 3 & 4391 & 4391 & 2170 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Magnitude loss on the firm panel}
+\label{app:H09}
+
+Tie share is the share of test firms with a non-unique median, which always abstain.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Indicator (LOMO) loss versus magnitude loss on the firm panel (200 partitions, $\alpha=0.10$).}
+\label{tab:H09}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Scoring & $T$ & LOMO cov. & LOMO mass & Magnitude cov. & Magnitude own mass & LOMO mass under magnitude rule & Tie share \\
+\midrule
+Absolute & 2 & 63.5\% & 0.022 & 63.5\% & 0.022 & 0.022 & 14.8\% \\
+Absolute & 3 & 26.4\% & 0.004 & 59.9\% & 0.049 & 0.087 & 31.9\% \\
+Absolute & 4 & 17.0\% & 0.007 & 54.3\% & 0.046 & 0.101 & 44.0\% \\
+Absolute & 5 & 14.5\% & 0.016 & 43.8\% & 0.040 & 0.090 & 55.9\% \\
+Absolute & 6 & 16.0\% & 0.020 & 43.8\% & 0.037 & 0.091 & 56.1\% \\
+Absolute & 7 & 16.1\% & 0.026 & 39.0\% & 0.033 & 0.086 & 61.0\% \\
+Absolute & 8 & 16.0\% & 0.025 & 38.6\% & 0.032 & 0.084 & 61.4\% \\
+Pairwise & 2 & 75.4\% & 0.037 & 75.4\% & 0.037 & 0.037 & 19.6\% \\
+Pairwise & 3 & 57.5\% & 0.040 & 70.5\% & 0.039 & 0.077 & 29.5\% \\
+Pairwise & 4 & 41.4\% & 0.029 & 60.9\% & 0.031 & 0.087 & 39.1\% \\
+Pairwise & 5 & 32.4\% & 0.028 & 55.8\% & 0.028 & 0.101 & 44.2\% \\
+Pairwise & 6 & 29.6\% & 0.032 & 51.5\% & 0.024 & 0.103 & 48.5\% \\
+Pairwise & 7 & 28.1\% & 0.038 & 46.1\% & 0.021 & 0.103 & 53.9\% \\
+Pairwise & 8 & 28.0\% & 0.043 & 42.9\% & 0.018 & 0.101 & 57.1\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Joint choice of budget and minimum coverage}
+\label{app:H10}
+
+Coverage is prompt-weighted. Accepted counts the splits, out of 500, whose rule was released. Pop.\ denotes coverage over all 1,763 prompts.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Joint choice of budget and minimum coverage on RewardBench~2 (500 splits with 440 pilot, 441 final, and 882 test prompts, $\delta=0.10$).}
+\label{tab:H10}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rlrrrrr@{}}
+\toprule
+$c_{\min}$ & $\alpha$ chosen (counts) & Accepted & Accepted test cov. & Accepted test mass & Accepted below $c_{\min}$ & Bound above pop.\ coverage \\
+\midrule
+0.5 & 0.05 (500) & 155 & 55.1\% & 0.034 & 0 & 0 \\
+0.7 & 0.1 (499), 0.2 (1) & 50 & 74.6\% & 0.083 & 0 & 0 \\
+0.8 & 0.15 (434), 0.2 (66) & 420 & 91.5\% & 0.145 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{New reference sample}
+\label{app:H11}
+
+Calibration and test firms are fixed, the maps are refrozen, and CRC is recalibrated. Draws above 0.10 is the share of the 4,000 draws with test mass above 0.10.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Absolute scoring with a new reference sample of 30 firms outside the 75 (200 splits $\times$ 20 draws).}
+\label{tab:H11}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+T & Original coverage & New-reference coverage & Mean mass & Draws above 0.10 & Status changed & Jaccard \\
+\midrule
+2 & 63.5\% & 66.2\% & 0.024 & 0.0115 & 12.0\% & 0.836 \\
+3 & 26.4\% & 28.6\% & 0.001 & 0.0040 & 17.7\% & 0.528 \\
+6 & 16.0\% & 14.5\% & 0.020 & 0.0200 & 11.9\% & 0.508 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Archived candidate swaps}
+\label{app:H12}
+
+The screen of Appendix~\ref{app:interface} flagged these candidates. Table~\ref{tab:H15} reports the corresponding swaps with pinned Vertex models.
+
+\begin{table}[!htbp]
+\centering
+\caption{Pool change with the archived candidates screened out in Appendix~\ref{app:interface} ($T=2$, absolute).}
+\label{tab:H12}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Candidate & Replaced model & Coverage & Mean mass & Exceed & Jaccard \\
+\midrule
+Claude Sonnet 4.5 & DeepSeek & 65.9\% & 0.022 & 1 & 0.924 \\
+Claude Sonnet 4.5 & Gemini & 91.9\% & 0.039 & 0 & 0.680 \\
+Claude Sonnet 4.5 & GPT-4o & 63.2\% & 0.021 & 3 & 0.959 \\
+Claude Sonnet 4.5 & Qwen & 65.8\% & 0.014 & 6 & 0.855 \\
+GLM-4-plus & DeepSeek & 65.0\% & 0.020 & 8 & 0.829 \\
+GLM-4-plus & Gemini & 82.5\% & 0.036 & 0 & 0.753 \\
+GLM-4-plus & GPT-4o & 57.3\% & 0.010 & 8 & 0.886 \\
+GLM-4-plus & Qwen & 71.4\% & 0.034 & 2 & 0.822 \\
+Llama-3.3-70B & DeepSeek & 53.3\% & 0.012 & 9 & 0.758 \\
+Llama-3.3-70B & Gemini & 82.8\% & 0.043 & 0 & 0.701 \\
+Llama-3.3-70B & GPT-4o & 49.7\% & 0.009 & 9 & 0.785 \\
+Llama-3.3-70B & Qwen & 47.1\% & 0.000 & 0 & 0.744 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RewardBench~2 member swaps}
+\label{app:H13}
+
+Table~\ref{tab:H13} compares subensembles of equal size differing in one member.
+
+\begin{table}[!htbp]
+\centering
+\caption{One-member swaps between RewardBench~2 subensembles (test split).}
+\label{tab:H13}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Size & Swap pairs & Mean Jaccard & Min & Max & Mean coverage shift \\
+\midrule
+4 & 560 & 0.724 & 0.414 & 0.925 & 15.9\% \\
+6 & 168 & 0.869 & 0.811 & 0.932 & 2.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pinned-version protocols and templates}
+\label{app:H14}
+
+Template T1 reuses the Chinese prompts of the main study with a 0--10 scale. Template T2 rewords them with a different role and a 1--7 scale. Template T3 gives English instructions with a 0--100 scale. Absolute and pairwise prompts share wording within a template, and absolute scores are rescaled linearly to $[0,1]$.
+
+The 84,836 pinned-model outputs comprise 67,496 first-pass calls, 12,600 call-matched samples, and 4,740 rerun calls. The rerun used template T1 and covered all 300 absolute prompts and, for each model, both orders of a seeded 20\% sample of unordered pairs. Pairwise elicitation uses 12,400 calls per partition. Call-matched absolute elicitation averages 14 samples per template (42 per firm and model) at temperature 0.7 (12,600 calls). The pairwise-to-matched token ratio is 1.102 for T1, 1.107 for T2, and 1.144 for T3. Fail closed means the consistent-win score is undefined, which counts as zero coverage. The Original rows report the four models of the main study.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Pinned-version acquisition on Vertex AI across protocols and templates (200 partitions, $T=2$, $\alpha=0.10$).}
+\label{tab:H14}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Template & Protocol & Coverage & Mean mass & Exceed & Fail closed & Coverage over scorable \\
+\midrule
+T1 & Absolute & 67.4\% & 0.0291 & 3 & 0 & 67.4\% \\
+T1 & Pairwise & 52.7\% & 0.0031 & 4 & 3 & 53.5\% \\
+T2 & Absolute & 43.9\% & 0.0111 & 3 & 0 & 43.9\% \\
+T2 & Pairwise & 67.5\% & 0.0244 & 9 & 0 & 67.5\% \\
+T3 & Absolute & 41.8\% & 0.0184 & 2 & 0 & 41.8\% \\
+T3 & Pairwise & 56.6\% & 0.0151 & 10 & 1 & 56.8\% \\
+Call-matched & Absolute & 43.3\% & 0.0063 & 4 & 0 & 43.3\% \\
+Original & Absolute & 63.5\% & 0.0221 & 1 & 0 & 63.5\% \\
+Original & Pairwise & 75.4\% & 0.0372 & 0 & 0 & 75.4\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Pinned-model pool swaps}
+\label{app:H15}
+
+Jaccard similarity is computed against the original four-model selection.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Pool change in which one model of the main study is replaced by one pinned Vertex model (template T1, $T=2$).}
+\label{tab:H15}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+Protocol & Replaced & Added & Coverage & Mean mass & Exceed & Fail closed & Jaccard \\
+\midrule
+Absolute & DeepSeek & Gemini (pinned) & 66.3\% & 0.0259 & 2 & 0 & 0.782 \\
+Absolute & DeepSeek & Qwen3 & 68.3\% & 0.0281 & 3 & 0 & 0.796 \\
+Absolute & DeepSeek & Llama-3.3 & 52.9\% & 0.0112 & 12 & 0 & 0.722 \\
+Absolute & DeepSeek & DeepSeek-V3.2 & 64.1\% & 0.0176 & 3 & 0 & 0.908 \\
+Absolute & Gemini & Gemini (pinned) & 79.1\% & 0.0377 & 0 & 0 & 0.755 \\
+Absolute & Gemini & Qwen3 & 79.6\% & 0.0251 & 0 & 0 & 0.753 \\
+Absolute & Gemini & Llama-3.3 & 80.2\% & 0.0398 & 0 & 0 & 0.688 \\
+Absolute & Gemini & DeepSeek-V3.2 & 90.0\% & 0.0348 & 0 & 0 & 0.692 \\
+Absolute & GPT-4o & Gemini (pinned) & 58.2\% & 0.0147 & 4 & 0 & 0.845 \\
+Absolute & GPT-4o & Qwen3 & 59.4\% & 0.0149 & 3 & 0 & 0.866 \\
+Absolute & GPT-4o & Llama-3.3 & 46.4\% & 0.0041 & 5 & 0 & 0.747 \\
+Absolute & GPT-4o & DeepSeek-V3.2 & 59.7\% & 0.0128 & 2 & 0 & 0.936 \\
+Absolute & Qwen & Gemini (pinned) & 68.9\% & 0.0290 & 0 & 0 & 0.793 \\
+Absolute & Qwen & Qwen3 & 67.1\% & 0.0323 & 3 & 0 & 0.885 \\
+Absolute & Qwen & Llama-3.3 & 45.6\% & 0.0004 & 0 & 0 & 0.719 \\
+Absolute & Qwen & DeepSeek-V3.2 & 68.8\% & 0.0219 & 4 & 0 & 0.857 \\
+Pairwise & DeepSeek & Gemini (pinned) & 63.1\% & 0.0138 & 8 & 3 & 0.759 \\
+Pairwise & DeepSeek & Qwen3 & 66.0\% & 0.0161 & 6 & 0 & 0.787 \\
+Pairwise & DeepSeek & Llama-3.3 & 68.1\% & 0.0163 & 11 & 0 & 0.810 \\
+Pairwise & DeepSeek & DeepSeek-V3.2 & 69.2\% & 0.0389 & 1 & 0 & 0.859 \\
+Pairwise & Gemini & Gemini (pinned) & 75.7\% & 0.0288 & 5 & 3 & 0.770 \\
+Pairwise & Gemini & Qwen3 & 78.7\% & 0.0298 & 5 & 0 & 0.779 \\
+Pairwise & Gemini & Llama-3.3 & 82.2\% & 0.0340 & 6 & 0 & 0.809 \\
+Pairwise & Gemini & DeepSeek-V3.2 & 71.3\% & 0.0377 & 2 & 0 & 0.874 \\
+Pairwise & GPT-4o & Gemini (pinned) & 71.3\% & 0.0358 & 1 & 3 & 0.875 \\
+Pairwise & GPT-4o & Qwen3 & 74.7\% & 0.0381 & 0 & 0 & 0.886 \\
+Pairwise & GPT-4o & Llama-3.3 & 76.6\% & 0.0377 & 2 & 0 & 0.912 \\
+Pairwise & GPT-4o & DeepSeek-V3.2 & 63.0\% & 0.0163 & 8 & 0 & 0.731 \\
+Pairwise & Qwen & Gemini (pinned) & 72.0\% & 0.0367 & 0 & 3 & 0.879 \\
+Pairwise & Qwen & Qwen3 & 72.6\% & 0.0367 & 1 & 0 & 0.919 \\
+Pairwise & Qwen & Llama-3.3 & 77.9\% & 0.0386 & 0 & 0 & 0.907 \\
+Pairwise & Qwen & DeepSeek-V3.2 & 63.5\% & 0.0159 & 6 & 0 & 0.739 \\
+Absolute & All four & Pinned pool & 67.4\% & 0.0291 & 3 & 0 & 0.623 \\
+Pairwise & All four & Pinned pool & 52.7\% & 0.0031 & 4 & 3 & 0.646 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Model-version changes and pinned reruns}
+\label{app:H16}
+
+In a version change, a newer release of the same provider replaces one member of the pinned pool. The maps are then refrozen, and the threshold is recalibrated.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Model-version changes and pinned reruns (template T1).}
+\label{tab:H16}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Item & Coverage before $\rightarrow$ after & Mean mass after & Exceed after & Jaccard \\
+\midrule
+Absolute, Llama-3.3 $\rightarrow$ Llama-4 & 67.4\% $\rightarrow$ 77.6\% & 0.0364 & 0 & 0.765 \\
+Absolute, Qwen3 $\rightarrow$ Qwen3-Next & 67.4\% $\rightarrow$ 47.7\% & 0.0111 & 12 & 0.679 \\
+Pairwise, Llama-3.3 $\rightarrow$ Llama-4 & 52.7\% $\rightarrow$ 55.7\% & 0.0102 & 5 & 0.933 \\
+Pairwise, Qwen3 $\rightarrow$ Qwen3-Next & 52.7\% $\rightarrow$ 49.7\% & 0.0025 & 3 & 0.915 \\
+Rerun exact match, pairwise, Gemini (pinned) &  &  &  & 95.9\% \\
+Rerun exact match, pairwise, Qwen3 &  &  &  & 98.6\% \\
+Rerun exact match, pairwise, Llama-3.3 &  &  &  & 98.5\% \\
+Rerun exact match, pairwise, DeepSeek-V3.2 &  &  &  & 94.3\% \\
+Rerun exact match, absolute, Gemini (pinned) &  &  &  & 84.0\% \\
+Rerun exact match, absolute, Qwen3 &  &  &  & 90.7\% \\
+Rerun exact match, absolute, Llama-3.3 &  &  &  & 98.7\% \\
+Rerun exact match, absolute, DeepSeek-V3.2 &  &  &  & 65.3\% \\
+Rerun selection Jaccard (absolute) &  &  &  & 0.833 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Position diagnostics of the pinned models}
+\label{app:H17}
+
+A share is the share of calls answering A, and order-consistent is the share of pairs with the same winner in both presentation orders.
+
+\begin{table}[H]
+\centering
+\caption{Pairwise position diagnostics of the pinned models.}
+\label{tab:H17}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Template & Calls & A share & Order-consistent \\
+\midrule
+Gemini (pinned) & T1 & 5550 & 77.2\% & 45.4\% \\
+Qwen3 & T1 & 5550 & 44.5\% & 86.7\% \\
+Llama-3.3 & T1 & 5550 & 65.0\% & 69.8\% \\
+DeepSeek-V3.2 & T1 & 5550 & 60.5\% & 78.6\% \\
+Gemini (pinned) & T2 & 5550 & 58.9\% & 63.8\% \\
+Qwen3 & T2 & 5550 & 42.2\% & 83.4\% \\
+Llama-3.3 & T2 & 5550 & 59.8\% & 78.7\% \\
+DeepSeek-V3.2 & T2 & 5550 & 61.1\% & 75.8\% \\
+Gemini (pinned) & T3 & 5546 & 74.0\% & 41.3\% \\
+Qwen3 & T3 & 5550 & 43.8\% & 81.3\% \\
+Llama-3.3 & T3 & 5550 & 52.4\% & 89.1\% \\
+DeepSeek-V3.2 & T3 & 5550 & 58.8\% & 81.8\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Additional summary quantities}
+\label{app:H18}
+
+Re-split extremes depended on the seed. The main paper reports seed 20260929.
+
+\begin{table*}[!htbp]
+\centering
+\caption{Additional summary quantities.}
+\label{tab:H18}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.62\textwidth}l@{}}
+\toprule
+Quantity & Value \\
+\midrule
+Allowed empirical calibration mass at $n=25$ & 0.064 \\
+Firm absolute, $T=3$, unique-majority calibration mass / CRC chose unanimity (of 200) / unanimity coverage & 0.1111 / 191 / 25.0\% \\
+Firm absolute, $T=4$, unique-majority calibration mass / CRC chose unanimity (of 200) / unanimity coverage & 0.1022 / 186 / 14.2\% \\
+Firm absolute, $T=5$, unique-majority calibration mass / CRC chose unanimity (of 200) / unanimity coverage & 0.0876 / 163 / 8.3\% \\
+Firm absolute, $T=6$, unique-majority calibration mass / CRC chose unanimity (of 200) / unanimity coverage & 0.0857 / 154 / 8.3\% \\
+Firm absolute, $T=7$, unique-majority calibration mass / CRC chose unanimity (of 200) / unanimity coverage & 0.0785 / 136 / 6.1\% \\
+Firm absolute, $T=8$, unique-majority calibration mass / CRC chose unanimity (of 200) / unanimity coverage & 0.0784 / 136 / 6.1\% \\
+Firm absolute, $T=2$, unanimity coverage / CRC coverage / CRC chose unanimity & 54.6\% / 63.5\% / 141 \\
+RewardBench 2 corrected calibration mass, rule $k=8$ & 0.0011 \\
+RewardBench 2 corrected calibration mass, rule $k=7$ & 0.0348 \\
+RewardBench 2 corrected calibration mass, rule $k=6$ & 0.0851 \\
+RewardBench 2 corrected calibration mass, rule $k=5$ & 0.1483 \\
+1,000 re-splits, seed 20260929, LTT max rate / CRC max mass / CRC mean rate & 0.0648 / 0.0869 / 0.1095 \\
+1,000 re-splits, seed 20261001, LTT max rate / CRC max mass / CRC mean rate & 0.0654 / 0.0864 / 0.1094 \\
+1,000 re-splits, seed 7, LTT max rate / CRC max mass / CRC mean rate & 0.0653 / 0.0871 / 0.1095 \\
+99 subensembles $\times$ 200 re-splits, mean mass over re-splits $>$ 0.10, unique majority / CRC & 56 / 0 (4 models 27 / 0, 6 models 28 / 0, 8 models 1 / 0) \\
+Six or more of eight wrong (test, prompt-weighted) / if independent & 4.6\% / 0.16\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\FloatBarrier
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}
